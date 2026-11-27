@@ -1,0 +1,2432 @@
+[
+  {
+    "slug": "bcg",
+    "nome": "Vacina BCG",
+    "sigla": "BCG",
+    "apelidos": [
+      "BCG",
+      "tuberculose",
+      "tuberculose miliar",
+      "tuberculose meníngea",
+      "hanseníase",
+      "tuberculose meningea",
+      "hanseniase"
+    ],
+    "publicos": [
+      "crianca"
+    ],
+    "secao": "12.2.1",
+    "paginaIni": 177,
+    "paginaFim": 181,
+    "campos": {
+      "indicacao": {
+        "consta": true,
+        "texto": "a vacina BCG é indicada para prevenir as formas graves da tuberculose (miliar e meníngea). Indicada também para comunicantes de pessoas portadoras de hanseníase que não apresentem sinais e sintomas da doença. A vacina é indicada em dose única ao nascer, conforme Calendário Nacional de Vacinação. Na rotina, a vacina pode ser administrada em crianças até 4 anos, 11 meses e 29 dias, ainda não vacinadas.",
+        "citacao": {
+          "secao": "12.2.1",
+          "pagina": 177
+        }
+      },
+      "idadeMinima": {
+        "consta": false
+      },
+      "esquema": {
+        "consta": true,
+        "texto": "dose única o mais precocemente possível, preferencialmente após o nascimento, ainda na maternidade.\nPara contatos prolongados de portadores de hanseníase que não apresentam sinais e sintomas, independentemente de ser paucibacilar (PB) ou multibacilar (MB), o esquema de vacinação deve considerar a história vacinal do contato da seguinte forma:\n• Contatos com menos de 1 ano de idade, comprovadamente vacinados, que apresente cicatriz vacinal, NÃO administrar outra dose de BCG. Se comprovadamente vacinados, sem cicatriz vacinal, adiminstrar uma dose de BCG seis meses após a última dose.\n• Para contatos com mais de 1 ano de idade, adote o seguinte esquema:\n▶ sem cicatriz vacinal ou na incerteza da existência de cicatriz vacinal: administre uma dose de BCG.\n▶ comprovadamente vacinado com a primeira dose: administre outra dose de BCG (mantenha o intervalo mínimo de seis meses entre as doses).\n▶ comprovadamente vacinado com duas doses: não administre nenhuma outra dose.\nA vacina BCG para crianças expostas ao HIV segue as seguintes recomendações:\n• Deve-se administrar ao nascimento ou o mais precocemente possível.\n• Criança que chega ao serviço, ainda não vacinada, deverá receber BCG se assintomática e sem sinais de imunodepressão e com prescrição médica.\n• A partir dos 5 anos de idade, pessoas portadoras de HIV não devem ser vacinadas, mesmo que assintomáticas e sem sinais de imunodeficiência.\nA presença da cicatriz vacinal é considerada como dose para efeito de registro, independentemente do tempo transcorrido desde a vacinação até o aparecimento da cicatriz.\nPara crianças que foram vacinadas com a vacina BCG e que não apresentem cicatriz vacinal NÃO revacine.\nOs recém-nascidos contatos de indivíduos bacilíferos não deverão ser vacinados ao nascer. Ver orientação do quadro a seguir.\nAo vacinar comunicante de paciente de hanseníase, respeite o intervalo de seis meses da dose anterior. Administre um pouco acima (± 1 cm) da cicatriz existente.\nEm gestante contato de indivíduo portador de hanseníase, a vacinação contra BCG deve ser adiada para o pós-parto.\nDe modo geral, a prova tuberculínica (PT) não está recomendada antes ou depois da administração da vacina BCG. No entanto, ela será realizada em recém-nascidos (RNs) contatos de pessoas bacilíferas após a quimioprofilaxia com isoniazida (H). Se o resultado da PT for ≥5 mm, a H deve ser mantida por mais três meses, completando seis meses de tratamento, e o RN não deverá ser vacinado para BCG, uma vez que já entrou em contato como bacilo da tuberculose. Caso resultado da PT <5 mm, a H deve ser interrompida e a vacinação para BCG efetuada. Caso o RN tenha sido inadvertidamente vacinado, recomenda-se o uso de H por seis meses e não está indicada a realização da PT. Para mais informações, consultar o Manual de Recomendações para o Controle da Tuberculose no Brasil.\nO volume da dose e via de administração: Laboratório FAP: 0,1 mL via intradérmica; e Laboratório Serum Institute of India: 0,05 mL em crianças recém-nascidas até 11 meses e 29 dias e 0,1 mL para pessoas a partir de 1 ano de idade, via intradérmica.",
+        "citacao": {
+          "secao": "12.2.1",
+          "pagina": 178,
+          "paginaFim": 179
+        }
+      },
+      "contraindicacoes": {
+        "consta": true,
+        "texto": "além das contraindicações comuns a todo imunobiológico, esta vacina está também contraindicada para comunicantes de hanseníase nas seguintes situações:\n• Usuários a partir dos 5 anos de idade portadores de HIV, mesmo que assintomáticos e sem sinais de imunodeficiência.\n• Gestantes.\nA administração da vacina BCG deve ser adiada quando a criança apresentar peso inferior a 2 kg, devido à escassez do tecido cutâneo (panículo adiposo), e quando apresentar lesões graves de pele. Crianças expostas, durante a gestação, ao uso de anticorpo monoclonal pela mãe, por exemplo anti-TNFs e rituximabe, devem ter a vacinação adiada pelo período de 6 a 12 meses a contar da última dose da medicação recebida durante a gestação, pois essas medicações atravessam a barreira placentária, ocasionando imunossupressão temporária na criança.\nDurante o aleitamento materno, o anticorpo monoclonal administrado à mãe não é transferido à criança pela amamentação. Assim, crianças em aleitamento materno cuja mãe recebeu tratamento com anticorpo monoclonal no pós-parto (mas não durante a gestação) devem receber as vacinas vivas e inativadas do Calendário Nacional de Vacinação.",
+        "citacao": {
+          "secao": "12.2.1",
+          "pagina": 177,
+          "paginaFim": 178
+        }
+      },
+      "precaucoes": {
+        "consta": false
+      },
+      "via": {
+        "consta": true,
+        "texto": "a vacina é administrada por via intradérmica na região do músculo deltoide direito, no nível da inserção inferior, na face externa superior do braço direito, adotado para facilitar a identificação da cicatriz em avaliações da atividade de vacinação. Quando essa recomendação não puder ser seguida por questões anatômicas, presenças de lesões ou procedimentos que impossibilitem a administração no sítio anatômico indicado, registre o local da administração no comprovante de vacinação e no sistema de informação da vacinação.",
+        "citacao": {
+          "secao": "12.2.1",
+          "pagina": 180
+        }
+      },
+      "conservacao": {
+        "consta": true,
+        "texto": "pós-reconstituição a vacina deve ser conservada de +2°C a +8°C (sendo ideal +5°C) e protegida da luz. Não congelar.",
+        "citacao": {
+          "secao": "12.2.1",
+          "pagina": 179
+        }
+      },
+      "preparo": {
+        "consta": true,
+        "texto": "além das orientações gerais de preparo das vacinas, devem ser observadas algumas orientações específicas:\n1. O profissional deve paramentar-se com óculos de proteção.\n2. Aspire todo o diluente com a seringa e a agulha, deixando-a reservada e protegida com a ampola.\n3. Bata levemente com o dedo na ampola ou frasco ampola que contém o liófilo (pó) para que ele se deposite no fundo.\n4. Verifique se o gargalo da ampola está seco; quando da apresentação em frasco ampola, retire o lacre de proteção e verifique se a borracha está seca.\n5. Envolva a ampola com o saco plástico da embalagem.\n6. Abra (quebre) a ampola no ponto demarcado.\n7. Retire o plástico lentamente, para que o ar penetre na ampola de forma gradual.\nComo a vacina BCG é fechada a vácuo, quando o ar entra bruscamente no interior da ampola, o liófilo pode ser expulso sob a forma de aerossol e contaminar o ambiente.\nInjete o diluente lentamente pelas paredes da ampola ou do frasco ampola que contém o liófilo, umedecendo-o. Este procedimento visa minimizar a formação de bolhas no interior da ampola ou do frasco ampola.\n8. Realize um movimento rotatório em sentido único com a ampola até obter uma suspensão homogênea.\n9. Apoie a ampola com a vacina reconstituída (envolvida no saco plástico da embalagem) em um recipiente para o armazenamento no interior da caixa térmica ou da câmara refrigerada.\nO uso do saco plástico ou da embalagem da seringa tem por finalidade proteger a vacina da poeira e de gotículas de água. Antes de aspirar cada dose, é importante homogeneizar a vacina.\nPara a apresentação em frasco ampola, NÃO utilize embalagem de plástico para o armazenamento.\n10. Aspire o volume a ser administrado, verificando, na graduação da seringa, se a dosagem está correta.\n11. Recoloque o frasco da vacina no recipiente, dentro da câmara ou caixa térmica, até a aspiração de nova dose.\nA vacina BCG, uma vez reconstituída, pode ser usada por um prazo máximo de 6 horas se mantida em temperatura adequada (+2°C a +8°C) e se forem adotados os cuidados que evitem a sua contaminação.",
+        "citacao": {
+          "secao": "12.2.1",
+          "pagina": 180,
+          "paginaFim": 181
+        }
+      },
+      "simultaneidade": {
+        "consta": true,
+        "texto": "a vacina BCG pode ser administrada simultaneamente com as demais vacinas do Calendário Nacional de Vacinação, sem necessidade de qualquer intervalo.",
+        "citacao": {
+          "secao": "12.2.1",
+          "pagina": 179
+        }
+      },
+      "aposAdministracao": {
+        "consta": true,
+        "texto": "além das orientações gerais dos procedimentos pós-administração das vacinas, devem ser observadas algumas orientações específicas:\n• Imediatamente após a injeção da vacina BCG, aparece, no local, uma pápula de aspecto esbranquiçado e poroso (semelhante à casca de laranja), com bordas bem nítidas e delimitadas.\n• Não realize compressão mecânica sobre a pápula, pois ela desaparecerá posteriormente.\n• Oriente os pais ou responsáveis ou o usuário, sobre a evolução normal da lesão vacinal e os cuidados com ela: não cubra a úlcera que resulta da evolução normal da lesão vacinal; não faça uso de compressas; o local deve ser sempre limpo com água e sabão; NÃO colocar qualquer medicamento nem realizar curativo.\n• Algumas crianças podem não desenvolver a cicatriz vacinal. Nessa situação, a revacinação NÃO está indicada.\nA lesão vacinal de BCG evolui da seguinte forma: 3 a 4 semanas após a administração surge um nódulo (caroço) no local. Entre 4 e 5 semanas, o nódulo evolui para uma pústula (ferida com pus). Em seguida, evolui para uma úlcera (ferida aberta) de 4 a 10 mm de diâmetro.\nEntre 6 e 12 semanas, finalmente forma-se uma crosta (ferida com casca, em processo de cicatrização).",
+        "citacao": {
+          "secao": "12.2.1",
+          "pagina": 181
+        }
+      },
+      "apresentacao": {
+        "consta": true,
+        "texto": "a vacina BCG é apresentada sob a forma liofilizada em ampola multidose, acompanhada do respectivo diluente.",
+        "citacao": {
+          "secao": "12.2.1",
+          "pagina": 177
+        }
+      },
+      "composicao": {
+        "consta": true,
+        "texto": "a vacina BCG é preparada com bacilos vivos, a partir de cepas do Mycobacterium bovis, atenuadas com glutamato de sódio. As subcepas utilizadas no Brasil são a Moureau – Rio de Janeiro, e a estirpe Moscow 361 I.",
+        "citacao": {
+          "secao": "12.2.1",
+          "pagina": 177
+        }
+      }
+    },
+    "documentoId": "manual-normas-vacinacao",
+    "versao": "2024-2ed-rev"
+  },
+  {
+    "slug": "hepatite-b",
+    "nome": "Vacina hepatite B (recombinante)",
+    "sigla": "HB",
+    "apelidos": [
+      "HB",
+      "hepatite B",
+      "hep B",
+      "VHB"
+    ],
+    "publicos": [
+      "crianca",
+      "adolescente",
+      "adulto",
+      "gestante",
+      "idoso"
+    ],
+    "secao": "12.2.2",
+    "paginaIni": 182,
+    "paginaFim": 185,
+    "campos": {
+      "indicacao": {
+        "consta": true,
+        "texto": "a vacina é indicada para a prevenção da infecção pelo vírus da hepatite B. O PNI recomenda a vacinação para toda população, conforme Calendário Nacional de Vacinação.",
+        "citacao": {
+          "secao": "12.2.2",
+          "pagina": 182
+        }
+      },
+      "idadeMinima": {
+        "consta": false
+      },
+      "esquema": {
+        "consta": true,
+        "texto": "Três doses.\n• Ao nascer: administre uma dose o mais precocemente possível, nas primeiras 24 horas, preferencialmente nas primeiras 12 horas, ainda na maternidade ou na primeira visita ao serviço de saúde, até 30 dias de vida.\n• Crianças menores de 1 ano: iniciar esquema de 3 doses com a vacina Penta [vacina adsorvida difteria, tétano, pertussis, hepatite B (recombinante) e Haemophilus influenzae B (conjugada)], aos 2 , 4 e 6 meses de idade.\n• Crianças de 1 ano até 6 anos 11 meses e 29 dias: sem comprovação ou com o esquema incompleto, iniciar ou complementar com a vacina Penta, conforme normatizações disponíveis na descrição das características e especificidades da vacina Penta.\nPessoas a partir de 7 anos de idade:\n• Sem comprovação vacinal: administrar 3 doses da vacina hepatite B com intervalo de 30 dias entre a primeira e a segunda dose e de 6 meses entre a primeira e a terceira dose (0, 1 e 6 meses).\n• Com esquema vacinal incompleto: não reiniciar o esquema, apenas completá-lo conforme situação encontrada.\n• Para gestantes em qualquer faixa etária e idade gestacional: administrar 3 doses da vacina hepatite B (0, 1 e 6 meses), considerando o histórico de vacinação anterior e os intervalos preconizados entre as doses. Caso não seja possível completar o esquema durante a gestação, este deverá ser concluído após o parto, preferencialmente ainda no puerpério.\nEm maiores de 7 anos, quando há interrupção do esquema de vacinação, ocasionando atraso na realização de doses da vacina hepatite B, o esquema de vacinação NÃO precisa ser reiniciado e recomenda-se utilizar o esquema acelerado, conforme descrito abaixo:\n• O intervalo mínimo entre a primeira e a segunda dose: 1 mês.\n• O intervalo mínimo entre a segunda e terceira dose: 2 meses.\n• O intervalo mínimo entre a primeira e terceira dose: 4 meses.\nLogo após o nascimento, os recém-nascidos (RNs) de mulheres com HBV (HBsAg reagente) devem receber imunoglobulina humana anti-hepatite B (IGHaHB) e a primeira dose do esquema da vacina hepatite B. As demais doses serão feitas aos 2, 4 e 6 meses, com a vacina Penta. Nesse caso, reforça-se a importância da vacina hepatite B ser administrada na sala de parto ou nas primeiras 12 horas e, se não for possível, em até 24 horas após o parto, podendo a imunoglobulina ser administrada no máximo até 7 dias de vida, pois essa ação previne a transmissão perinatal da hepatite B em mais de 90% dos RNs. Recomenda-se consultar o Protocolo Clínico e Diretrizes Terapêuticas para prevenção da Transmissão Vertical de HIV, Sífilis e Hepatites Virais.\nPara pessoas com condições clínicas especiais recomenda-se consultar o Manual dos Centros de Referência para Imunobiológicos Especiais (CRIE).\nO volume da dose da vacina hepatite B a ser administrada varia conforme a faixa etária e o fabricante, podendo ser sendo de 0,5 ou 1 ml.",
+        "citacao": {
+          "secao": "12.2.2",
+          "pagina": 182,
+          "paginaFim": 183
+        }
+      },
+      "contraindicacoes": {
+        "consta": true,
+        "texto": "além das contraindicações comuns a todo imunobiológico, a vacina hepatite B (recombinante) não possui contraindicações específicas.",
+        "citacao": {
+          "secao": "12.2.2",
+          "pagina": 182
+        }
+      },
+      "precaucoes": {
+        "consta": false
+      },
+      "via": {
+        "consta": true,
+        "texto": "a vacina é administrada por via intramuscular.\nEm crianças menores de 2 anos de idade, administrar preferencialmente no músculo vasto lateral da coxa ou no ventroglúteo. Em maiores de 2 anos, a administração pode ser realizada nas regiões que compreendem o músculo deltoide, no vasto lateral da coxa ou ventroglúteo.\nEm usuário portador de doenças hemorrágicas, a vacina pode ser administrada por via subcutânea. A região dorso glútea não deve ser utilizada na rotina para administração da vacina hepatite B, porém, quando não for possível aplicar em outro local essa região poderá ser utilizada com delimitação rigorosa.",
+        "citacao": {
+          "secao": "12.2.2",
+          "pagina": 183
+        }
+      },
+      "conservacao": {
+        "consta": true,
+        "texto": "a vacina é conservada de +2°C a +8°C (sendo ideal +5°C), e protegida da luz. Não congelar.",
+        "citacao": {
+          "secao": "12.2.2",
+          "pagina": 183
+        }
+      },
+      "preparo": {
+        "consta": true,
+        "texto": "além das orientações gerais de preparo das vacinas, devem ser observadas algumas orientações específicas para a vacina hepatite B:\n• Antes de aspirar cada dose, faça movimentos rotatórios com o frasco da vacina em sentido único, para homogeneização, evitando, assim, eventos adversos locais mais intensos, principalmente em razão da presença do hidróxido de alumínio como adjuvante.\n• Certifique-se de aspirar o volume correto indicado à faixa etária da pessoa que receberá a vacina.",
+        "citacao": {
+          "secao": "12.2.2",
+          "pagina": 184
+        }
+      },
+      "simultaneidade": {
+        "consta": true,
+        "texto": "a vacina hepatite B pode ser administrada simultaneamente com as demais vacinas do Calendário Nacional de Vacinação, sem necessidade de qualquer intervalo.",
+        "citacao": {
+          "secao": "12.2.2",
+          "pagina": 183
+        }
+      },
+      "aposAdministracao": {
+        "consta": true,
+        "texto": "além das orientações gerais dos procedimentos pós-administração das vacinas, devem ser observadas algumas orientações específicas para essa vacina:\n• Em pessoas com doenças hemorrágicas, imediatamente após a administração da vacina hepatite B, faça compressão por 5 minutos no local da aplicação com algodão seco.",
+        "citacao": {
+          "secao": "12.2.2",
+          "pagina": 184
+        }
+      },
+      "apresentacao": {
+        "consta": true,
+        "texto": "a vacina hepatite B (recombinante) é apresentada sob a forma líquida, em frasco unidose ou multidose.",
+        "citacao": {
+          "secao": "12.2.2",
+          "pagina": 182
+        }
+      },
+      "composicao": {
+        "consta": true,
+        "texto": "a vacina hepatite B (recombinante) contém o antígeno recombinante de superfície (HBsAg), que é purificado por vários métodos físico-químicos e adsorvido por hidróxido de alumínio, tendo o timerosal como conservante.",
+        "citacao": {
+          "secao": "12.2.2",
+          "pagina": 182
+        }
+      }
+    },
+    "documentoId": "manual-normas-vacinacao",
+    "versao": "2024-2ed-rev"
+  },
+  {
+    "slug": "penta",
+    "nome": "Vacina adsorvida difteria, tétano, pertussis, hepatite B (recombinante) e Haemophilus influenzae B (conjugada)",
+    "sigla": "Penta",
+    "apelidos": [
+      "Penta",
+      "pentavalente",
+      "DTP+Hib+HB",
+      "difteria",
+      "tétano",
+      "coqueluche",
+      "pertussis",
+      "hepatite B",
+      "Haemophilus influenzae b",
+      "Hib",
+      "tetano"
+    ],
+    "publicos": [
+      "crianca"
+    ],
+    "secao": "12.2.3",
+    "paginaIni": 185,
+    "paginaFim": 187,
+    "campos": {
+      "indicacao": {
+        "consta": true,
+        "texto": "é indicada para a prevenção da infecção por difteria, tétano, coqueluche, hepatite B e infecções causadas pelo Haemophilus influenzae b. Na rotina dos serviços, recomenda-se a vacinação de lactentes a partir de 2 meses e de crianças até 6 anos, 11 meses e 29 dias, conforme o Calendário Nacional de Vacinação.",
+        "citacao": {
+          "secao": "12.2.3",
+          "pagina": 185
+        }
+      },
+      "idadeMinima": {
+        "consta": true,
+        "texto": "em situações especiais o início do esquema poderá ser com 6 semanas (1 mês e 15 dias). Não deve ser admistrada antes desta idade, pois poderá induzir tolerância imunológica as doses adicionais aos componentes pertussis e HiB.",
+        "citacao": {
+          "secao": "12.2.3",
+          "pagina": 186
+        }
+      },
+      "esquema": {
+        "consta": true,
+        "texto": "o esquema corresponde a três doses, administradas aos 2, 4 e 6 meses de idade, com intervalo de 60 dias entre as doses, e mínimo de 30 dias. A terceira dose não deverá ser administrada antes dos 6 meses de idade. São necessárias doses de reforço com a vacina adsorvida difteria, tétano e pertussis (DTP), que devem ser administradas aos 15 meses (1º reforço) e aos 4 anos de idade (2º reforço), conforme estabelecido pelo Calendário Nacional de Vacinação.\nCrianças até 6 anos, 11 meses e 29 dias, sem comprovação ou com esquema vacinal incompleto, iniciar ou completar esquema com Penta.\nCaso não seja possível completar o esquema com a vacina Penta em crianças até 6 anos, 11 meses e 29 dias, deve-se completar o esquema com as vacinas dupla adulto (dT) e hepatite B monovalente, respeitando o intervalo preconizado entre as doses, conforme normatizações disponíveis na descrição das características e especificidades das respectivas vacinas.\nIdade mínima: em situações especiais o início do esquema poderá ser com 6 semanas (1 mês e 15 dias). Não deve ser admistrada antes desta idade, pois poderá induzir tolerância imunológica as doses adicionais aos componentes pertussis e HiB.\nIdade máxima: pode ser administrada até 6 anos, 11 meses e 29 dias.\nO volume a ser administrado é de 0,5 mL.",
+        "citacao": {
+          "secao": "12.2.3",
+          "pagina": 186
+        }
+      },
+      "contraindicacoes": {
+        "consta": true,
+        "texto": "além das contraindicações comuns a todo imunobiológico, a vacina Penta está contraindicada a partir de 7 anos de idade e também para crianças que apresentarem quadro neurológico em atividade ou quando, após dose anterior, a criança registrar qualquer das seguintes manifestações:\n• Convulsão nas primeiras 72 horas após a administração da vacina.\n• Episódio hipotônico-hiporresponsivo nas primeiras 48 horas após a administração da vacina.\n• Encefalopatia aguda grave depois de sete dias após a administração de dose anterior da vacina.\nNas situações supracitadas, encaminhar para o Centro de Imunobiológico Especial ou solicitar ao município o imunobiológico especial para continuidade do esquema.",
+        "citacao": {
+          "secao": "12.2.3",
+          "pagina": 185,
+          "paginaFim": 186
+        }
+      },
+      "precaucoes": {
+        "consta": false
+      },
+      "via": {
+        "consta": true,
+        "texto": "a vacina é administrada por via intramuscular. Em crianças menores de 2 anos de idade, administrar preferencialmente no músculo vasto lateral da coxa ou no ventroglúteo. Em maiores de 2 anos, a administração pode ser realizada nas regiões que compreendem o músculo deltoide, dorsoglúteo, no vasto lateral da coxa ou ventroglúteo.\nPara crianças, o músculo vasto lateral na coxa anterolateral é o preferido. O músculo deltoide pode ser usado se a massa muscular for adequada.\nDevido ao risco de menor resposta imune ao componente hepatite B, quando administrado no tecido subcutâneo em razão da maior quantidade de tecido adiposo, situação em que a vacina pode não ser inoculada no interior do músculo, não é recomendada a administração na região dorso glútea. Porém, em situações de má formação anatômica, não havendo possibilidade de administrar em outra região, excepcionalmente poderá ser utilizado a região dorsoglútea.",
+        "citacao": {
+          "secao": "12.2.3",
+          "pagina": 186,
+          "paginaFim": 187
+        }
+      },
+      "conservacao": {
+        "consta": true,
+        "texto": "a vacina deve ser conservada entre +2°C e +8°C (sendo ideal +5°C) e protegida da luz. Não congelar.",
+        "citacao": {
+          "secao": "12.2.3",
+          "pagina": 186
+        }
+      },
+      "preparo": {
+        "consta": true,
+        "texto": "além das orientações gerais de preparo das vacinas, devem ser observadas algumas orientações específicas para essa vacina:\n• Antes de aspirar cada dose, faça movimentos rotatórios com o frasco da vacina, em sentido único, para sua homogeneização, evitando, assim, eventos adversos locais mais intensos, principalmente em razão da presença do hidróxido de alumínio como adjuvante.",
+        "citacao": {
+          "secao": "12.2.3",
+          "pagina": 187
+        }
+      },
+      "simultaneidade": {
+        "consta": true,
+        "texto": "A vacina Penta pode ser administrada simultaneamente com as demais vacinas do Calendário Nacional de Vacinação do Ministério da Saúde, sem necessidade de qualquer intervalo entre as vacinas.",
+        "citacao": {
+          "secao": "12.2.3",
+          "pagina": 186
+        }
+      },
+      "aposAdministracao": {
+        "consta": true,
+        "texto": "além das orientações gerais de técnica de administração das vacinas, não há orientações específicas após a administração da vacina Penta.",
+        "citacao": {
+          "secao": "12.2.3",
+          "pagina": 187
+        }
+      },
+      "apresentacao": {
+        "consta": true,
+        "texto": "vacina adsorvida difteria, tétano, pertussis, hepatite B (recombinante) e Haemophilus influenzae B (conjugada) e Haemophilus influenzae B (vacina Penta) é apresentada sob a forma líquida em frascos uni ou multidoses dose.",
+        "citacao": {
+          "secao": "12.2.3",
+          "pagina": 185
+        }
+      },
+      "composicao": {
+        "consta": true,
+        "texto": "a vacina é composta pela combinação de toxoides purificados de difteria e tétano, suspensão celular inativada de Bordetella pertussis (células inteiras), antígeno de superfície da hepatite B (recombinante) e oligossacarídeos conjugados de Haemophilus influenzae B (conjugada). Tem como adjuvante o fosfato de alumínio e como conservante o timerosal.",
+        "citacao": {
+          "secao": "12.2.3",
+          "pagina": 185
+        }
+      }
+    },
+    "documentoId": "manual-normas-vacinacao",
+    "versao": "2024-2ed-rev"
+  },
+  {
+    "slug": "dtp",
+    "nome": "Vacina adsorvida difteria, tétano e pertussis",
+    "sigla": "DTP",
+    "apelidos": [
+      "DTP",
+      "tríplice bacteriana",
+      "difteria",
+      "tétano",
+      "coqueluche",
+      "pertussis",
+      "triplice bacteriana",
+      "tetano"
+    ],
+    "publicos": [
+      "crianca"
+    ],
+    "secao": "12.2.4",
+    "paginaIni": 187,
+    "paginaFim": 189,
+    "campos": {
+      "indicacao": {
+        "consta": true,
+        "texto": "a vacina protege contra a difteria, o tétano e a coqueluche. Está recomendada para crianças de um até 6 anos 11 meses e 29 dias de idade como dose de reforço do esquema básico da vacina Penta, conforme Calendário Nacional de Vacinação.",
+        "citacao": {
+          "secao": "12.2.4",
+          "pagina": 187
+        }
+      },
+      "idadeMinima": {
+        "consta": true,
+        "texto": "Está recomendada para crianças de um até 6 anos 11 meses e 29 dias de idade como dose de reforço do esquema básico da vacina Penta, conforme Calendário Nacional de Vacinação.",
+        "citacao": {
+          "secao": "12.2.4",
+          "pagina": 187
+        }
+      },
+      "esquema": {
+        "consta": true,
+        "texto": "o primeiro reforço deve ser administrado aos 15 meses e o segundo, aos 4 anos de idade.\nA idade máxima da criança para administrar as vacinas que possuem o componente pertussis de células inteiras (DTP) é 6 anos, 11 meses e 29 dias. A partir de 7 anos de idade, as doses necessárias serão administradas com a vacina adsorvida difteria e tétano adulto (dT).\nAo indicar a vacina DTP, considere as doses administradas anteriormente e não reinicie o esquema. Se o esquema básico não for iniciado ou completado até a idade de 6 anos, 11 meses e 29 dias, as doses necessárias serão administradas com a vacina adsorvida difteria e tétano adulto (dT). Em crianças entre 15 meses a 6 anos, 11 meses e 29 dias de idade, sem dose de reforço: deve-se administrar o 1º reforço, e agendar o 2º reforço com intervalo de seis meses. Deve-se atentar para o intervalo de seis meses entre as doses.\nEm crianças com 6 anos de idade sem nenhuma dose de reforço, deve-se administrar o 1º reforço. Na impossibilidade de manter o intervalo de seis meses entre as doses de reforço, deve-se agendar o primeiro reforço de dT a partir de 10 anos do primeiro reforço da DTP. Seguir com os reforços de dT a cada dez anos.\nNos comunicantes domiciliares e escolares de casos de difteria ou coqueluche menores de 7 anos de idade não vacinados, com esquema incompleto ou com situação vacinal desconhecida, atualize a situação vacinal conforme orientações do esquema da vacina Penta ou da DTP.\nO volume da vacina a ser administrado é de 0,5 mL.",
+        "citacao": {
+          "secao": "12.2.4",
+          "pagina": 188
+        }
+      },
+      "contraindicacoes": {
+        "consta": true,
+        "texto": "além das contraindicações comuns a todo imunobiológico, a vacina DTP está contraindicada a partir de 7 anos de idade e também para crianças que apresentarem quadro neurológico em atividade ou quando, após dose anterior, a criança registrar qualquer das seguintes manifestações:\n• Convulsão nas primeiras 72 horas após a administração da vacina.\n• Episódio hipotônico-hiporresponsivo nas primeiras 48 horas após a administração da vacina.\n• Encefalopatia aguda grave depois de sete dias após a administração de dose anterior da vacina.\nNas situações supracitadas, encaminhar para o Centro de Imunobiológico Especial ou solicitar ao município o imunobiológico especial para continuidade do esquema.",
+        "citacao": {
+          "secao": "12.2.4",
+          "pagina": 187,
+          "paginaFim": 188
+        }
+      },
+      "precaucoes": {
+        "consta": false
+      },
+      "via": {
+        "consta": true,
+        "texto": "a vacina é administrada por via intramuscular profunda.\nEm crianças menores de 2 anos de idade, administrar preferencialmente no músculo vasto lateral da coxa ou no ventroglúteo. Em maiores de 2 anos, a administração pode ser realizada nas regiões que compreendem o músculo deltoide, dorsoglúteo, no vasto lateral da coxa ou ventroglúteo.",
+        "citacao": {
+          "secao": "12.2.4",
+          "pagina": 188
+        }
+      },
+      "conservacao": {
+        "consta": true,
+        "texto": "a vacina é conservada entre +2°C e +8°C (sendo ideal +5°C), não podendo ser congelada, pois o congelamento provoca a perda de potência ou cristalização, aumentando o risco de eventos adversos.",
+        "citacao": {
+          "secao": "12.2.4",
+          "pagina": 188
+        }
+      },
+      "preparo": {
+        "consta": true,
+        "texto": "além das orientações gerais de preparo das vacinas, devem ser observadas algumas orientações específicas para essa vacina:\n• Antes de aspirar cada dose, faça movimentos rotatórios com o frasco da vacina em sentido único, para sua homogeneização, evitando, assim, eventos adversos locais mais intensos, principalmente em razão da presença do hidróxido de alumínio como adjuvante.",
+        "citacao": {
+          "secao": "12.2.4",
+          "pagina": 189
+        }
+      },
+      "simultaneidade": {
+        "consta": true,
+        "texto": "a vacina DTP pode ser administrada simultaneamente com as demais vacinas do Calendário Nacional de Vacinação, sem necessidade de qualquer intervalo entre as vacinas.",
+        "citacao": {
+          "secao": "12.2.4",
+          "pagina": 188
+        }
+      },
+      "aposAdministracao": {
+        "consta": true,
+        "texto": "além das orientações gerais após a administração das vacinas, não há orientações específicas após a administração dessa vacina.",
+        "citacao": {
+          "secao": "12.2.4",
+          "pagina": 189
+        }
+      },
+      "apresentacao": {
+        "consta": true,
+        "texto": "a vacina adsorvida difteria, tétano e pertussis (DTP ou tríplice bacteriana) é apresentada sob a forma líquida, em frasco multidose.",
+        "citacao": {
+          "secao": "12.2.4",
+          "pagina": 187
+        }
+      },
+      "composicao": {
+        "consta": true,
+        "texto": "esta vacina é composta pela combinação de toxoides purificados de difteria e tétano e suspensão celular inativada de Bordetella pertussis (células inteiras), tendo o hidróxido de alumínio como adjuvante e o timerosal como conservante.",
+        "citacao": {
+          "secao": "12.2.4",
+          "pagina": 187
+        }
+      }
+    },
+    "documentoId": "manual-normas-vacinacao",
+    "versao": "2024-2ed-rev"
+  },
+  {
+    "slug": "vip",
+    "nome": "Vacina poliomielite 1, 2 e 3 (inativada)",
+    "sigla": "VIP",
+    "apelidos": [
+      "VIP",
+      "pólio inativada",
+      "poliomielite",
+      "paralisia infantil",
+      "Salk",
+      "polio inativada"
+    ],
+    "publicos": [
+      "crianca"
+    ],
+    "secao": "12.2.5",
+    "paginaIni": 189,
+    "paginaFim": 190,
+    "campos": {
+      "indicacao": {
+        "consta": true,
+        "texto": "a VIP é indicada para prevenir contra a poliomielite causada por vírus dos tipos 1, 2 e 3. A vacinação é recomendada para crianças aos 2, 4 e 6 meses, oportunamente, e para o resgate de não vacinados, até 4 anos, 11 meses e 29 dias de idade, como doses do esquema básico, conforme Calendário Nacional de Vacinação.",
+        "citacao": {
+          "secao": "12.2.5",
+          "pagina": 189
+        }
+      },
+      "idadeMinima": {
+        "consta": false
+      },
+      "esquema": {
+        "consta": true,
+        "texto": "essa vacina é administrada em esquema de três doses, aos 2, 4 e 6 meses de idade, com intervalo de 60 dias entre as doses e mínimo de 30 dias.\nPara criança filha de mãe HIV positivo, administre somente a vacina VIP inclusive nos reforços, mesmo antes da definição diagnóstica.\nO volume da vacina a ser administrado é de 0,5mL.",
+        "citacao": {
+          "secao": "12.2.5",
+          "pagina": 189
+        }
+      },
+      "contraindicacoes": {
+        "consta": true,
+        "texto": "além das contraindicações comuns a todo imunobiológico, não há contraindicações específicas para a VIP.",
+        "citacao": {
+          "secao": "12.2.5",
+          "pagina": 189
+        }
+      },
+      "precaucoes": {
+        "consta": false
+      },
+      "via": {
+        "consta": true,
+        "texto": "a vacina é administrada por via intramuscular em crianças menores de 2 anos no músculo vasto lateral da coxa ou no ventroglúteo, nos maiores de 2 anos, a administração pode ser realizada nas regiões que compreendem o músculo deltoide, dorsoglúteo, no vasto lateral da coxa ou ventroglúteo.\nA via subcutânea também pode ser usada em situações especiais, como casos de doenças hemorrágicas.",
+        "citacao": {
+          "secao": "12.2.5",
+          "pagina": 190
+        }
+      },
+      "conservacao": {
+        "consta": true,
+        "texto": "a VIP deve ser conservada de +2°C a +8°C (sendo ideal +5°C) e protegida da luz. Não congelar.",
+        "citacao": {
+          "secao": "12.2.5",
+          "pagina": 189
+        }
+      },
+      "preparo": {
+        "consta": true,
+        "texto": "além das orientações gerais de técnica de administração das vacinas, algumas orientações específicas devem ser observadas para a administração dessa vacina:\n• Antes de aspirar cada dose, faça movimentos rotatórios com o frasco da vacina em sentido único, para sua homogeneização, minimizando o risco de eventos adversos locais mais intensos, principalmente em razão da presença do hidróxido de alumínio como adjuvante.",
+        "citacao": {
+          "secao": "12.2.5",
+          "pagina": 190
+        }
+      },
+      "simultaneidade": {
+        "consta": true,
+        "texto": "a VIP pode ser administrada simultaneamente com as demais vacinas do Calendário Nacional de Vacinação, sem necessidade de qualquer intervalo.",
+        "citacao": {
+          "secao": "12.2.5",
+          "pagina": 189
+        }
+      },
+      "aposAdministracao": {
+        "consta": true,
+        "texto": "além das orientações gerais a serem adotadas após a administração das vacinas, não há orientações específicas.",
+        "citacao": {
+          "secao": "12.2.5",
+          "pagina": 190
+        }
+      },
+      "apresentacao": {
+        "consta": true,
+        "texto": "a vacina poliomielite 1, 2 e 3 (inativada) é apresentada sob a forma líquida em frasco multidose.",
+        "citacao": {
+          "secao": "12.2.5",
+          "pagina": 189
+        }
+      },
+      "composicao": {
+        "consta": true,
+        "texto": "a VIP contém os vírus da poliomielite dos tipos 1, 2 e 3, obtidos em cultura celular e inativados por formaldeído. Contém hidróxido de alumínio como adjuvante.",
+        "citacao": {
+          "secao": "12.2.5",
+          "pagina": 189
+        }
+      }
+    },
+    "documentoId": "manual-normas-vacinacao",
+    "versao": "2024-2ed-rev"
+  },
+  {
+    "slug": "vopb",
+    "nome": "Vacina poliomielite 1 e 3 (atenuada)",
+    "sigla": "VOPb",
+    "apelidos": [
+      "VOPb",
+      "VOP",
+      "gotinha",
+      "pólio oral",
+      "poliomielite",
+      "paralisia infantil",
+      "Sabin",
+      "polio oral"
+    ],
+    "publicos": [
+      "crianca"
+    ],
+    "secao": "12.2.6",
+    "paginaIni": 190,
+    "paginaFim": 192,
+    "campos": {
+      "indicacao": {
+        "consta": true,
+        "texto": "a VOPb é indicada como reforço para prevenir a poliomielite causada por vírus dos tipos 1 e 3. A vacinação é recomendada para crianças de 15 meses até menores de 5 anos (4 anos 11 meses e 29 dias) de idade como dose de reforço, conforme Calendário Nacional de Vacinação.",
+        "citacao": {
+          "secao": "12.2.6",
+          "pagina": 190
+        }
+      },
+      "idadeMinima": {
+        "consta": true,
+        "texto": "A vacinação é recomendada para crianças de 15 meses até menores de 5 anos (4 anos 11 meses e 29 dias) de idade como dose de reforço, conforme Calendário Nacional de Vacinação.",
+        "citacao": {
+          "secao": "12.2.6",
+          "pagina": 190
+        }
+      },
+      "esquema": {
+        "consta": true,
+        "texto": "duas doses de reforço, sendo o primeiro aos 15 meses e o segundo aos 4 anos de idade. O primeiro reforço deve ser administrado com intervalo mínimo de seis meses após a última dose do esquema básico (terceira dose de VIP). Entre o primeiro e o segundo reforço, mantenha o intervalo mínimo de seis meses. Na rotina dos serviços, a vacina é recomendada para crianças até 4 anos 11 meses e 29 dias. Cada dose da vacina corresponde a duas gotas.\nNÃO REPITA a dose se a criança regurgitar, cuspir ou vomitar.\nPara usuários com 5 anos de idade ou mais sem comprovação vacinal ou com esquema incompleto, deve-se administrar a vacina VOP, excepcionalmente, em situação de viagem para áreas com recomendação de vacinação, devido à circulação viral. As áreas com circulação de poliovírus devem ser consultadas no site da Anvisa. Administre as doses da VOP com intervalo de 60 dias entre elas, em um mínimo de 30 dias. Deve-se considerar a situação vacinal encontrada.",
+        "citacao": {
+          "secao": "12.2.6",
+          "pagina": 191
+        }
+      },
+      "contraindicacoes": {
+        "consta": true,
+        "texto": "além das contraindicações comuns a todo imunobiológico, a VOPb está contraindicada nas seguintes situações:\n• Usuários com imunodeficiência humoral ou mediada por células com neoplasias ou usuários que estão fazendo uso de terapia imunossupressora.\n• Usuários que apresentaram poliomielite paralítica associada à dose anterior desta mesma vacina.\n• Usuários que estejam em contato domiciliar com pessoas imunodeficientes suscetíveis.\n• Lactentes e crianças internadas em unidade de terapia intensiva (UTI).",
+        "citacao": {
+          "secao": "12.2.6",
+          "pagina": 190
+        }
+      },
+      "precaucoes": {
+        "consta": false
+      },
+      "via": {
+        "consta": true,
+        "texto": "a vacina é administrada por via oral.",
+        "citacao": {
+          "secao": "12.2.6",
+          "pagina": 191
+        }
+      },
+      "conservacao": {
+        "consta": true,
+        "texto": "deve ser conservada de +2°C a +8°C (sendo ideal +5°C) e protegida da luz. Não congelar.",
+        "citacao": {
+          "secao": "12.2.6",
+          "pagina": 191
+        }
+      },
+      "preparo": {
+        "consta": true,
+        "texto": "além das orientações gerais para o preparo das vacinas, não há orientações específicas.",
+        "citacao": {
+          "secao": "12.2.6",
+          "pagina": 191
+        }
+      },
+      "simultaneidade": {
+        "consta": true,
+        "texto": "a VOPb pode ser administrada simultaneamente com as demais vacinas do Calendário Nacional de Vacinação, sem necessidade de qualquer intervalo.",
+        "citacao": {
+          "secao": "12.2.6",
+          "pagina": 191
+        }
+      },
+      "aposAdministracao": {
+        "consta": true,
+        "texto": "além das orientações gerais após a administração das vacinas, não há orientações específicas.",
+        "citacao": {
+          "secao": "12.2.6",
+          "pagina": 192
+        }
+      },
+      "apresentacao": {
+        "consta": true,
+        "texto": "a vacina poliomielite 1 e 3 (atenuada) é apresentada sob a forma líquida em bisnaga plástica, multidose.",
+        "citacao": {
+          "secao": "12.2.6",
+          "pagina": 190
+        }
+      },
+      "composicao": {
+        "consta": true,
+        "texto": "a vacina é bivalente, ou seja, contém dois tipos (1 e 3) de poliovírus. Tem como adjuvante o cloreto de magnésio e como conservantes a estreptomicina e a eritromicina.",
+        "citacao": {
+          "secao": "12.2.6",
+          "pagina": 190
+        }
+      }
+    },
+    "documentoId": "manual-normas-vacinacao",
+    "versao": "2024-2ed-rev"
+  },
+  {
+    "slug": "pneumococica-10",
+    "nome": "Vacina pneumocócica 10-valente (conjugada)",
+    "sigla": "VPC10",
+    "apelidos": [
+      "VPC10",
+      "pneumo 10",
+      "pneumocócica conjugada",
+      "pneumonia",
+      "meningite",
+      "otite",
+      "pneumococo",
+      "pneumococica conjugada"
+    ],
+    "publicos": [
+      "crianca"
+    ],
+    "secao": "12.2.7",
+    "paginaIni": 192,
+    "paginaFim": 193,
+    "campos": {
+      "indicacao": {
+        "consta": true,
+        "texto": "a vacina pneumocócica 10-valente (conjugada) é indicada para prevenir infecções invasivas (sepse, meningite, pneumonia e bacteremia) e otite média aguda (OMA) causadas pelos dez sorotipos de Streptococus pneumoniae, contidos na vacina. A vacinação é recomendada para crianças aos 2 e 4 meses, oportunamente, e para o resgate de não vacinados até 4 anos, 11 meses e 29 dias de idade, conforme Calendário Nacional de Vacinação.",
+        "citacao": {
+          "secao": "12.2.7",
+          "pagina": 192
+        }
+      },
+      "idadeMinima": {
+        "consta": false
+      },
+      "esquema": {
+        "consta": true,
+        "texto": "duas doses e reforço. Deve ser administrada aos 2 e 4 meses de idade, com intervalo de 60 dias entre as doses e mínimo de 30 dias e reforço aos 12 meses.\n• Crianças que iniciaram o esquema básico após 4 meses de idade, devem completá-lo até 12 meses, com intervalo mínimo de 30 dias entre as doses.\n• O reforço deve ser administrado, preferencialmente, aos 12 meses, oportunamente entre 12 e 4 anos, 11 meses e 29 dias. Administre o reforço com intervalo mínimo de 60 dias após a última dose.\n• Em crianças entre 12 meses e menores de 5 anos de idade (4 anos, 11 meses e 29 dias) sem comprovação vacinal ou com esquema incompleto, administre uma única dose.\n• Para as crianças de 2 meses e menores de 5 anos de idade (4 anos, 11 meses e 29 dias), com indicação clínica especial manter esquema de três doses e reforço, conforme as indicações do CRIE.\nRecomenda-se que o esquema vacinal seja concluído com o mesmo produto. No entanto, na indisponibilidade do produto, pode haver intercambiabilidade de vacinas e as crianças que iniciaram o esquema vacinal com a vacina pneumocócica 10-valente (conjugada) podem completar com a vacina 13-valente ou vice-versa, não perdendo assim a oportunidade de vacinação.\nO volume a ser administrado é de 0,5 mL.",
+        "citacao": {
+          "secao": "12.2.7",
+          "pagina": 192,
+          "paginaFim": 193
+        }
+      },
+      "contraindicacoes": {
+        "consta": true,
+        "texto": "além das contraindicações comuns a todo imunobiológico, não há contraindicações específicas.",
+        "citacao": {
+          "secao": "12.2.7",
+          "pagina": 192
+        }
+      },
+      "precaucoes": {
+        "consta": false
+      },
+      "via": {
+        "consta": true,
+        "texto": "é administrada por via intramuscular profunda em crianças menores de 2 anos no músculo vasto lateral da coxa ou ventroglúteo e, nos maiores de 2 anos, a administração pode ser realizada nas regiões que compreendem o músculo deltoide, dorsoglúteo, no vasto lateral da coxa ou ventroglúteo.",
+        "citacao": {
+          "secao": "12.2.7",
+          "pagina": 193
+        }
+      },
+      "conservacao": {
+        "consta": true,
+        "texto": "deve ser conservada de +2°C a +8°C (sendo ideal +5°C) e protegida da luz. Não congelar.",
+        "citacao": {
+          "secao": "12.2.7",
+          "pagina": 193
+        }
+      },
+      "preparo": {
+        "consta": true,
+        "texto": "além das orientações gerais para o preparo das vacinas, não há orientações específicas.",
+        "citacao": {
+          "secao": "12.2.7",
+          "pagina": 193
+        }
+      },
+      "simultaneidade": {
+        "consta": true,
+        "texto": "pode ser administrada simultaneamente com as demais vacinas do Calendário Nacional de Vacinação, sem necessidade de qualquer intervalo.",
+        "citacao": {
+          "secao": "12.2.7",
+          "pagina": 193
+        }
+      },
+      "aposAdministracao": {
+        "consta": true,
+        "texto": "além das orientações gerais após a administração das vacinas, não há orientações específicas.",
+        "citacao": {
+          "secao": "12.2.7",
+          "pagina": 193
+        }
+      },
+      "apresentacao": {
+        "consta": true,
+        "texto": "a vacina pneumocócica 10-valente (conjugada) é apresentada sob a forma líquida em frasco unidose.",
+        "citacao": {
+          "secao": "12.2.7",
+          "pagina": 192
+        }
+      },
+      "composicao": {
+        "consta": true,
+        "texto": "a vacina pneumocócica 10-valente (conjugada) é preparada a partir de polissacarídeos capsulares bacterianos purificados do Streptococcus pneumoniae (pneumococo), com dez sorotipos de pneumococo (1, 4, 5, 6B, 7F, 9V, 14, 18C, 19F e 23F).",
+        "citacao": {
+          "secao": "12.2.7",
+          "pagina": 192
+        }
+      }
+    },
+    "documentoId": "manual-normas-vacinacao",
+    "versao": "2024-2ed-rev"
+  },
+  {
+    "slug": "rotavirus",
+    "nome": "Vacina rotavírus humano G1P[8] (atenuada)",
+    "sigla": "ROTA",
+    "apelidos": [
+      "ROTA",
+      "VRH",
+      "rotavírus",
+      "diarreia",
+      "gastroenterite",
+      "rotavirus"
+    ],
+    "publicos": [
+      "crianca"
+    ],
+    "secao": "12.2.8",
+    "paginaIni": 193,
+    "paginaFim": 195,
+    "campos": {
+      "indicacao": {
+        "consta": true,
+        "texto": "a vacina rotavírus é indicada para a prevenção de gastroenterites causadas por rotavírus dos sorotipos G1. Embora seja monovalente, a vacina oferece proteção cruzada contra outros sorotipos de rotavírus que não sejam G1 (G2, G3, G4, G9). A vacinação é recomendada para crianças exclusivamente na faixa etária indicada no esquema de vacinação.\nA vacina ROTAVÍRUS não está contraindicada para:\n• Crianças expostas, durante a gestação, ao uso de anticorpo monoclonal pela mãe, por exemplo, anti-TNFs e rituximabe.\n• Criança com alergia ou intolerância à proteína do leite de vaca.\n• Crianças que convivem com pessoas imunocomprometidas no domicílio.",
+        "citacao": {
+          "secao": "12.2.8",
+          "pagina": 194
+        }
+      },
+      "idadeMinima": {
+        "consta": true,
+        "texto": "A primeira dose pode ser administrada a partir de 1 mês e 15 dias até 3 meses e 15 dias de idade.",
+        "citacao": {
+          "secao": "12.2.8",
+          "pagina": 194
+        }
+      },
+      "esquema": {
+        "consta": true,
+        "texto": "o esquema corresponde a duas doses, administradas aos 2 e 4 meses de idade. A primeira dose pode ser administrada a partir de 1 mês e 15 dias até 3 meses e 15 dias de idade. A segunda dose pode ser administrada a partir de 3 meses e 15 dias até 7 meses e 29 dias de idade. Mantenha intervalo mínimo de 30 dias entre as doses.\nNos casos em que a criança NÃO receber a primeira dose até a idade máxima recomendada, perderá a oportunidade de ser vacinada contra o rotavírus.\nO volume a ser administrado por via oral corresponde a todo o conteúdo da bisnaga que é 1,5 mL.\nNão se recomenda a intercambialidade de vacinas rotavírus de diferentes laboratórios produtores devido à diferença de composição entre as vacinas.",
+        "citacao": {
+          "secao": "12.2.8",
+          "pagina": 194
+        }
+      },
+      "contraindicacoes": {
+        "consta": true,
+        "texto": "além das contraindicações comuns a todo imunobiológico, a vacina rotavírus está contraindicada:\n• Na presença de imunodepressão severa.\n• Na vigência do uso de corticosteroides em doses imunossupressoras ou quimioterápicos.\n• Para crianças com histórico de invaginação intestinal ou com malformação congênita não corrigida do trato gastrointestinal.\nPara crianças fora da faixa etária preconizada.",
+        "citacao": {
+          "secao": "12.2.8",
+          "pagina": 194
+        }
+      },
+      "precaucoes": {
+        "consta": true,
+        "texto": "criança com quadro agudo de gastroenterite (vômitos, diarreia e febre), adiar a vacinação até o desaparecimento dos sinais e sintomas.",
+        "citacao": {
+          "secao": "12.2.8",
+          "pagina": 194
+        }
+      },
+      "via": {
+        "consta": true,
+        "texto": "a vacina rotavírus humano é administrada exclusivamente por via oral.",
+        "citacao": {
+          "secao": "12.2.8",
+          "pagina": 195
+        }
+      },
+      "conservacao": {
+        "consta": true,
+        "texto": "a vacina rotavírus humano é conservada entre +2°C a +8°C (sendo ideal +5°C), não podendo ser congelada, pois o congelamento provoca a perda de potência ou cristalização, aumentando o risco de eventos adversos.",
+        "citacao": {
+          "secao": "12.2.8",
+          "pagina": 195
+        }
+      },
+      "preparo": {
+        "consta": true,
+        "texto": "além das orientações gerais para o preparo das vacinas, não há orientações específicas.",
+        "citacao": {
+          "secao": "12.2.8",
+          "pagina": 195
+        }
+      },
+      "simultaneidade": {
+        "consta": true,
+        "texto": "a vacina rotavírus humano pode ser administrada simultaneamente com as demais vacinas do Calendário Nacional de Vacinação, sem necessidade de qualquer intervalo.",
+        "citacao": {
+          "secao": "12.2.8",
+          "pagina": 195
+        }
+      },
+      "aposAdministracao": {
+        "consta": true,
+        "texto": "além das orientações gerais após a administração das vacinas, deve ser observada a orientação específica após a administração dessa vacina: Se a criança regurgitar, cuspir ou vomitar após a vacinação, não repita a dose. Nesses casos, considere a dose válida.\nCrianças em utilização de sonda para alimentação por diagnóstico clínico que não contraindica a vacinação com a ROTA: deve-se avaliar a capacidade de deglutição e, se possível, administrar pausadamente pequenas quantidades da vacina, aguardando a deglutição. Se não for possível a administração por via oral, a sonda de alimentação pode ser utilizada, desde que seja possível a conexão direta entre a bisnaga e a sonda, conforme protocolo institucional de administração de medicamentos por sonda para alimentação.",
+        "citacao": {
+          "secao": "12.2.8",
+          "pagina": 195
+        }
+      },
+      "apresentacao": {
+        "consta": true,
+        "texto": "a vacina rotavírus é apresentada na forma líquida, em bisnaga plástica, unidose.",
+        "citacao": {
+          "secao": "12.2.8",
+          "pagina": 193
+        }
+      },
+      "composicao": {
+        "consta": true,
+        "texto": "a vacina é constituída por um sorotipo do rotavírus humano atenuado da cepa (RIX4414). Apresenta como excipientes a sacarose e o adipato dissódico.",
+        "citacao": {
+          "secao": "12.2.8",
+          "pagina": 193
+        }
+      }
+    },
+    "documentoId": "manual-normas-vacinacao",
+    "versao": "2024-2ed-rev"
+  },
+  {
+    "slug": "meningococica-c",
+    "nome": "Vacina meningocócica C (Conjugada)",
+    "sigla": "MenC",
+    "apelidos": [
+      "MenC",
+      "meningo C",
+      "meningite C",
+      "meningite",
+      "doença meningocócica",
+      "doenca meningococica"
+    ],
+    "publicos": [
+      "crianca"
+    ],
+    "secao": "12.2.9",
+    "paginaIni": 195,
+    "paginaFim": 197,
+    "campos": {
+      "indicacao": {
+        "consta": true,
+        "texto": "a vacina meningocócica C (conjugada) está indicada para a prevenção da doença sistêmica causada pela Neisseria meningitidis do sorogrupo C. A vacinação é recomendada para crianças aos 3 e 5 meses, oportunamente, e para o resgate de não vacinados menores de 5 anos de idade (4 anos, 11 meses e 29 dias).",
+        "citacao": {
+          "secao": "12.2.9",
+          "pagina": 195
+        }
+      },
+      "idadeMinima": {
+        "consta": false
+      },
+      "esquema": {
+        "consta": true,
+        "texto": "duas doses e reforço. Administre aos 3 e 5 meses de idade, com intervalo de 60 dias entre as doses e mínimo de 30 dias. Primeiro reforço aos 12 meses de idade.\n• Crianças que iniciaram o esquema básico após 5 meses de idade, devem completá-lo até 12 meses, com intervalo mínimo de 30 dias entre as doses.\n• O reforço deve ser administrado, preferencialmente, aos 12 meses, oportunamente entre 12 e 4 anos, 11 meses e 29 dias com intervalo mínimo de 60 dias após a última dose.\n• Criança entre 12 meses e menores de 5 anos de idade (4 anos 11 meses e 29 dias), com esquema completo de duas doses, mas sem a dose de reforço, administre o reforço.\n• Criança entre 12 meses e menores de 5 anos de idade (4 anos 11 meses e 29 dias), sem comprovação vacinal, administrar uma única dose.\n• Criança entre 12 meses e menores de 5 anos de idade (4 anos 11 meses e 29 dias), com comprovação vacinal de uma dose, administrar uma dose de reforço.\nO volume a ser administrado é de 0,5 mL.",
+        "citacao": {
+          "secao": "12.2.9",
+          "pagina": 196
+        }
+      },
+      "contraindicacoes": {
+        "consta": true,
+        "texto": "além das contraindicações comuns a todo imunobiológico, não há contraindicações específicas para a vacina meningocócica C (conjugada).",
+        "citacao": {
+          "secao": "12.2.9",
+          "pagina": 196
+        }
+      },
+      "precaucoes": {
+        "consta": false
+      },
+      "via": {
+        "consta": true,
+        "texto": "é administrada por via intramuscular profunda em crianças menores de 2 anos no ventroglúteo ou músculo vasto lateral da coxa e, nos maiores de 2 anos, a administração pode ser realizada nas regiões que compreendem o músculo deltoide, dorsoglúteo, no vasto lateral da coxa ou ventroglúteo.",
+        "citacao": {
+          "secao": "12.2.9",
+          "pagina": 196
+        }
+      },
+      "conservacao": {
+        "consta": true,
+        "texto": "deve ser conservada de +2°C a +8°C (sendo ideal +5°C) e protegida da luz. Não congelar.",
+        "citacao": {
+          "secao": "12.2.9",
+          "pagina": 196
+        }
+      },
+      "preparo": {
+        "consta": true,
+        "texto": "além das orientações gerais para o preparo das vacinas, devem ser observadas algumas orientações específicas para o preparo dessa vacina:\n• Antes de aspirar cada dose ou para seringas preenchidas, faça movimentos rotatórios em sentido único com o frasco da vacina para sua homogeneização, evitando, assim, reações locais mais intensas, principalmente em razão da presença do hidróxido de alumínio como adjuvante.",
+        "citacao": {
+          "secao": "12.2.9",
+          "pagina": 196
+        }
+      },
+      "simultaneidade": {
+        "consta": true,
+        "texto": "pode ser administrada simultaneamente com as demais vacinas do Calendário Nacional de Vacinação, sem necessidade de qualquer intervalo.",
+        "citacao": {
+          "secao": "12.2.9",
+          "pagina": 196
+        }
+      },
+      "aposAdministracao": {
+        "consta": true,
+        "texto": "Além das orientações gerais após a administração das vacinas, não há orientações específicas.",
+        "citacao": {
+          "secao": "12.2.9",
+          "pagina": 197
+        }
+      },
+      "apresentacao": {
+        "consta": true,
+        "texto": "a vacina meningocócica C (conjugada) é apresentada na forma líquida, em frasco-ampola ou seringa preenchida unidose.",
+        "citacao": {
+          "secao": "12.2.9",
+          "pagina": 195
+        }
+      },
+      "composicao": {
+        "consta": true,
+        "texto": "a vacina meningocócica C (conjugada) é constituída por polissacarídeos capsulares purificados da Neisseria meningitidis do sorogrupo C. Tem como adjuvante o hidróxido de alumínio.",
+        "citacao": {
+          "secao": "12.2.9",
+          "pagina": 195
+        }
+      }
+    },
+    "documentoId": "manual-normas-vacinacao",
+    "versao": "2024-2ed-rev"
+  },
+  {
+    "slug": "meningococica-acwy",
+    "nome": "Vacina meningocócica ACWY (conjugada)",
+    "sigla": "MenACWY",
+    "apelidos": [
+      "MenACWY",
+      "meningo ACWY",
+      "ACWY",
+      "meningite",
+      "doença meningocócica",
+      "doenca meningococica"
+    ],
+    "publicos": [
+      "adolescente"
+    ],
+    "secao": "12.2.10",
+    "paginaIni": 197,
+    "paginaFim": 198,
+    "campos": {
+      "indicacao": {
+        "consta": true,
+        "texto": "a vacina meningocócica ACWY (conjugada) está indicada para a prevenção da doença sistêmica causada pela Neisseria meningitidis do sorogrupo ACWY. A vacinação é recomendada para adolescentes entre 11 e 14 anos de idade. Também indicada no CRIE para pessoas com condições clínicas especiais, em conformidade com as normas do Manual do CRIE.",
+        "citacao": {
+          "secao": "12.2.10",
+          "pagina": 197
+        }
+      },
+      "idadeMinima": {
+        "consta": true,
+        "texto": "A vacinação é recomendada para adolescentes entre 11 e 14 anos de idade.",
+        "citacao": {
+          "secao": "12.2.10",
+          "pagina": 197
+        }
+      },
+      "esquema": {
+        "consta": true,
+        "texto": "Uma dose: o volume da vacina a ser administrado é de 0,5 mL.",
+        "citacao": {
+          "secao": "12.2.10",
+          "pagina": 197
+        }
+      },
+      "contraindicacoes": {
+        "consta": true,
+        "texto": "além das contraindicações comuns a todo imunobiológico, a vacina meningocócica ACWY (conjugada) não deve ser administrada em gestante, salvo em situação de risco epidemiológico.",
+        "citacao": {
+          "secao": "12.2.10",
+          "pagina": 197
+        }
+      },
+      "precaucoes": {
+        "consta": false
+      },
+      "via": {
+        "consta": true,
+        "texto": "a administração pode ser realizada nas regiões que compreendem o músculo deltoide, dorsoglúteo, no vasto lateral da coxa ou ventroglúteo.",
+        "citacao": {
+          "secao": "12.2.10",
+          "pagina": 197
+        }
+      },
+      "conservacao": {
+        "consta": true,
+        "texto": "as vacinas são conservadas de +2°C e +8°C (sendo ideal +5°C), não podendo ser congelada, pois o congelamento provoca a perda de potência ou cristalização, aumentando o risco de eventos adversos.",
+        "citacao": {
+          "secao": "12.2.10",
+          "pagina": 197
+        }
+      },
+      "preparo": {
+        "consta": true,
+        "texto": "além das orientações gerais para o preparo das vacinas, deve ser observada a seguinte orientação específica para o preparo dessas vacinas:\n• Antes de aspirar cada dose ou para seringas preenchidas, faça movimentos rotatórios suaves com o frasco da vacina em sentido único, para sua homogeneização, evitando, assim, eventos adversos locais mais intensos, principalmente em razão da presença do hidróxido de alumínio como adjuvante.",
+        "citacao": {
+          "secao": "12.2.10",
+          "pagina": 197
+        }
+      },
+      "simultaneidade": {
+        "consta": true,
+        "texto": "pode ser administrada simultaneamente com as demais vacinas do Calendário Nacional de Vacinação, sem necessidade de qualquer intervalo.",
+        "citacao": {
+          "secao": "12.2.10",
+          "pagina": 197
+        }
+      },
+      "aposAdministracao": {
+        "consta": true,
+        "texto": "além das orientações gerais após a administração das vacinas, não há orientações específicas.",
+        "citacao": {
+          "secao": "12.2.10",
+          "pagina": 198
+        }
+      },
+      "apresentacao": {
+        "consta": true,
+        "texto": "a vacina meningocócica ACWY (conjugada) é apresentada em frasco-ampola ou seringa preenchida unidose.",
+        "citacao": {
+          "secao": "12.2.10",
+          "pagina": 197
+        }
+      },
+      "composicao": {
+        "consta": true,
+        "texto": "a vacina meningocócica ACWY (conjugada) é constituída por polissacarídeos capsulares purificados da Neisseria meningitidis do sorogrupo ACWY, conjugados a uma proteína que, dependendo do fabricante, pode ser o toxoide tetânico, diftérico, ou o mutante atóxico da toxina diftérica, chamado CRM-197.",
+        "citacao": {
+          "secao": "12.2.10",
+          "pagina": 197
+        }
+      }
+    },
+    "documentoId": "manual-normas-vacinacao",
+    "versao": "2024-2ed-rev"
+  },
+  {
+    "slug": "febre-amarela",
+    "nome": "Vacina febre amarela (atenuada)",
+    "sigla": "VFA",
+    "apelidos": [
+      "VFA",
+      "FA",
+      "febre amarela",
+      "CIVP",
+      "certificado internacional"
+    ],
+    "publicos": [
+      "crianca",
+      "adolescente",
+      "adulto"
+    ],
+    "secao": "12.2.11",
+    "paginaIni": 198,
+    "paginaFim": 203,
+    "campos": {
+      "indicacao": {
+        "consta": true,
+        "texto": "esta indicada para prevenir a febre amarela.\nA população-alvo para vacinação são as pessoas entre 9 meses de vida a 59 anos de idade, conforme Calendário Nacional de Vacinação.\nDestaca-se que esta vacina está inserida nas recomendações do Regulamento Sanitário Internacional (RSI/2005), que prevê a possibilidade de exigência do Certificado Internacional de Vacinação e Profilaxia (CIVP), documento que comprova a vacinação contra a febre amarela, para entrada de viajantes em países-membros. Para emissão do CIVP, a vacina deve ser administrada com antecedência mínima de dez dias da data da viagem.\nDessa forma, as anotações feitas pelo serviço de saúde no comprovante de vacinação (data da administração, lote, validade da vacina, assinatura legível e carimbo do vacinador) são imprescindíveis para a emissão do CIVP. Diante do registro incompleto ou ilegível das informações no cartão de vacinação, quando possível, faça contato com o serviço de saúde no qual o usuário recebeu a vacina para tentar resgatar as informações antes de realizar a revacinação.",
+        "citacao": {
+          "secao": "12.2.11",
+          "pagina": 198
+        }
+      },
+      "idadeMinima": {
+        "consta": true,
+        "texto": "A população-alvo para vacinação são as pessoas entre 9 meses de vida a 59 anos de idade, conforme Calendário Nacional de Vacinação.",
+        "citacao": {
+          "secao": "12.2.11",
+          "pagina": 198
+        }
+      },
+      "esquema": {
+        "consta": true,
+        "texto": "Crianças entre 9 meses de vida a menores de 5 anos de idade: uma dose e um reforço.\nAdministrar uma dose aos 9 meses de vida, e uma dose de reforço aos 4 anos de idade.\nPessoas a partir de 5 a 59 anos de idade primovacinados: uma dose. Administrar uma dose única.\nPessoas a partir de 5 a 59 anos de idade que já tenham recebido uma dose antes de completarem 5 anos: devem receber um reforço, independentemente da idade que a pessoa procure o serviço de vacinação. No Quadro 19, apresentam orientações detalhadas da vacinação contra febre amarela.\nO volume da dose a ser administrada é de 0,5 mL.",
+        "citacao": {
+          "secao": "12.2.11",
+          "pagina": 201
+        }
+      },
+      "contraindicacoes": {
+        "consta": true,
+        "texto": "Pessoas vivendo com HIV/síndrome da imunodeficiência adquirida (aids)\nA indicação da vacina febre amarela em pessoas vivendo com HIV/aids deverá ser realizada conforme avaliação clínica e imunológica. Pessoas com alteração imunológica pequena ou ausente deverão ser vacinadas, pessoas com alteração imunológica moderada poderão ser vacinadas a depender da avaliação clínica e do risco epidemiológico. A vacina está contraindicada para pessoas com alteração imunológica grave (Quadro 18).\nOutros tipos de imunossupressão\nA vacina febre amarela é habitualmente contraindicada em pacientes imunossuprimidos (doenças reumatológicas, neoplasias malignas, transplantados de órgão sólidos, transplantados de células-tronco hematopoiéticas), no entanto, a depender do grau de imunossupressão e do risco epidemiológico ela poderá ser considerada em certas situações, sendo necessário nesses casos avaliação médica criteriosa. Para mais informações referentes à vacinação nesses grupos consultar o Manual dos Centros de Referência para Imunobiológicos Especiais (CRIE).\nContraindicações:\n• Crianças menores de 6 meses de vida.\n• Pacientes em tratamento com biológicos (Infliximabe, Etarnecepte, Golimumabe, Certolizumabe, Abatacept, Belimumabe, Ustequinumabe, Canaquinumabe, Tocilizumabe, Rituximabe, inibidores de CCR5 como Maraviroc) e que interromperam o uso dessa medicação, é necessária avaliação médica para se definir o intervalo para vacinação, conforme Manual dos CRIE.\n• Pacientes submetidos a transplante de órgãos sólidos.\n• Pacientes com imunodeficiências primárias graves.\n• Pacientes com história pregressa de doenças do timo (miastenia gravis, timoma, casos de ausência de timo ou remoção cirúrgica).\n• Pacientes portadores de doença falciforme em uso de hidroxiureia e contagem de neutrófilos menor de 1.500 cels/mm³.\n• Pacientes recebendo corticosteroides em doses imunossupressoras (prednisona 2 mg/kg por dia nas crianças até 10 kg por mais de 14 dias, ou 20 mg por dia por mais de 14 dias em adultos).\nPara informações adicionais sobre as contraindicações e precauções para vacinação, consultar o Manual dos CRIE.",
+        "citacao": {
+          "secao": "12.2.11",
+          "pagina": 199,
+          "paginaFim": 200
+        }
+      },
+      "precaucoes": {
+        "consta": true,
+        "texto": "• Casos de doenças agudas febris moderadas ou graves: recomenda-se adiar a vacinação até a resolução do quadro clínico, com o intuito de não se atribuir à vacina as manifestações da doença.\n• Indivíduos com doenças de etiologia potencialmente autoimune: devem ser avaliados caso a caso, pois há indicações de maior risco de eventos adversos nesse grupo.\n• Pacientes com histórico pessoal de doença neurológica de natureza desmielinizante (síndrome de Guillain-Barré, encefalomielite aguda disseminada e esclerose múltipla): avaliar caso a caso anteriormente à vacinação.\n• História de evento adverso grave após a vacina febre amarela em familiares próximos (pais, irmãos, filhos): avaliar caso a caso anteriormente à vacinação, pois há indícios de maior risco de eventos adversos nesse grupo.\n• Gestantes que nunca foram vacinadas ou sem comprovante de vacinação: a vacinação está contraindicada, no entanto, na impossibilidade de adiar a vacinação, como em situação de emergência epidemiológica, vigência de surto ou epidemias, o serviço de saúde deverá avaliar a pertinência da vacinação.\n• Mulheres nunca vacinadas ou sem comprovante de vacinação, que estejam amamentando crianças com até 6 meses de vida: a vacinação não está indicada, devendo ser adiada até a criança completar 6 meses de vida. Na impossibilidade de adiar a vacinação, como em situações de emergência epidemiológica, vigência de surtos ou epidemias, o serviço de saúde deverá avaliar a pertinência da vacinação. Importante ressaltar que após à vacinação, o aleitamento materno deve ser suspenso por dez dias, com acompanhamento do serviço de Banco de Leite de referência. Em caso de mulheres que estejam amamentando e receberam a vacina de forma inadvertida, o aleitamento materno deve ser suspenso por dez dias após a vacinação.\n• Viajantes internacionais: para efeito de emissão do Certificado Internacional de Vacinação ou Profilaxia (CIVP) seguir o Regulamento Sanitário Internacional (RSI) que recomenda uma única dose da vacina na vida. O viajante deverá se vacinar, pelo menos, dez dias antes da viagem.\n• Indivíduos com história de reação anafilática grave relacionada a substâncias presentes na vacina (ovo de galinha e seus derivados, gelatina bovina ou outras): avaliar caso a caso anteriormente à vacinação.",
+        "citacao": {
+          "secao": "12.2.11",
+          "pagina": 199
+        }
+      },
+      "via": {
+        "consta": true,
+        "texto": "deve ser administrada exclusivamente por via subcutânea.",
+        "citacao": {
+          "secao": "12.2.11",
+          "pagina": 203
+        }
+      },
+      "conservacao": {
+        "consta": true,
+        "texto": "é conservada entre +2°C e +8°C (sendo ideal +5°C) não podendo ser congelada, pois o congelamento provoca a perda de potência ou cristalização, aumentando o risco de eventos adversos.",
+        "citacao": {
+          "secao": "12.2.11",
+          "pagina": 201
+        }
+      },
+      "preparo": {
+        "consta": true,
+        "texto": "além das orientações gerais de técnica de administração das vacinas, não há orientações específicas.",
+        "citacao": {
+          "secao": "12.2.11",
+          "pagina": 203
+        }
+      },
+      "simultaneidade": {
+        "consta": true,
+        "texto": "a vacina febre amarela pode ser administrada simultaneamente com a maioria das vacinas do Calendário Nacional de Vacinação. Entretanto, é importante observar as seguintes situações:\na) Administração simultânea com a vacina varicela:\nPode ser administrada simultaneamente em qualquer idade. Porém, se não administradas simultaneamente, deve-se respeitar o intervalo de 30 dias entre as doses, mínimo de 15 dias.\nb) Administração simultânea com as vacinas tríplice viral (sarampo, caxumba e rubéola) ou tetraviral (sarampo, caxumba, rubéola e varicela): Crianças menores de 2 anos de idade com as vacinas febre amarela e tríplice viral ou tetraviral:\n• Não administrar simultaneamente as vacinas tríplice viral e febre amarela, devido à possibilidade da diminuição da resposta imune pela vacinação concomitante ou com intervalo inferior a 30 dias.\n• Nessa situação, os gestores deverão avaliar o cenário epidemiológico das doenças para indicar a vacina a ser priorizada, além do agendamento oportuno da vacina que não foi administrada.\n• Vacinação em localidades de difícil acesso (populações indígenas, ribeirinhos e quilombolas, entre outros), que impossibilite manter o intervalo de 30 dias entre as doses, o serviço de saúde poderá adotar o intervalo mínimo que 15 dias entre as doses.\n• Em situações de emergência epidemiológica, com a circulação concomitante dos vírus da febre amarela e sarampo, caxumba ou rubéola, administrar as duas vacinas simultaneamente, sem intervalo mínimo entre as doses.\nCrianças menores de 2 anos de idade que receberam apenas uma das vacinas (tríplice viral/tetraviral ou febre amarela):\n• Estabelecer preferivelmente o intervalo de 30 dias entre as doses (mínimo 15 dias).\n• Administrar simultaneamente as duas vacinas sem intervalo mínimo entre as doses, por não haver evidências de interferência na imunogenicidade entre elas.\nPessoas a partir de 2 anos de idade e adultos em qualquer idade:\n• As vacinas febre amarela e tríplice viral podem ser administradas simultaneamente. Porém, se não administradas simultaneamente, deve-se respeitar o intervalo de 30 dias entre as doses, mínimo de 15 dias. NOTA: as doses da vacina febre amarela administradas simultaneamente com outras vacinas serão válidas para fins de cobertura vacinal, não havendo indicação de revacinação, dando-se continuidade ao esquema indicado no Calendário Nacional de Vacinação.",
+        "citacao": {
+          "secao": "12.2.11",
+          "pagina": 202,
+          "paginaFim": 203
+        }
+      },
+      "aposAdministracao": {
+        "consta": true,
+        "texto": "além das orientações gerais após a administração das vacinas, não há orientações específicas para a administração da vacina febre amarela.",
+        "citacao": {
+          "secao": "12.2.11",
+          "pagina": 203
+        }
+      },
+      "apresentacao": {
+        "consta": true,
+        "texto": "a vacina febre amarela é apresentada sob a forma liofilizada em frasco multidose, acompanhada do respectivo diluente.",
+        "citacao": {
+          "secao": "12.2.11",
+          "pagina": 198
+        }
+      },
+      "composicao": {
+        "consta": true,
+        "texto": "é composta de vírus vivos atenuados da febre amarela derivados da linhagem 17 DD. Tem como excipientes a sacarose, o glutamato de sódio, o sorbitol, a eritromicina e a canamicina.",
+        "citacao": {
+          "secao": "12.2.11",
+          "pagina": 198
+        }
+      }
+    },
+    "documentoId": "manual-normas-vacinacao",
+    "versao": "2024-2ed-rev"
+  },
+  {
+    "slug": "triplice-viral",
+    "nome": "Vacina sarampo, caxumba, rubéola (atenuada)",
+    "sigla": "SCR",
+    "apelidos": [
+      "SCR",
+      "tríplice viral",
+      "MMR",
+      "sarampo",
+      "caxumba",
+      "rubéola",
+      "triplice viral",
+      "rubeola"
+    ],
+    "publicos": [
+      "crianca",
+      "adolescente",
+      "adulto"
+    ],
+    "secao": "12.2.12",
+    "paginaIni": 203,
+    "paginaFim": 206,
+    "campos": {
+      "indicacao": {
+        "consta": true,
+        "texto": "a vacina tríplice viral está indicada para proteção contra sarampo, caxumba e rubéola. Na rotina dos serviços, a vacinação é recomendada para usuários a partir de 12 meses até 59 anos de idade, conforme Calendário Nacional de Vacinação.",
+        "citacao": {
+          "secao": "12.2.12",
+          "pagina": 203
+        }
+      },
+      "idadeMinima": {
+        "consta": true,
+        "texto": "Na rotina dos serviços, a vacinação é recomendada para usuários a partir de 12 meses até 59 anos de idade, conforme Calendário Nacional de Vacinação.",
+        "citacao": {
+          "secao": "12.2.12",
+          "pagina": 203
+        }
+      },
+      "esquema": {
+        "consta": true,
+        "texto": "o esquema básico da vacina tríplice viral é o seguinte:\nPara crianças de 12 meses a 4 anos 11 meses e 29 dias: duas doses. Administre a primeira dose aos 12 meses de idade. Complete o esquema de vacinação com a vacina tetraviral ou a vacina trílice viral e varicela aos 15 meses de idade (corresponde à segunda dose da vacina tríplice viral e à primeira dose da vacina varicela).\nPessoas de 5 a 29 anos de idade não vacinadas: duas doses.\nAdministre duas doses da vacina tríplice viral com intervalo mínimo de 30 dias entre as doses. Em situação de esquema incompleto, complete o esquema com a segunda dose de tríplice viral. Considere vacinada a pessoa que comprovar duas doses de vacina tríplice viral ou tetraviral.\nPessoas de 30 a 59 anos de idade não vacinadas: uma dose.\nAdministre uma dose de tríplice viral. Considere vacinada a pessoa que comprovar uma dose de vacina tríplice viral.\nPara trabalhador da saúde independentemente da idade: duas doses. Administre duas doses, conforme situação vacinal encontrada, observando o intervalo mínimo de 30 dias entre as doses. Considerar vacinado o trabalhador da saúde que comprovar duas doses de vacina tríplice viral.\nEm situação de surto de sarampo, caxumba ou rubéola, a vacinação dos contatos dos casos suspeitos ou confirmados da doença deve ser realizada da seguinte forma:\n• Sarampo ou rubéola\n▶ Administre a dose zero de tríplice viral em crianças na faixa etária entre 6 a 11 meses, não sendo considerada válida para rotina, devendo ser mantido o esquema vacinal aos 12 meses e aos 15 meses de idade.\n▶ Vacine de forma seletiva os usuários na faixa etária de 12 meses a 59 anos de idade de acordo com as indicações do Calendário Nacional de Vacinação.\n▶ Administre uma dose de tríplice viral em pessoas acima de 60 anos de idade não vacinadas ou sem comprovante de vacinação para o sarampo e a rubéola.\n• Caxumba\n▶ Vacine de forma seletiva os usuários na faixa etária de 12 meses a 59 anos de idade de acordo com as indicações do Calendário Nacional de Vacinação.\nO volume da vacina tríplice viral a ser administrado é de 0,5 mL.",
+        "citacao": {
+          "secao": "12.2.12",
+          "pagina": 204,
+          "paginaFim": 205
+        }
+      },
+      "contraindicacoes": {
+        "consta": true,
+        "texto": "além das contraindicações comuns a todo imunobiológico, a vacina tríplice viral está contraindicada nas seguintes situações:\n• Crianças menores de 6 meses de idade.\n• Usuários com imunodeficiência clínica ou laboratorial grave.\n• Gestação.\nA gestante não deve ser vacinada para evitar a associação entre a vacinação e possíveis complicações da gestação, incluindo aborto espontâneo ou malformação congênita no recém-nascido por outras causas não associadas à vacina.\nNa vacinação inadvertida da gestante, não está indicada a interrupção da gravidez. A gestante deve ser acompanhada durante o pré-natal e após o parto.\nPessoas não vacinadas ou com esquema incompleto para a vacina tríplice viral e com história de alergia à proteína do leite de vaca (lactoalbumina), NÃO devem receber a vacina tríplice viral do laboratório Serum Institute of India Ltda.; elas devem receber vacinas que não contenham lactoalbumina em sua composição.",
+        "citacao": {
+          "secao": "12.2.12",
+          "pagina": 204
+        }
+      },
+      "precaucoes": {
+        "consta": true,
+        "texto": "• Pessoas com imunodepressão deverão ser avaliadas e vacinadas segundo orientações do Manual do CRIE.\n• Mulheres em idade fértil devem evitar a gravidez até pelo menos um mês após a vacinação.\n• Pessoas que recebem a vacina tríplice viral devem aguardar quatro semanas após a vacinação para doarem sangue ou órgãos. Orienta-se proceder à doação de sangue antes da vacinação.\n• A vacinação de pessoas com suspeita de sarampo, caxumba ou rubéola deve ser adiada até a resolução do quadro clínico para não prejudicar o processo de investigação.",
+        "citacao": {
+          "secao": "12.2.12",
+          "pagina": 204
+        }
+      },
+      "via": {
+        "consta": true,
+        "texto": "a vacina tríplice viral é administrada por via subcutânea. A administração é feita na região do deltoide.",
+        "citacao": {
+          "secao": "12.2.12",
+          "pagina": 206
+        }
+      },
+      "conservacao": {
+        "consta": true,
+        "texto": "a vacina tríplice viral é conservada de +2°C a +8°C (sendo ideal +5°C) não podendo ser congelada, pois o congelamento provoca a perda de potência ou cristalização, aumentando o risco de eventos adversos.",
+        "citacao": {
+          "secao": "12.2.12",
+          "pagina": 205
+        }
+      },
+      "preparo": {
+        "consta": true,
+        "texto": "além das orientações gerais para o preparo das vacinas, devem ser observadas algumas orientações específicas para o preparo dessa vacina:\n• Antes de aspirar cada dose, faça movimentos rotatórios suaves em sentido único com o frasco da vacina para sua homogeneização, evitando, assim, a formação de bolhas de ar no interior do frasco.",
+        "citacao": {
+          "secao": "12.2.12",
+          "pagina": 206
+        }
+      },
+      "simultaneidade": {
+        "consta": true,
+        "texto": "a vacina tríplice viral pode ser administrada simultaneamente com a maioria das vacinas do Calendário Nacional de Vacinação. Entretanto, é importante observar as seguintes situações:\na) Administração simultânea com a vacina varicela. Pode ser feita em qualquer idade. Porém, se não administradas simultaneamente, deve-se respeitar o intervalo de 30 dias entre as vacinas, mínimo de 15 dias.\nb) Administração simultânea com a vacina febre amarela.\nCrianças menores de 2 anos de idade:\n• Não administrar simultaneamente as vacinas tríplice viral e febre amarela, devido à possibilidade da diminuição da resposta imune pela vacinação concomitante ou com intervalo inferior a 30 dias. Deve-se respeitar o intervalo de 30 dias entre as vacinas, mínimo de 15 dias.\n• Em situações de emergência epidemiológica, com a circulação concomitante dos vírus da febre amarela e sarampo, caxumba ou rubéola, as duas vacinas poderão ser administradas simultaneamente, considerando a relação risco-benefício. Deve-se manter a continuidade do esquema vacinal preconizado no Calendário Nacional de Vacinação.\nPessoas a partir de 2 anos de idade:\nAs vacinas tríplice viral e febre amarela podem ser administradas simultaneamente. Porém, se não administradas simultaneamente, deve-se respeitar o intervalo de 30 dias entre as vacinas, mínimo de 15 dias.",
+        "citacao": {
+          "secao": "12.2.12",
+          "pagina": 205,
+          "paginaFim": 206
+        }
+      },
+      "aposAdministracao": {
+        "consta": true,
+        "texto": "além das orientações gerais após a administração das vacinas, não há orientações específicas.",
+        "citacao": {
+          "secao": "12.2.12",
+          "pagina": 206
+        }
+      },
+      "apresentacao": {
+        "consta": true,
+        "texto": "a vacina sarampo, caxumba, rubéola (atenuada) – vacina tríplice viral é apresentada sob a forma liofilizada, em frasco unidose ou multidose, acompanhada do respectivo diluente.",
+        "citacao": {
+          "secao": "12.2.12",
+          "pagina": 203
+        }
+      },
+      "composicao": {
+        "consta": true,
+        "texto": "a vacina é composta por vírus vivos atenuados do sarampo, da caxumba e da rubéola.",
+        "citacao": {
+          "secao": "12.2.12",
+          "pagina": 203
+        }
+      }
+    },
+    "documentoId": "manual-normas-vacinacao",
+    "versao": "2024-2ed-rev"
+  },
+  {
+    "slug": "hepatite-a",
+    "nome": "Vacina adsorvida hepatite A (inativada)",
+    "sigla": "HAinf",
+    "apelidos": [
+      "HAinf",
+      "HA",
+      "hepatite A",
+      "hep A"
+    ],
+    "publicos": [
+      "crianca"
+    ],
+    "secao": "12.2.13",
+    "paginaIni": 206,
+    "paginaFim": 207,
+    "campos": {
+      "indicacao": {
+        "consta": true,
+        "texto": "é indicada para a prevenção da infecção causada pelo vírus da hepatite A. O PNI normatiza a vacinação de crianças de 15 meses até 4 anos, 11 meses e 29 dias de idade, conforme o Calendário Nacional de Vacinação.\nIndicações específicas deverão ser avaliadas segundo orientações do Manual dos CRIE.",
+        "citacao": {
+          "secao": "12.2.13",
+          "pagina": 206
+        }
+      },
+      "idadeMinima": {
+        "consta": true,
+        "texto": "O PNI normatiza a vacinação de crianças de 15 meses até 4 anos, 11 meses e 29 dias de idade, conforme o Calendário Nacional de Vacinação.",
+        "citacao": {
+          "secao": "12.2.13",
+          "pagina": 206
+        }
+      },
+      "esquema": {
+        "consta": true,
+        "texto": "dose única.\nDeve ser administrada aos 15 meses de idade. Para crianças que tenham perdido a oportunidade de vacinação na idade preconizada, administrar uma dose da vacina hepatite A até 4 anos, 11 meses e 29 dias.\nO volume da vacina a ser administrado é de 0,5 mL.",
+        "citacao": {
+          "secao": "12.2.13",
+          "pagina": 207
+        }
+      },
+      "contraindicacoes": {
+        "consta": true,
+        "texto": "além das contraindicações comuns a todo imunobiológico, não há contraindicações específicas para a vacina hepatite A.",
+        "citacao": {
+          "secao": "12.2.13",
+          "pagina": 207
+        }
+      },
+      "precaucoes": {
+        "consta": false
+      },
+      "via": {
+        "consta": true,
+        "texto": "administrada por via intramuscular. Em crianças menores de 2 anos de idade, administrar preferencialmente no músculo vasto lateral da coxa ou no ventroglúteo. Em maiores de 2 anos, a administração pode ser realizada nas regiões que compreendem o músculo deltoide, dorsoglúteo, no vasto lateral da coxa ou ventroglúteo.\nExcepcionalmente, pode ser utilizada pela via subcutânea (SC) em pessoas com coagulopatias.",
+        "citacao": {
+          "secao": "12.2.13",
+          "pagina": 207
+        }
+      },
+      "conservacao": {
+        "consta": true,
+        "texto": "a vacina é conservada de +2°C a +8°C (sendo ideal +5°C), não podendo ser congelada, pois o congelamento provoca a perda de potência ou cristalização, aumentando o risco de eventos adversos.",
+        "citacao": {
+          "secao": "12.2.13",
+          "pagina": 207
+        }
+      },
+      "preparo": {
+        "consta": true,
+        "texto": "além das orientações gerais para o preparo das vacinas, devem ser observadas algumas orientações específicas para o preparo da vacina hepatite A:\n• Antes de aspirar cada dose, faça movimentos rotatórios em sentido único com o frasco da vacina para sua homogeneização, evitando, assim, reações locais mais intensas, principalmente em razão da presença do hidróxido de alumínio como adjuvante.",
+        "citacao": {
+          "secao": "12.2.13",
+          "pagina": 207
+        }
+      },
+      "simultaneidade": {
+        "consta": true,
+        "texto": "a vacina hepatite A pode ser administrada simultaneamente com as demais vacinas do Calendário Nacional de Vacinação, sem necessidade de qualquer intervalo.",
+        "citacao": {
+          "secao": "12.2.13",
+          "pagina": 207
+        }
+      },
+      "aposAdministracao": {
+        "consta": true,
+        "texto": "além das orientações gerais após a administração das vacinas, não há orientações específicas após a administração da vacina hepatite A.",
+        "citacao": {
+          "secao": "12.2.13",
+          "pagina": 207
+        }
+      },
+      "apresentacao": {
+        "consta": true,
+        "texto": "a vacina hepatite A é apresentada sob a forma líquida em frasco unidose.",
+        "citacao": {
+          "secao": "12.2.13",
+          "pagina": 206
+        }
+      },
+      "composicao": {
+        "consta": true,
+        "texto": "é composta pelo antígeno do vírus da hepatite A. Tem como adjuvante o hidróxido de alumínio e não contém antibióticos.",
+        "citacao": {
+          "secao": "12.2.13",
+          "pagina": 206
+        }
+      }
+    },
+    "documentoId": "manual-normas-vacinacao",
+    "versao": "2024-2ed-rev"
+  },
+  {
+    "slug": "tetraviral",
+    "nome": "Vacina sarampo, caxumba, rubéola e varicela (atenuada)",
+    "sigla": "SCRV",
+    "apelidos": [
+      "SCRV",
+      "tetra viral",
+      "MMRV",
+      "sarampo",
+      "caxumba",
+      "rubéola",
+      "varicela",
+      "catapora",
+      "rubeola"
+    ],
+    "publicos": [
+      "crianca"
+    ],
+    "secao": "12.2.14",
+    "paginaIni": 207,
+    "paginaFim": 209,
+    "campos": {
+      "indicacao": {
+        "consta": true,
+        "texto": "a vacina protege contra o sarampo, a caxumba, a rubéola e a varicela. A vacinação é recomendada para crianças aos 15 meses de idade que tenham recebido a primeira dose da vacina tríplice viral.",
+        "citacao": {
+          "secao": "12.2.14",
+          "pagina": 208
+        }
+      },
+      "idadeMinima": {
+        "consta": false
+      },
+      "esquema": {
+        "consta": true,
+        "texto": "o esquema corresponde a uma dose aos 15 meses de idade em crianças que receberam a primeira dose da vacina tríplice viral. Crianças não vacinadas oportunamente aos 15 meses de idade poderão ser vacinadas até 4 anos, 11 meses e 29 dias.\nA dose da tetraviral corresponde à segunda dose da vacina tríplice viral e à primeira dose da vacina varicela.\nCrianças que aos 15 meses de idade apresentam registro de uma dose de varicela aos 12 meses devem completar o esquema com a segunda dose de vacina com componente varicela e serem consideradas vacinadas.\nO volume da vacina tetraviral a ser administrado é de 0,5 mL.",
+        "citacao": {
+          "secao": "12.2.14",
+          "pagina": 208
+        }
+      },
+      "contraindicacoes": {
+        "consta": true,
+        "texto": "além das contraindicações comuns a todo imunobiológico, a vacina tetraviral é contraindicada para crianças expostas ao HIV. A vacinação destas crianças deve ser feita com as vacinas tríplice viral e varicela (atenuada).\nOs salicilatos (AAS) devem ser evitados por seis semanas após a administração da vacina com componente varicela, devido ao risco de desenvolver síndrome de Reye.",
+        "citacao": {
+          "secao": "12.2.14",
+          "pagina": 208
+        }
+      },
+      "precaucoes": {
+        "consta": false
+      },
+      "via": {
+        "consta": true,
+        "texto": "a vacina é administrada por via subcutânea, na região do deltoide.",
+        "citacao": {
+          "secao": "12.2.14",
+          "pagina": 209
+        }
+      },
+      "conservacao": {
+        "consta": true,
+        "texto": "a vacina tetraviral é conservada de 2°C a 8°C (sendo ideal 5°C), não podendo ser congelada, pois o congelamento provoca a perda de potência ou cristalização, aumentando o risco de eventos adversos.",
+        "citacao": {
+          "secao": "12.2.14",
+          "pagina": 208
+        }
+      },
+      "preparo": {
+        "consta": true,
+        "texto": "além das orientações gerais para o preparo das vacinas, deve ser observada a seguinte orientação específica para o preparo dessa vacina:\nO diluente, no momento da reconstituição, deve estar na mesma temperatura da vacina, ou seja, de +2°C a +8°C.",
+        "citacao": {
+          "secao": "12.2.14",
+          "pagina": 209
+        }
+      },
+      "simultaneidade": {
+        "consta": true,
+        "texto": "a vacina tetraviral pode ser administrada simultaneamente com a maioria das vacinas do Calendário Nacional de Vacinação, sem necessidade de qualquer intervalo, exceto com a vacina febre amarela em crianças menores de 2 anos de idade. Nesse caso, deve ser respeitado o intervalo de 30 dias entre as duas vacinas (mínimo de 15 dias). Em situações de emergência epidemiológica, com a circulação concomitante dos vírus da febre amarela e sarampo, caxumba, rubéola ou varicela, as duas vacinas poderão ser administradas simultaneamente, considerando a relação risco-benefício. Deve-se manter a continuidade do esquema vacinal preconizado no Calendário Nacional de Vacinação.\nEm crianças a partir de 2 anos de idade, a vacina tetraviral pode ser administrada de forma simultânea com a vacina febre amarela, visando aproveitar a oportunidade da visita aos serviços de saúde para atualização da situação vacinal. No entanto, se não forem administradas simultaneamente, essas vacinas devem ser administradas com intervalo de 30 dias entre as doses (mínimo de 15 dias).",
+        "citacao": {
+          "secao": "12.2.14",
+          "pagina": 208
+        }
+      },
+      "aposAdministracao": {
+        "consta": true,
+        "texto": "além das orientações gerais após a administração das vacinas, não há orientações específicas.",
+        "citacao": {
+          "secao": "12.2.14",
+          "pagina": 209
+        }
+      },
+      "apresentacao": {
+        "consta": true,
+        "texto": "a vacina sarampo, caxumba, rubéola e varicela (atenuada) – vacina tetraviral, é apresentada sob a forma liofilizada, em frasco unidose ou multidose, acompanhada do respectivo diluente.",
+        "citacao": {
+          "secao": "12.2.14",
+          "pagina": 207
+        }
+      },
+      "composicao": {
+        "consta": true,
+        "texto": "é composta por vírus vivos (atenuados) das cepas Schwarz do sarampo, RIT 4385 (derivada de Jeryl Lynn, da caxumba), RA 27/3 (do vírus da rubéola) e OKA (da varicela).",
+        "citacao": {
+          "secao": "12.2.14",
+          "pagina": 207
+        }
+      }
+    },
+    "documentoId": "manual-normas-vacinacao",
+    "versao": "2024-2ed-rev"
+  },
+  {
+    "slug": "dupla-adulto",
+    "nome": "Vacina adsorvida difteria e tétano adulto",
+    "sigla": "dT",
+    "apelidos": [
+      "dT",
+      "dupla adulto",
+      "difteria",
+      "tétano",
+      "antitetânica",
+      "tetano",
+      "antitetanica"
+    ],
+    "publicos": [
+      "crianca",
+      "adolescente",
+      "adulto",
+      "gestante",
+      "idoso"
+    ],
+    "secao": "12.2.15",
+    "paginaIni": 209,
+    "paginaFim": 211,
+    "campos": {
+      "indicacao": {
+        "consta": true,
+        "texto": "a vacina dT é indicada para prevenir contra o tétano acidental e a difteria. indicada para pessoas a partir de 7 anos de idade como reforço, após completar o esquema básico (DTP ou penta) e reforços com DTP ou como início de esquema a depender de situação vacinal anterior.",
+        "citacao": {
+          "secao": "12.2.15",
+          "pagina": 209
+        }
+      },
+      "idadeMinima": {
+        "consta": true,
+        "texto": "indicada para pessoas a partir de 7 anos de idade como reforço, após completar o esquema básico (DTP ou penta) e reforços com DTP ou como início de esquema a depender de situação vacinal anterior.",
+        "citacao": {
+          "secao": "12.2.15",
+          "pagina": 209
+        }
+      },
+      "esquema": {
+        "consta": true,
+        "texto": "a vacina dT é administrada a partir de 7 anos de idade para os reforços ou usuários com esquema incompleto ou não vacinados:\na) com esquema vacinal completo: administre uma dose a cada dez anos;\nb) com esquema incompleto: complete o esquema conforme situação encontrada;\nc) sem comprovação vacinal: administre três doses; O intervalo entre as doses é de 60 dias, com um mínimo de 30 dias. Em todos os casos, após completar o esquema, é necessário administrar uma dose de reforço a cada dez anos. Nunca reinicie o esquema.\nO volume da dose a ser administrada é de 0,5 mL.\nEm gestantes:\n1) Na gestante, a vacina dupla adulto (dT) pode ser administrada a partir da comprovação da gravidez, em qualquer período gestacional.\n2) Verificar o período da gestação e indicação da vacina dTpa, considerando que toda gestante deve receber pelo menos uma dose de dTpa durante a gestação e a cada gestação.\nEm casos de ferimentos com risco de tétano, a conduta a ser seguida está apresentada no quadro a seguir (Quadro 20).\nA imunoglobulina humana antitétano (IGHAT) está indicada nas seguintes situações:\n1) Indivíduos que apresentaram algum tipo de hipersensibilidade quando da utilização de qualquer soro heterólogo (antitetânico, antirrábico, antidiftérico, antiofídico etc.).\n2) Indivíduos imunodeprimidos nas indicações de imunoprofilaxia contra o tétano, mesmo que vacinados. Os imunodeprimidos deverão receber sempre a IGHAT no lugar do soro antitetânico (SAT), em razão da meia-vida maior dos anticorpos.\n3) RNs em situações de risco para tétano cujas mães sejam desconhecidas ou não tenham sido adequadamente vacinadas.\n4) RNs prematuros com lesões potencialmente tetanogênicas, independentemente da história vacinal da mãe.\nMais informações sobre a conduta profilática em ferimentos com risco de tétano estão disponíveis no Guia de Vigilância em Saúde do Ministério da Saúde.",
+        "citacao": {
+          "secao": "12.2.15",
+          "pagina": 209,
+          "paginaFim": 211
+        }
+      },
+      "contraindicacoes": {
+        "consta": true,
+        "texto": "além das contraindicações comuns a todos os imunobiológicos, não há contraindicações específicas para a vacina dT.",
+        "citacao": {
+          "secao": "12.2.15",
+          "pagina": 209
+        }
+      },
+      "precaucoes": {
+        "consta": false
+      },
+      "via": {
+        "consta": true,
+        "texto": "a vacina dT é administrada por via intramuscular na região ventroglúteo, no vasto lateral da coxa, dorsoglúteo ou músculo deltoide.",
+        "citacao": {
+          "secao": "12.2.15",
+          "pagina": 211
+        }
+      },
+      "conservacao": {
+        "consta": true,
+        "texto": "a vacina é conservada de +2°C a +8°C (sendo ideal +5°C), não podendo ser congelada, pois o congelamento provoca a perda de potência ou cristalização, aumentando o risco de eventos adversos.",
+        "citacao": {
+          "secao": "12.2.15",
+          "pagina": 211
+        }
+      },
+      "preparo": {
+        "consta": true,
+        "texto": "além das orientações gerais para o preparo das vacinas, devem ser observadas algumas orientações específicas para o preparo dessa vacina:\n• Antes de aspirar cada dose, faça movimentos rotatórios em sentido único com o frasco da vacina para sua homogeneização, evitando, assim, reações locais mais intensas, principalmente em razão da presença do hidróxido de alumínio como adjuvante.",
+        "citacao": {
+          "secao": "12.2.15",
+          "pagina": 211
+        }
+      },
+      "simultaneidade": {
+        "consta": true,
+        "texto": "a vacina dT pode ser administrada simultaneamente com as demais vacinas do Calendário Nacional de Vacinação, sem necessidade de qualquer intervalo.",
+        "citacao": {
+          "secao": "12.2.15",
+          "pagina": 211
+        }
+      },
+      "aposAdministracao": {
+        "consta": true,
+        "texto": "além das orientações gerais após a administração das vacinas, não há orientações específicas após a administração da vacina dT.",
+        "citacao": {
+          "secao": "12.2.15",
+          "pagina": 211
+        }
+      },
+      "apresentacao": {
+        "consta": true,
+        "texto": "a vacina adsorvida difteria e tétano adulto (dT) – dupla adulto é apresentada sob a forma líquida em frasco unidose ou multidose.",
+        "citacao": {
+          "secao": "12.2.15",
+          "pagina": 209
+        }
+      },
+      "composicao": {
+        "consta": true,
+        "texto": "a vacina dT é uma associação dos toxoides diftérico e tetânico, tendo o hidróxido ou o fosfato de alumínio como adjuvante e o timerosal como conservante.",
+        "citacao": {
+          "secao": "12.2.15",
+          "pagina": 209
+        }
+      }
+    },
+    "documentoId": "manual-normas-vacinacao",
+    "versao": "2024-2ed-rev"
+  },
+  {
+    "slug": "dtpa",
+    "nome": "Vacina adsorvida difteria, tétano e pertussis (acelular)",
+    "sigla": "dTpa",
+    "apelidos": [
+      "dTpa",
+      "tríplice bacteriana acelular",
+      "dTpa adulto",
+      "coqueluche",
+      "pertussis",
+      "difteria",
+      "tétano",
+      "gestante",
+      "triplice bacteriana acelular",
+      "tetano"
+    ],
+    "publicos": [
+      "adulto",
+      "gestante"
+    ],
+    "secao": "12.2.16",
+    "paginaIni": 212,
+    "paginaFim": 214,
+    "campos": {
+      "indicacao": {
+        "consta": true,
+        "texto": "está indicada para as gestantes, em cada gestação, a partir da vigésima semana de gestação. Caso a vacina não tenha sido administrada durante a gestação, ela deverá ser administrada no puerpério imediato até 45 dias. Também está recomendada para profissionais e estagiários da área da saúde e parteiras tradicionais. Para fins de vacinação com a dTpa, os estagiários da saúde a serem contemplados são aqueles que atuam em maternidades e em unidades de internação neonatal (UTI/UCI convencional e UCI Canguru), atendendo recém-nascidos. Tal justificativa, embasa-se no fato da coqueluche ainda ser uma doença de grande importância para a saúde pública, devido ao alto risco de vida para os lactentes menores de 1 ano de idade, considerado grupo etário com maior morbimortalidade.\nIndivíduos transplantados de células tronco-hematopoiéticas (TMO), a partir de quatro anos de idade, também possui indicação de uso da vacina dTpa, conforme descrito no Manual dos Centros de Referência para Imunobiológicos Especiais (CRIE), disponível pelo link https://www.gov.br/saude/pt-br/vacinacao/arquivos/manual-dos-centros-de-referencia-para-imunobiologicos-especiais_6a-edicao_2023.pdf/view.\nPara gestantes, puérperas, parteiras tradicionais, profissionais e estagiários da saúde, a vacina dTpa é disponibilizada na rotina dos serviços de vacinação da rede de saúde. Nos CRIE, poderá ser aplicada, nas indicações preconizadas.",
+        "citacao": {
+          "secao": "12.2.16",
+          "pagina": 212
+        }
+      },
+      "idadeMinima": {
+        "consta": false
+      },
+      "esquema": {
+        "consta": true,
+        "texto": "Gestantes: uma dose a cada gestação.\nParticularidades:\nEm gestantes NÃO vacinadas previamente, deve-se administrar três doses de vacinas contendo toxoide tetânico e diftérico, com intervalo de 60 dias entre as doses e mínimo de 30 dias, sendo duas doses de dT em qualquer momento da gestação e uma dose de dTpa, a partir da 20ª semana de gestação. Caso a gestante chegue ao serviço a partir da 20ª semana, administrar dTpa como a primeira dose, completanto o esquema com dT.\nEm gestantes vacinadas com uma dose de dT, deve-se administrar uma dose de dT em qualquer momento da gestação e uma dose de dTpa a partir da 20ª semana de gestação, com intervalo de 60 dias entre as doses, mínimo de 30 dias. Nesse caso, deve-se considerar a dose de dTpa como 3ª dose do esquema primário de vacinação.\nEm gestantes vacinadas com duas doses de dT, deve-se administrar uma dose da dTpa a partir da 20ª semana de gestação. Nesse caso, deve-se considerar a dose de dTpa como 3ª dose do esquema primário de vacinação.\nEm gestantes vacinadas com três doses de dT, deve-se administrar uma dose de dTpa, a cada gestação, a partir da 20ª semana de gestação. Nesse caso, deve-se registrar como reforço no sistema de informação e no cartão de vacinação.\nMesmo com esquema completo (três doses de dT ou dTpa) ou reforço com dT ou dTpa, a gestante deverá receber sempre uma dose de dTpa a cada gestação.\nCaso a vacina dTpa não tenha sido administrada durante a gestação, ela deverá ser administrada no puerpério (pós-parto) imediato até 45 dias.\nProfissionais e estagiários da área da saúde e parteiras tradicionais:\n• Com esquema de vacinação básico completo dT:\nAdministrar uma dose da dTpa (mesmo que a última dose recebida com os componentes difteria e tétano tenha ocorrido há menos de dez anos). Dose de reforço a cada dez anos com dTpa, ou a cada cinco anos em caso de ferimentos graves.\n• Com esquema de vacinação básico para incompleto:\nMenos de três doses: administrar uma dose de dTpa e completar o esquema com uma ou duas doses de dT (dupla adulto) de forma a totalizar três doses da vacina contendo o componente tetânico.\nO volume de cada dose é de 0,5 mL.",
+        "citacao": {
+          "secao": "12.2.16",
+          "pagina": 212,
+          "paginaFim": 213
+        }
+      },
+      "contraindicacoes": {
+        "consta": true,
+        "texto": "além das contraindicações comuns a todo imunobiológico, não há contraindicações específicas para a vacina dTpa.",
+        "citacao": {
+          "secao": "12.2.16",
+          "pagina": 212
+        }
+      },
+      "precaucoes": {
+        "consta": false
+      },
+      "via": {
+        "consta": true,
+        "texto": "a vacina dTpa deve ser administrada por via intramuscular profunda na região deltoide, ventroglúteo, dorso glúteo e ou vasto lateral da coxa.",
+        "citacao": {
+          "secao": "12.2.16",
+          "pagina": 214
+        }
+      },
+      "conservacao": {
+        "consta": true,
+        "texto": "a vacina é conservada de +2°C a +8°C (sendo ideal +5°C), não podendo ser congelada, pois o congelamento provoca a perda de potência ou cristalização, aumentando o risco de eventos adversos.",
+        "citacao": {
+          "secao": "12.2.16",
+          "pagina": 213
+        }
+      },
+      "preparo": {
+        "consta": true,
+        "texto": "além das orientações gerais para o preparo das vacinas, deve ser observada a orientação específica para o preparo da vacina dTpa:\n• Realizar movimentos circulares da seringa da vacina antes da administração, até que se obtenha uma suspensão branca, turva e homogênea. Esse procedimento de homogeneização evitará eventos locais mais intensos, principalmente em razão da presença do hidróxido de alumínio como adjuvante.",
+        "citacao": {
+          "secao": "12.2.16",
+          "pagina": 214
+        }
+      },
+      "simultaneidade": {
+        "consta": true,
+        "texto": "a vacina dTpa pode ser administrada simultaneamente com as demais vacinas do Calendário Nacional de Vacinação, sem necessidade de qualquer intervalo.",
+        "citacao": {
+          "secao": "12.2.16",
+          "pagina": 214
+        }
+      },
+      "aposAdministracao": {
+        "consta": true,
+        "texto": "além das orientações gerais após a administração das vacinas, não há orientação específica após a administração da vacina dTpa.",
+        "citacao": {
+          "secao": "12.2.16",
+          "pagina": 214
+        }
+      },
+      "apresentacao": {
+        "consta": true,
+        "texto": "a vacina dTpa é apresentada sob a forma líquida, em seringa preenchida, unidose.",
+        "citacao": {
+          "secao": "12.2.16",
+          "pagina": 212
+        }
+      },
+      "composicao": {
+        "consta": true,
+        "texto": "a vacina é constituída de suspensão contendo toxoide diftérico, toxoide tetânico e antígeno Bordetella pertussis. Contém o hidróxido de alumínio hidratado e fosfato de alumínio como adjuvantes.",
+        "citacao": {
+          "secao": "12.2.16",
+          "pagina": 212
+        }
+      }
+    },
+    "documentoId": "manual-normas-vacinacao",
+    "versao": "2024-2ed-rev"
+  },
+  {
+    "slug": "hpv",
+    "nome": "Vacina papilomavírus humano 6, 11, 16 e 18 (recombinante)",
+    "sigla": "HPV4",
+    "apelidos": [
+      "HPV4",
+      "HPV",
+      "HPV quadrivalente",
+      "papilomavírus",
+      "câncer do colo do útero",
+      "verrugas genitais",
+      "papilomavirus",
+      "cancer do colo do utero"
+    ],
+    "publicos": [
+      "adolescente",
+      "adulto"
+    ],
+    "secao": "12.2.17",
+    "paginaIni": 214,
+    "paginaFim": 216,
+    "campos": {
+      "indicacao": {
+        "consta": true,
+        "texto": "é indicada para a prevenção da infecção contra os tipos de HPV 6, 11, 16 e 18, a fim de prevenir contra os cânceres do colo do útero, vulva, vagina, ânus, pênis, boca e orofaringe, além de doenças relacionadas ao HPV, como as verrugas genitais e a papilomatose de laringe. O PNI normatiza a vacinação de adolescentes na faixa etária de 9 a 14 anos de idade. Está disponível também nos Centros de Referência para Imunobiológicos Especiais (CRIE) e Unidades Básicas de Saúde (UBS) para mulheres e homens de 9 a 45 anos de idade portadores do vírus da imunodeficiência humana/síndrome da imunodeficiência adquirida (HIV/aids), pessoas submetidas a transplante de órgãos sólidos, transplantes de medula óssea e pacientes oncológicos. Além desses grupos, também está indicada para vítimas de violência sexual, mulheres e homens, de 9 a 45 anos de idade.\nRessalta-se que as vítimas de violência sexual previamente vacinadas (esquema completo) não necessitarão de doses suplementares. Aquelas com esquema incompleto deverão receber as doses necessárias para completar seu esquema vacinal.\nDestaca-se a necessidade de apresentação, no ato da vacinação, de prescrição médica para homens e mulheres vivendo com HIV/aids e estende-se a mesma orientação para pessoas submetidas a transplantes de órgãos sólidos, transplantes de medula óssea e pacientes oncológicos e vítimas de violência sexual.",
+        "citacao": {
+          "secao": "12.2.17",
+          "pagina": 214,
+          "paginaFim": 215
+        }
+      },
+      "idadeMinima": {
+        "consta": true,
+        "texto": "O PNI normatiza a vacinação de adolescentes na faixa etária de 9 a 14 anos de idade.",
+        "citacao": {
+          "secao": "12.2.17",
+          "pagina": 214
+        }
+      },
+      "esquema": {
+        "consta": true,
+        "texto": "Condorme faixa etária:\nNa rotina:\nNa faixa etária de 9 a 14 anos de idade deve ser administrada dose única. Pessoas de 9 a 45 anos de idade vivendo com HIV/aids, transplantados de órgãos sólidos e de medula óssea e pacientes oncológicos: administrar 3 doses da vacina, com intervalo de 2 meses entre a primeira e segunda dose, e 6 meses entre a primeira e terceira dose. Para vacinação destes grupos, faz-se necessário prescrição médica.\nPessoas vítimas de violência sexual, SEM histórico de vacinação contra HPV:\n• de 9 a 14 anos de idade, administrar duas doses da vacina, com intervalo de seis meses entre a primeira e a segunda dose (0 e 6 meses);\n• de 15 a 45 anos de idade, administrar três doses, com o intervalo de dois meses entre a primeira e segunda dose, e seis meses entre a primeira e terceira dose.\nAqueles que possuem histórico vacinal contra HPV, de 9 a 45 anos de idade, deverão receber, se necessário, o número de doses subsequentes para completar o esquema recomendado para cada faixa etária, respeitando o intervalo indicado entre doses. A vacinação desse grupo deve ser realizada mediante prescrição médica.\nO volume a ser administrado para todos os grupos citados anteriormente é de 0,5 ml por dose.",
+        "citacao": {
+          "secao": "12.2.17",
+          "pagina": 215,
+          "paginaFim": 216
+        }
+      },
+      "contraindicacoes": {
+        "consta": true,
+        "texto": "além das contraindicações comuns a todos os imunobiológicos, esta vacina está contraindicada para:\n• Gestante, no entanto, em situação de vacinação inadvertida, não se recomenda a interrupção da gestação. A gestante deve ser acompanhada durante o pré-natal e o esquema deve ser completado após o parto, preferencialmente ainda no puerpério.\nA amamentação não contraindica o uso da vacina HPV quadrivalente, pois as informações disponíveis não demonstram nenhum efeito prejudicial para as crianças.",
+        "citacao": {
+          "secao": "12.2.17",
+          "pagina": 215
+        }
+      },
+      "precaucoes": {
+        "consta": false
+      },
+      "via": {
+        "consta": true,
+        "texto": "a vacina HPV deve ser administrada por via intramuscular na região ventroglúteo, no vasto lateral da coxa, dorsoglúteo ou músculo deltoide.",
+        "citacao": {
+          "secao": "12.2.17",
+          "pagina": 216
+        }
+      },
+      "conservacao": {
+        "consta": true,
+        "texto": "a vacina é conservada entre de +2°C a +8°C (sendo ideal +5°C), não podendo ser congelada, pois o congelamento provoca a perda de potência ou cristalização, aumentando o risco de eventos adversos.",
+        "citacao": {
+          "secao": "12.2.17",
+          "pagina": 216
+        }
+      },
+      "preparo": {
+        "consta": true,
+        "texto": "além das orientações gerais para o preparo das vacinas, não há orientações específicas para o preparo da vacina HPV.",
+        "citacao": {
+          "secao": "12.2.17",
+          "pagina": 216
+        }
+      },
+      "simultaneidade": {
+        "consta": true,
+        "texto": "a vacina HPV pode ser administrada simultaneamente com as demais vacinas do Calendário Nacional de Vacinação, sem necessidade de qualquer intervalo.",
+        "citacao": {
+          "secao": "12.2.17",
+          "pagina": 216
+        }
+      },
+      "aposAdministracao": {
+        "consta": true,
+        "texto": "além das orientações gerais após a administração das vacinas, devem ser observadas as orientações específicas após a administração da vacina HPV:\n• Orientar o usuário ou seu responsável que a vacina não substitui a rotina de triagem de câncer do colo do útero.\n• O método de rastreamento deste câncer no Brasil é o exame citopatológico (exame de Papanicolau), que deve ser oferecido às mulheres na faixa etária de 25 a 64 anos e que já tiveram atividade sexual.\n• Orientar sobre as formas de transmissão do HPV e que a vacinação não substitui o uso de métodos de proteção individual.\n• Orientar que o retorno em tempo oportuno para a segunda dose é importante, mas, caso o adolescente procure o Posto de Vacinação com um intervalo maior, não importando a idade, deverá ser vacinado para não se perder a oportunidade de completar o esquema vacinal.",
+        "citacao": {
+          "secao": "12.2.17",
+          "pagina": 216
+        }
+      },
+      "apresentacao": {
+        "consta": true,
+        "texto": "a vacina HPV quadrivalente é apresentada na forma de suspensão injetável em frasco-ampola unidose de 0,5 mL.",
+        "citacao": {
+          "secao": "12.2.17",
+          "pagina": 214
+        }
+      },
+      "composicao": {
+        "consta": true,
+        "texto": "a vacina HPV quadrivalente recombinante é inativada, constituída por proteínas L1 do HPV tipos 6, 11, 16 e 18. Contém como excipientes o adjuvante sulfato hidroxifosfato de alumínio amorfo, cloreto de sódio, L-histidina, polissorbato 80, borato de sódio e água para injetáveis. O produto não contém conservantes ou antibióticos.",
+        "citacao": {
+          "secao": "12.2.17",
+          "pagina": 214
+        }
+      }
+    },
+    "documentoId": "manual-normas-vacinacao",
+    "versao": "2024-2ed-rev"
+  },
+  {
+    "slug": "influenza",
+    "nome": "Vacina influenza trivalente (fragmentada, inativada)",
+    "sigla": "INF3",
+    "apelidos": [
+      "INF3",
+      "influenza",
+      "gripe",
+      "vacina da gripe",
+      "trivalente"
+    ],
+    "publicos": [
+      "crianca",
+      "adolescente",
+      "adulto",
+      "idoso"
+    ],
+    "secao": "12.2.18",
+    "paginaIni": 217,
+    "paginaFim": 218,
+    "campos": {
+      "indicacao": {
+        "consta": true,
+        "texto": "é indicada para proteger contra o vírus da influenza e contra as complicações causadas pela doença, principalmente as pneumonias bacterianas secundárias. A vacinação anual é recomendada para grupos prioritários a partir de 6 meses de idade.",
+        "citacao": {
+          "secao": "12.2.18",
+          "pagina": 217
+        }
+      },
+      "idadeMinima": {
+        "consta": true,
+        "texto": "A vacinação anual é recomendada para grupos prioritários a partir de 6 meses de idade.",
+        "citacao": {
+          "secao": "12.2.18",
+          "pagina": 217
+        }
+      },
+      "esquema": {
+        "consta": true,
+        "texto": "a vacina influenza é administrada anualmente para grupos prioritários. O número de doses e o volume são estabelecidos de acordo com a faixa etária da primovacinação para pessoas a partir dos 6 meses de idade, conforme mostra o Quadro 17.",
+        "citacao": {
+          "secao": "12.2.18",
+          "pagina": 217
+        }
+      },
+      "contraindicacoes": {
+        "consta": true,
+        "texto": "além das contraindicações comuns a todos os imunobiológicos, a vacina influenza está contraindicada para:\n• Crianças menores de 6 meses de idade.\n• História de anafilaxia a componentes da vacina em doses anteriores.",
+        "citacao": {
+          "secao": "12.2.18",
+          "pagina": 217
+        }
+      },
+      "precaucoes": {
+        "consta": true,
+        "texto": "• Em caso de ocorrência de síndrome de Guillain-Barré (SGB) no período de até 30 dias após recebimento de dose anterior, recomenda-se realizar avaliação médica criteriosa sobre benefício e risco da vacina antes da administração de uma nova dose.\n• Pessoas que após ingestão de ovo apresentaram outros sinais de anafilaxia (angioedema, desconforto respiratório ou vômitos repetidos): administre a vacina em ambiente adequado para o atendimento de urgência e emergência para tratar manifestações alérgicas graves. A vacinação deve ser supervisionada por um profissional de saúde que seja capaz de reconhecer e atender as condições alérgicas graves. Mais informações podem ser encontradas no site do Centers for Disease Control and Prevention – Flu Vaccine and People with Egg Allergies, disponível em https://www.cdc.gov/flu/prevent/egg-allergies.htm.",
+        "citacao": {
+          "secao": "12.2.18",
+          "pagina": 217
+        }
+      },
+      "via": {
+        "consta": true,
+        "texto": "a vacina influenza trivalente (fragmentada e inativada) deve ser administrada por via intramuscular ou subcutânea.\nEm indivíduos que apresentam doenças hemorrágicas ou estejam utilizando anticoagulantes orais, recomenda-se a administração da vacina por via subcutânea.",
+        "citacao": {
+          "secao": "12.2.18",
+          "pagina": 218
+        }
+      },
+      "conservacao": {
+        "consta": true,
+        "texto": "a vacina é conservada de +2°C a +8°C (sendo ideal +5°C), não podendo ser congelada, pois o congelamento provoca a perda de potência ou cristalização, aumentando o risco de eventos adversos.",
+        "citacao": {
+          "secao": "12.2.18",
+          "pagina": 218
+        }
+      },
+      "preparo": {
+        "consta": true,
+        "texto": "além das orientações gerais para o preparo das vacinas, não há orientação específica.",
+        "citacao": {
+          "secao": "12.2.18",
+          "pagina": 218
+        }
+      },
+      "simultaneidade": {
+        "consta": true,
+        "texto": "a vacina influenza pode ser administrada simultaneamente com as demais vacinas do Calendário Nacional de Vacinação, sem necessidade de qualquer intervalo.",
+        "citacao": {
+          "secao": "12.2.18",
+          "pagina": 218
+        }
+      },
+      "aposAdministracao": {
+        "consta": true,
+        "texto": "além das orientações gerais após a administração das vacinas, não há orientação específica.",
+        "citacao": {
+          "secao": "12.2.18",
+          "pagina": 218
+        }
+      },
+      "apresentacao": {
+        "consta": true,
+        "texto": "a vacina influenza é apresentada sob a forma de suspensão líquida em seringa preenchida ou em frascos unidose ou multidose.",
+        "citacao": {
+          "secao": "12.2.18",
+          "pagina": 217
+        }
+      },
+      "composicao": {
+        "consta": true,
+        "texto": "é composta por diferentes cepas do vírus Myxovirus influenzae inativado, fragmentado e purificado, cultivado em ovos embrionados de galinha, contendo, ainda, traços de neomicina ou polimixina, gentamicina e timerosal como conservantes. A composição e a concentração de antígenos de hemaglutinina (HA) são definidas a cada ano em função dos dados epidemiológicos, que apontam o tipo e a cepa do vírus influenza que está circulando de forma predominante nos hemisférios Norte e Sul.",
+        "citacao": {
+          "secao": "12.2.18",
+          "pagina": 217
+        }
+      }
+    },
+    "documentoId": "manual-normas-vacinacao",
+    "versao": "2024-2ed-rev"
+  },
+  {
+    "slug": "raiva",
+    "nome": "Vacina raiva (inativada)",
+    "sigla": "VR",
+    "apelidos": [
+      "VR",
+      "raiva",
+      "antirrábica",
+      "mordedura",
+      "profilaxia pós-exposição",
+      "pré-exposição",
+      "antirrabica",
+      "profilaxia pos-exposicao",
+      "pre-exposicao"
+    ],
+    "publicos": [
+      "crianca",
+      "adolescente",
+      "adulto",
+      "gestante",
+      "idoso"
+    ],
+    "secao": "12.2.19",
+    "paginaIni": 219,
+    "paginaFim": 225,
+    "campos": {
+      "indicacao": {
+        "consta": true,
+        "texto": "a vacina raiva (inativada) é indicada para a profilaxia da raiva humana. A normatização e a administração da vacina raiva (inativada) se dá nas seguintes situações:\nPré-exposição: a vacina é indicada para pessoas com risco de exposição permanente ao vírus da raiva, durante atividades ocupacionais, como:\n• Profissionais e auxiliares de laboratórios de virologia e anatomopatologia para a raiva.\n• Profissionais que atuam na captura de quirópteros.\n• Médicos veterinários e outros profissionais que atuam constantemente sob risco de exposição ao vírus rábico (zootecnistas, agrônomos, biólogos, funcionários de zoológicos/ parques ambientais, espeleólogos).\n• Estudantes de medicina veterinária e estudantes que atuem em captura e manejo de mamíferos silvestres potencialmente transmissores da raiva.\n• Profissionais que atuam em área epidêmica para raiva canina de variantes 1 e 2, com registro de casos nos últimos cinco anos, na captura, contenção, manejo, coleta de amostras, vacinação de cães, que podem ser vítimas de ataques por cães.\n• Pessoas com risco de exposição ocasional ao vírus, como turistas que viajam para áreas endêmicas ou epidêmicas para risco de transmissão da raiva, principalmente canina, devem ser avaliadas individualmente, podendo receber a profilaxia pré-exposição, dependendo do risco a que estarão expostas durante a viagem. Entre os viajantes, considerar:\n▶ Se realizarão atividades ocupacionais ou recreativas que aumentam o risco de exposição a animais potencialmente raivosos (especialmente cães).\n▶ Que podem ter dificuldade em obter acesso imediato a profilaxia pós-exposição (por exemplo, parte rural de um país ou longe da região mais próxima a uma unidade de saúde).\n• Pessoas atuam no resgate e no manejo de animais domésticos sem histórico conhecido (por exemplo: membros de organizações de proteção e bem-estar animal).\nAs vantagens da profilaxia pré-exposição são:\n• Simplificar a terapia pós-exposição, eliminando a necessidade de imunização passiva com SAR ou IGHAR, e diminuir o número de doses da vacina.\n• Desencadear resposta imune secundária mais rápida (booster), quando iniciada pós-exposição.\nPós-exposição: indicada para pessoas expostas ao risco de infecção pelo vírus da raiva devido a acidentes, como mordedura, arranhadura e lambedura de mucosas, provocados por animais transmissores.",
+        "citacao": {
+          "secao": "12.2.19",
+          "pagina": 219,
+          "paginaFim": 220
+        }
+      },
+      "idadeMinima": {
+        "consta": false
+      },
+      "esquema": {
+        "consta": true,
+        "texto": "o volume a ser administrado varia conforme o fabricante (0,5 mL ou 1,0 mL), quando for utilizada a via intramuscular. Quando for utilizada a via intradérmica (ID), o volume total da dose é de 0,2 mL que deve ser dividido em duas aplicações de 0,1 mL cada e administradas em dois sítios distintos (recomendado face anterior do antebraço direito e esquerdo), independentemente da apresentação da vacina, seja 0,5 mL ou 1,0 mL (dependendo do laboratório produtor).\nO esquema de vacinação contra a raiva deve ser seguido rigorosamente em função da letalidade da doença, sendo importante orientar o usuário sobre a continuidade do esquema profilático.\nO usuário vacinado deve ser rigorosamente acompanhado e, em caso de não comparecimento na data aprazada, ele deve ser avisado por qualquer meio de comunicação, inclusive mediante visita e vacinação em domicílio.\n1. Profilaxia pré-exposição: na pré-exposição, ou seja, quando for indicada a administração da vacina antes do contato com o vírus da raiva, o esquema é de duas doses: no dia zero e no dia sete. O controle sorológico, restrito aos profissionais expostos ao risco constante, é uma exigência básica para a correta avaliação do indivíduo vacinado.\nO controle sorológico é feito a partir do 14º dia após a última dose do esquema.\nProfissionais que realizam pré-exposição devem repetir a titulação de anticorpos com periodicidade de acordo com o risco a que estão expostos, disposto no Guia de Vigilância em Saúde.\nO controle sorológico (titulação) de anticorpos é exigência indispensável para a correta avaliação do esquema de pré-exposição.\n2. Profilaxia pós-exposição: na pós-exposição, o esquema depende do tipo de exposição, das condições do animal agressor e da situação epidemiológica local da doença. Essas características são fundamentais para determinar a indicação ou não da proﬁlaxia para raiva, de acordo com os esquemas do Quadro 22 e Figura 22 – Fluxograma para profilaxia da raiva humana pós-exposição com vacina raiva.\n3. Profilaxia reexposição 3.1. Em caso de reexposição em pacientes que fizeram pré-exposição (PrEP):\n• O SAR e a IGHAR não estão indicados.\n• Independentemente do intervalo de tempo, se o paciente recebeu esquema de PrEP completo, indica-se a profilaxia nos dias 0 e 3.\n• Caso seja aplicada apenas uma dose de PrEP, essa deve ser desconsiderada e o esquema de profilaxia, indicado para o caso, deve ser iniciado.\nCaso apresente comprovação sorológica com títulos protetores (maiores que 0,5 UI/mL), não administre a vacina.\nCaso não apresente comprovação sorológica ou o título seja inferior a 0,5 UI/mL, aplique uma dose e realize o teste sorológico a partir do 14º dia após a vacinação.\n3.2. Em caso de reexposição em pacientes que já fizeram pós-exposição (PEP)\n• O SAR e a IGHAR não estão indicados.\n• Até 90 dias, se o esquema anterior de PEP foi completo, não indicar profilaxia. Se foi incompleto, administrar as doses faltantes.\n• Após 90 dias, independentemente do intervalo de tempo, se o paciente recebeu pelo menos duas doses do esquema de PEP, indicar a vacina nos dias 0 e 3.\n• Atenção: quando na PEP anterior foi aplicada apenas uma dose, essa deve ser desconsiderada e o esquema de profilaxia, indicado para o caso, deve ser iniciado.\nNesses casos de reexposição, não indicar Soro Antirrábico ou Imunoglobulina Antirrábica.",
+        "citacao": {
+          "secao": "12.2.19",
+          "pagina": 220,
+          "paginaFim": 224
+        }
+      },
+      "contraindicacoes": {
+        "consta": true,
+        "texto": "não há contraindicação específica para vacina e soro em caso de profilaxia pós-exposição, considerando-se a gravidade e a evolução fatal da doença, para crianças de qualquer idade, gestantes, lactantes, doenças intercorrentes ou pessoas imunocomprometidas, incluindo doentes com HIV/aids.\nQuando o usuário estiver fazendo o uso de corticoide ou imunossupressores, se possível, suspenda o tratamento após avaliação do médico assistente, logo que iniciar o esquema de vacinação e retorne logo após completar o esquema vacinal.",
+        "citacao": {
+          "secao": "12.2.19",
+          "pagina": 220
+        }
+      },
+      "precaucoes": {
+        "consta": false
+      },
+      "via": {
+        "consta": true,
+        "texto": "a vacina raiva (inativada) é administrada por via intramuscular ou via intradérmica. Na via intramuscular, aplicar preferencialmente no músculo deltoide ou vasto lateral. Não aplicar no glúteo. Na via intradérmica, aplicar preferencialmente no antebraço ou na região de delimitação do músculo deltoide.",
+        "citacao": {
+          "secao": "12.2.19",
+          "pagina": 224
+        }
+      },
+      "conservacao": {
+        "consta": true,
+        "texto": "a vacina é conservada de +2°C a +8°C (sendo ideal +5°C), não podendo ser congelada, pois o congelamento provoca a perda de potência ou cristalização, aumentando o risco de eventos adversos.",
+        "citacao": {
+          "secao": "12.2.19",
+          "pagina": 224
+        }
+      },
+      "preparo": {
+        "consta": true,
+        "texto": "não há orientação específica para o preparo dessa vacina.",
+        "citacao": {
+          "secao": "12.2.19",
+          "pagina": 225
+        }
+      },
+      "simultaneidade": {
+        "consta": true,
+        "texto": "a vacina raiva (inativada) pode ser administrada simultaneamente com as demais vacinas do Calendário Nacional de Vacinação, sem necessidade de qualquer intervalo.",
+        "citacao": {
+          "secao": "12.2.19",
+          "pagina": 224
+        }
+      },
+      "aposAdministracao": {
+        "consta": true,
+        "texto": "não há orientação específica após a administração dessa vacina.",
+        "citacao": {
+          "secao": "12.2.19",
+          "pagina": 225
+        }
+      },
+      "apresentacao": {
+        "consta": true,
+        "texto": "a vacina raiva (inativada) é apresentada sob a forma liofilizada, acompanhada do respectivo diluente. É administrada como profilaxia (pré-exposição, pós-exposição e reexposição) da raiva humana normatizada pelo Ministério da Saúde.",
+        "citacao": {
+          "secao": "12.2.19",
+          "pagina": 219
+        }
+      },
+      "composicao": {
+        "consta": true,
+        "texto": "a vacina raiva (inativada) é produzida em culturas distintas de células (células Vero ou células de embrião de galinha) com cepas de vírus Pasteur (PV), vírus da raiva da cepa Wistar PM/WI 38-1503-3M ou vírus da raiva da cepa Wistar PM/WI 38-1503-3M ou Pittman-Moore (PM), inativados pela betapropriolactona.",
+        "citacao": {
+          "secao": "12.2.19",
+          "pagina": 219
+        }
+      }
+    },
+    "documentoId": "manual-normas-vacinacao",
+    "versao": "2024-2ed-rev"
+  },
+  {
+    "slug": "pneumococica-23",
+    "nome": "Vacina pneumocócica 23-valente (polissacarídica)",
+    "sigla": "VPP23",
+    "apelidos": [
+      "VPP23",
+      "pneumo 23",
+      "pneumocócica polissacarídica",
+      "pneumonia",
+      "pneumococo",
+      "pneumococica polissacaridica"
+    ],
+    "publicos": [
+      "crianca",
+      "adolescente",
+      "adulto",
+      "idoso"
+    ],
+    "secao": "12.2.20",
+    "paginaIni": 225,
+    "paginaFim": 226,
+    "campos": {
+      "indicacao": {
+        "consta": true,
+        "texto": "a vacina pneumocócica 23-valente (polissacarídica) está indicada na rotina de vacinação dos povos indígenas a partir de 5 anos de idade sem comprovação vacinal com as vacinas pneumocócicas conjugadas e na vacinação de usuários de 60 anos e mais em condições especiais, não vacinados que vivem acamados e/ou em instituições fechadas, como casas geriátricas, hospitais, unidades de acolhimento/asilos e casas de repouso.\nEssa vacina também está indicada para usuários com condições clínicas especiais nos CRIE nas seguintes indicações: HIV/aids, pacientes oncológicos, transplantados de órgãos sólidos, transplantados de células-tronco hematopoiéticas (TMO), asplenia anatômica ou funcional e doenças relacionadas, fístula liquórica, implante de cóclea, imunodeficiências congênitas, nefropatias crônicas/hemodiálise/síndrome nefrótica, pneumopatias crônicas, exceto asma intermitente ou persistente leve, asma persistente moderada ou grave, fibrose cística (mucoviscidose), cardiopatias crônicas hepatopatias crônicas, doenças neurológicas crônicas incapacitantes, trissomias, diabetes mellitus e doenças de depósito.",
+        "citacao": {
+          "secao": "12.2.20",
+          "pagina": 225
+        }
+      },
+      "idadeMinima": {
+        "consta": false
+      },
+      "esquema": {
+        "consta": true,
+        "texto": "o esquema corresponde a duas doses nas pessoas com 60 anos de idade e mais não vacinadas e que vivem acamadas ou em instituições. Administrar uma dose adicional, uma única vez, respeitando o intervalo mínimo de cinco anos da dose inicial.\n• Rotina de vacinação dos povos indígenas: administrar uma dose em todos os indígenas a partir de 5 anos de idade SEM comprovação vacinal com as vacinas pneumocócicas conjugadas. Administrar uma dose de reforço, uma única vez, respeitando o intervalo mínimo de 5 anos da dose inicial.\n• Rotina de vacinação de pessoas de 60 anos e mais em condições especiais: Administrar uma dose a partir de 60 anos, para idosos não vacinados que vivem acamados e/ou institucionalizados (como casas geriátricas, hospitais, unidades de acolhimento/asilos e casas de repouso). Administrar uma dose de reforço, uma única vez, respeitando o intervalo mínimo de cinco anos da dose inicial.\nO volume correspondente a uma dose é de 0,5 mL.",
+        "citacao": {
+          "secao": "12.2.20",
+          "pagina": 225,
+          "paginaFim": 226
+        }
+      },
+      "contraindicacoes": {
+        "consta": true,
+        "texto": "além das contraindicações comuns a todo imunobiológico, a vacina pneumocócica 23-valente (polissacarídica) está contraindicada para crianças menores de 2 anos (1 ano, 11 meses e 29 dias) de idade.",
+        "citacao": {
+          "secao": "12.2.20",
+          "pagina": 225
+        }
+      },
+      "precaucoes": {
+        "consta": false
+      },
+      "via": {
+        "consta": true,
+        "texto": "a via de administração recomendada é a intramuscular; eventualmente pode ser feita por via subcutânea, como nos casos de doenças hemorrágicas.",
+        "citacao": {
+          "secao": "12.2.20",
+          "pagina": 226
+        }
+      },
+      "conservacao": {
+        "consta": true,
+        "texto": "a vacina é conservada entre +2°C e +8°C (sendo ideal +5°C), não podendo ser congelada, pois o congelamento provoca a perda de potência ou cristalização, aumentando o risco de eventos adversos.",
+        "citacao": {
+          "secao": "12.2.20",
+          "pagina": 226
+        }
+      },
+      "preparo": {
+        "consta": true,
+        "texto": "além das orientações gerais para o preparo das vacinas, não há orientação específica.",
+        "citacao": {
+          "secao": "12.2.20",
+          "pagina": 226
+        }
+      },
+      "simultaneidade": {
+        "consta": true,
+        "texto": "a vacina pneumocócica 23-valente (polissacarídica) pode ser administrada simultaneamente com as demais vacinas do Calendário Nacional de Vacinação, sem necessidade de qualquer intervalo.",
+        "citacao": {
+          "secao": "12.2.20",
+          "pagina": 226
+        }
+      },
+      "aposAdministracao": {
+        "consta": true,
+        "texto": "além das orientações gerais após a administração das vacinas, não há orientação específica.",
+        "citacao": {
+          "secao": "12.2.20",
+          "pagina": 226
+        }
+      },
+      "apresentacao": {
+        "consta": true,
+        "texto": "a vacina pneumocócica 23-valente (polissacarídica) é apresentada sob a forma líquida, em frasco unidose.",
+        "citacao": {
+          "secao": "12.2.20",
+          "pagina": 225
+        }
+      },
+      "composicao": {
+        "consta": true,
+        "texto": "a vacina pneumocócica 23-valente (polissacarídica) é constituída de uma suspensão de antígenos polissacarídicos purificados, não conjugados, com 23 sorotipos de pneumococo, em solução salina e conservada por fenol. Os 23 tipos capsulares de pneumococos incluídos na vacina são: 1, 2, 3, 4, 5, 6B, 7F, 8, 9N, 9V, 10A, 11A, 12F, 14, 15B, 17F, 18C, 19A, 19F, 20, 22F, 23F, 33F. A vacina contém timerosal.",
+        "citacao": {
+          "secao": "12.2.20",
+          "pagina": 225
+        }
+      }
+    },
+    "documentoId": "manual-normas-vacinacao",
+    "versao": "2024-2ed-rev"
+  },
+  {
+    "slug": "varicela",
+    "nome": "Vacina varicela (atenuada)",
+    "sigla": "VZ",
+    "apelidos": [
+      "VZ",
+      "VVZ",
+      "varicela",
+      "catapora"
+    ],
+    "publicos": [
+      "crianca",
+      "adolescente",
+      "adulto"
+    ],
+    "secao": "12.2.21",
+    "paginaIni": 226,
+    "paginaFim": 229,
+    "campos": {
+      "indicacao": {
+        "consta": true,
+        "texto": "a vacina varicela (atenuada) está indicada para a proteção contra a varicela. A vacinação é recomendada para crianças aos 4 anos de idade e a população indígena na rotina.\nEm situações emergenciais e na indisponibilidade da vacina tetraviral, as vacinas varicela (atenuada) e tríplice viral (sarampo, caxumba, rubéola – atenuada) poderão ser utilizadas, devendo ser administradas de forma simultânea.",
+        "citacao": {
+          "secao": "12.2.21",
+          "pagina": 226,
+          "paginaFim": 227
+        }
+      },
+      "idadeMinima": {
+        "consta": false
+      },
+      "esquema": {
+        "consta": true,
+        "texto": "Na rotina: uma dose aos 4 anos de idade corresponde à segunda dose da vacina varicela, considerando a dose de tetraviral aos 15 meses de idade. Crianças não vacinadas oportunamente aos 4 anos de idade poderão ser vacinadas até 6 anos 11 meses e 29 dias.\nPovos indígenas: a partir dos 7 anos de idade não vacinados ou sem comprovação vacinal, administre uma ou duas doses de vacina varicela (atenuada), a depender da faixa etária e do laboratório produtor.\nTrabalhadores da saúde: não vacinados, receber uma ou duas doses de vacina varicela (atenuada), a depender do laboratório produtor.\nO volume da dose da vacina é de 0,5 mL.\nEm situação emergencial de surto de varicela em ambiente hospitalar, creches e em áreas indígenas, a vacinação de bloqueio deve ser realizada conforme orientações do Quadro 24 a seguir:\nOs surtos de varicela registrados em outros ambientes poderão ser atendidos a depender da situação epidemiológica e da avaliação de risco realizada pelas três esferas de governo do Sistema Único de Saúde, bem como se houver disponibilidade de insumos.",
+        "citacao": {
+          "secao": "12.2.21",
+          "pagina": 227,
+          "paginaFim": 228
+        }
+      },
+      "contraindicacoes": {
+        "consta": true,
+        "texto": "além das contraindicações comuns a todo imunobiológico, a vacina varicela está contraindicada para gestantes, crianças menores de 9 meses de idade e pessoas imunodeprimidas.",
+        "citacao": {
+          "secao": "12.2.21",
+          "pagina": 227
+        }
+      },
+      "precaucoes": {
+        "consta": false
+      },
+      "via": {
+        "consta": true,
+        "texto": "a vacina varicela deve ser administrada por via subcutânea.",
+        "citacao": {
+          "secao": "12.2.21",
+          "pagina": 229
+        }
+      },
+      "conservacao": {
+        "consta": true,
+        "texto": "a vacina é conservada entre +2°C e +8°C (sendo ideal +5°C), não podendo ser congelada, pois o congelamento provoca a perda de potência ou cristalização, aumentando o risco de eventos adversos.",
+        "citacao": {
+          "secao": "12.2.21",
+          "pagina": 228
+        }
+      },
+      "preparo": {
+        "consta": true,
+        "texto": "além das orientações gerais para o preparo das vacinas, não há orientação específica.",
+        "citacao": {
+          "secao": "12.2.21",
+          "pagina": 229
+        }
+      },
+      "simultaneidade": {
+        "consta": true,
+        "texto": "a vacina varicela pode ser administrada simultaneamente com as demais vacinas do Calendário Nacional de Vacinação. Caso a vacina varicela não seja administrada simultaneamente com a vacina tríplice viral ou a vacina febre amarela, considere o intervalo mínimo de 30 dias entre as doses (mínimo de 15 dias).",
+        "citacao": {
+          "secao": "12.2.21",
+          "pagina": 228
+        }
+      },
+      "aposAdministracao": {
+        "consta": true,
+        "texto": "além das orientações gerais após a administração das vacinas, não há orientação específica.",
+        "citacao": {
+          "secao": "12.2.21",
+          "pagina": 229
+        }
+      },
+      "apresentacao": {
+        "consta": true,
+        "texto": "a vacina varicela (atenuada) é apresentada sob a forma liofilizada, em frasco unidose, acompanhada do respectivo diluente.",
+        "citacao": {
+          "secao": "12.2.21",
+          "pagina": 226
+        }
+      },
+      "composicao": {
+        "consta": true,
+        "texto": "a vacina varicela (atenuada) é composta de vírus vivo atenuado, proveniente da cepa Oka ou MAV/06, a depender do laboratório produtor. Pode conter gelatina e traços de neomicina, kanamicina e eritromicina.",
+        "citacao": {
+          "secao": "12.2.21",
+          "pagina": 226
+        }
+      }
+    },
+    "documentoId": "manual-normas-vacinacao",
+    "versao": "2024-2ed-rev"
+  }
+]
