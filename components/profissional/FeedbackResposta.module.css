@@ -1,0 +1,51 @@
+.feedback {
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--line);
+}
+.linha {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+.pergunta {
+  margin: 0;
+  font-weight: 600;
+}
+.botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+.motivos {
+  border: 0;
+  margin: 0 0 var(--space-3);
+  padding: 0;
+  display: grid;
+  gap: var(--space-1);
+}
+.motivos legend {
+  padding: 0;
+  margin-bottom: var(--space-2);
+}
+.opcao {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: var(--target);
+  cursor: pointer;
+}
+.opcao input {
+  width: 22px;
+  height: 22px;
+  accent-color: var(--blue);
+  flex: none;
+}
+.ok {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0;
+  color: var(--green);
+  font-weight: 600;
+}

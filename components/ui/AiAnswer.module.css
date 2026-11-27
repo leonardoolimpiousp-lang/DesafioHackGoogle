@@ -1,0 +1,121 @@
+.resposta {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-4);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sheet);
+}
+.titulo {
+  font-size: var(--text-lg);
+  margin: 0;
+}
+.titulo:focus {
+  outline: none;
+}
+.titulo:focus-visible {
+  outline: 3px solid var(--blue);
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-weight: 600;
+  margin: 0;
+}
+/* Indicador discreto; o texto ao lado é o que informa. */
+.indicador {
+  flex: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid var(--blue);
+  border-right-color: transparent;
+  animation: girar 900ms linear infinite;
+}
+@keyframes girar {
+  to { transform: rotate(360deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .indicador { animation: none; border-right-color: var(--blue); }
+}
+
+.provisorio {
+  margin-top: var(--space-3);
+  padding: var(--space-3);
+  border: 1px dashed var(--line-strong);
+  border-radius: var(--radius-control);
+}
+.provisorioRotulo {
+  font-size: var(--text-sm);
+  color: var(--ink-soft);
+  margin-bottom: var(--space-1);
+}
+.provisorioTexto {
+  margin: 0;
+  color: var(--ink-soft);
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+.direta {
+  font-size: var(--text-lg);
+  line-height: 1.4;
+}
+.detalhe {
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+.confianca {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  background: var(--amber-tint);
+  border-radius: var(--radius-control);
+}
+.iconeConfianca {
+  flex: none;
+  color: var(--amber);
+}
+.fontes {
+  margin-top: var(--space-2);
+}
+.fontesTitulo {
+  font-size: var(--text-base);
+  margin-bottom: var(--space-1);
+}
+.fontesLista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: var(--space-3);
+}
+
+.erro {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  background: var(--amber-tint);
+  border-left: 4px solid var(--amber);
+  border-radius: var(--radius-control);
+}
+.iconeErro {
+  flex: none;
+  color: var(--amber);
+}
+.erroTexto {
+  font-weight: 600;
+}
+
+.acoes {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+}

@@ -1,0 +1,18 @@
+.home {
+  display: flex;
+  flex-direction: column;
+}
+.titulo {
+  font-size: var(--text-xl);
+}
+.intro {
+  color: var(--ink-soft);
+  margin-bottom: var(--space-5);
+}
+.pergunta {
+  margin-top: var(--space-6);
+  padding: var(--space-4);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sheet);
+}

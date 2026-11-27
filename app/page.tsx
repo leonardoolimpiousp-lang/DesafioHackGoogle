@@ -1,9 +1,15 @@
-// Placeholder da F0. A frente "profissional" substitui esta página pela busca de vacina.
+import { listarFichas } from "@/lib/fichas";
+import type { ItemBusca } from "@/lib/busca";
+import Inicio from "@/components/profissional/Inicio";
+
 export default function Home() {
-  return (
-    <>
-      <h1>VacinAI</h1>
-      <p>Busca de vacina e perguntas com citação do manual. Em construção.</p>
-    </>
-  );
+  // Só os campos da busca vão para o cliente.
+  const itens: ItemBusca[] = listarFichas().map(({ slug, nome, sigla, apelidos, publicos }) => ({
+    slug,
+    nome,
+    sigla,
+    apelidos,
+    publicos,
+  }));
+  return <Inicio itens={itens} />;
 }
