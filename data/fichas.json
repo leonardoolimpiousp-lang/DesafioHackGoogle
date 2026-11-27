@@ -1,0 +1,118 @@
+[
+  {
+    "slug": "triplice-viral",
+    "nome": "Vacina sarampo, caxumba e rubéola (tríplice viral)",
+    "sigla": "SCR",
+    "apelidos": [
+      "tríplice viral",
+      "triplice viral",
+      "SCR",
+      "sarampo",
+      "caxumba",
+      "rubéola"
+    ],
+    "publicos": [
+      "crianca",
+      "adolescente",
+      "adulto"
+    ],
+    "secao": "12.2.12",
+    "paginaIni": 203,
+    "paginaFim": 206,
+    "campos": {
+      "indicacao": {
+        "consta": true,
+        "texto": "[FIXTURE F0] Texto de exemplo; será substituído pela extração do manual.",
+        "citacao": {
+          "secao": "12.2.12",
+          "pagina": 204
+        }
+      },
+      "idadeMinima": {
+        "consta": true,
+        "texto": "[FIXTURE F0] Texto de exemplo; será substituído pela extração do manual.",
+        "citacao": {
+          "secao": "12.2.12",
+          "pagina": 204
+        }
+      },
+      "esquema": {
+        "consta": true,
+        "texto": "[FIXTURE F0] Texto de exemplo; será substituído pela extração do manual.",
+        "citacao": {
+          "secao": "12.2.12",
+          "pagina": 204
+        }
+      },
+      "contraindicacoes": {
+        "consta": true,
+        "texto": "[FIXTURE F0] Texto de exemplo; será substituído pela extração do manual.",
+        "citacao": {
+          "secao": "12.2.12",
+          "pagina": 204
+        }
+      },
+      "precaucoes": {
+        "consta": true,
+        "texto": "[FIXTURE F0] Texto de exemplo; será substituído pela extração do manual.",
+        "citacao": {
+          "secao": "12.2.12",
+          "pagina": 204
+        }
+      },
+      "via": {
+        "consta": true,
+        "texto": "[FIXTURE F0] Texto de exemplo; será substituído pela extração do manual.",
+        "citacao": {
+          "secao": "12.2.12",
+          "pagina": 204
+        }
+      },
+      "conservacao": {
+        "consta": true,
+        "texto": "[FIXTURE F0] Texto de exemplo; será substituído pela extração do manual.",
+        "citacao": {
+          "secao": "12.2.12",
+          "pagina": 204
+        }
+      },
+      "preparo": {
+        "consta": false
+      },
+      "simultaneidade": {
+        "consta": true,
+        "texto": "[FIXTURE F0] Texto de exemplo; será substituído pela extração do manual.",
+        "citacao": {
+          "secao": "12.2.12",
+          "pagina": 204
+        }
+      },
+      "aposAdministracao": {
+        "consta": true,
+        "texto": "[FIXTURE F0] Texto de exemplo; será substituído pela extração do manual.",
+        "citacao": {
+          "secao": "12.2.12",
+          "pagina": 204
+        }
+      },
+      "apresentacao": {
+        "consta": true,
+        "texto": "[FIXTURE F0] Texto de exemplo; será substituído pela extração do manual.",
+        "citacao": {
+          "secao": "12.2.12",
+          "pagina": 204
+        }
+      },
+      "composicao": {
+        "consta": true,
+        "texto": "[FIXTURE F0] Texto de exemplo; será substituído pela extração do manual.",
+        "citacao": {
+          "secao": "12.2.12",
+          "pagina": 204
+        }
+      }
+    },
+    "documentoId": "manual-normas-vacinacao",
+    "versao": "2024-2ed-rev"
+  }
+]

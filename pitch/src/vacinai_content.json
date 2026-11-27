@@ -1,0 +1,16 @@
+{
+  "company_name": "VacinAI",
+  "theme": {
+    "primary": "0A5BA8",
+    "secondary": "1D6E45",
+    "accent": "7DB8F0",
+    "bg_dark": "102A3A",
+    "bg_light": "F6F8F9",
+    "text_light": "FFFFFF",
+    "text_dark": "102A3A",
+    "text_muted": "3D5566",
+    "warn": "7A4F00",
+    "font_header": "Atkinson Hyperlegible",
+    "font_body": "Atkinson Hyperlegible"
+  }
+}

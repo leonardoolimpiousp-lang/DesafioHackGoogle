@@ -1,0 +1,26 @@
+[
+  {
+    "id": "fixture-1",
+    "documento_id": "manual-normas-vacinacao",
+    "versao": "2024-2ed-rev",
+    "secao_id": "12.2.12",
+    "secao_titulo": "[FIXTURE F0] Vacina sarampo, caxumba e rubéola",
+    "pagina_ini": 205,
+    "pagina_fim": 206,
+    "vacina_slug": "triplice-viral",
+    "campo": "simultaneidade",
+    "texto": "[FIXTURE F0] Texto de exemplo; será substituído pela extração do manual."
+  },
+  {
+    "id": "fixture-2",
+    "documento_id": "manual-normas-vacinacao",
+    "versao": "2024-2ed-rev",
+    "secao_id": "9.4.3",
+    "secao_titulo": "[FIXTURE F0] Conservação",
+    "pagina_ini": 119,
+    "pagina_fim": 119,
+    "vacina_slug": null,
+    "campo": null,
+    "texto": "[FIXTURE F0] Texto de exemplo; será substituído pela extração do manual."
+  }
+]

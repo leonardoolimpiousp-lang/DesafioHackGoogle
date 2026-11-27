@@ -1,0 +1,649 @@
+<title>PRD VacinAI</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;800&family=Atkinson+Hyperlegible+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: documento de leitura, coluna única de ~68ch com índice lateral fixo no desktop; chips de citação "§ seção · p." como marca do assunto */
+:root {
+  --bg: #F6F8F9;
+  --surface: #FFFFFF;
+  --ink: #102A3A;
+  --ink-soft: #3D5566;
+  --line: #D5DEE4;
+  --blue: #0A5BA8;      /* azul-sala: ação, links */
+  --blue-tint: #E3EEF8;
+  --green: #1D6E45;     /* dose aplicada / ok */
+  --green-tint: #E2F2E8;
+  --amber: #7A4F00;     /* atenção */
+  --amber-tint: #FFF1CC;
+  --red: #A61B1B;       /* sinal de alarme */
+  --red-tint: #FCE6E4;
+  --font-text: "Atkinson Hyperlegible Next", "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "Atkinson Hyperlegible Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0D1820; --surface: #13222C; --ink: #E6EEF2; --ink-soft: #A9BCC8; --line: #2A3D4A;
+  --blue: #7DB8F0; --blue-tint: #15324A; --green: #7FD3A3; --green-tint: #123326;
+  --amber: #F2C14E; --amber-tint: #3A2C08; --red: #FF9A90; --red-tint: #3D1715; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #0D1820; --surface: #13222C; --ink: #E6EEF2; --ink-soft: #A9BCC8; --line: #2A3D4A;
+  --blue: #7DB8F0; --blue-tint: #15324A; --green: #7FD3A3; --green-tint: #123326;
+  --amber: #F2C14E; --amber-tint: #3A2C08; --red: #FF9A90; --red-tint: #3D1715; color-scheme: dark; }
+
+*, *::before, *::after { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--font-text); font-size: 17px; line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0 4rem; }
+a { color: var(--blue); text-underline-offset: 2px; }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; border-radius: 3px; }
+.wrap { max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 3rem; }
+@media (max-width: 880px) { .wrap { grid-template-columns: minmax(0, 1fr); gap: 0; } nav.toc { display: none; } }
+
+header.doc { max-width: 1120px; margin: 0 auto; padding-block: 2.5rem 1.5rem; border-bottom: 1px solid var(--line); margin-bottom: 2rem; }
+.eyebrow { font-family: var(--font-mono); font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-soft); }
+h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.1; margin: .4rem 0 .6rem; font-weight: 800; text-wrap: balance; }
+.lede { font-size: 1.15rem; color: var(--ink-soft); max-width: 62ch; margin: 0; }
+.meta { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin-top: 1.2rem; font-size: .9rem; color: var(--ink-soft); }
+.meta b { color: var(--ink); font-weight: 600; }
+
+nav.toc { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 1.5rem); align-self: start; font-size: .9rem; }
+nav.toc ol { list-style: none; padding: 0; margin: 0; display: grid; gap: .35rem; counter-reset: toc; }
+nav.toc a { color: var(--ink-soft); text-decoration: none; display: block; padding: .15rem 0; }
+nav.toc a:hover { color: var(--blue); }
+
+main { min-width: 0; }
+section { padding-block: 1.25rem 1.75rem; border-bottom: 1px solid var(--line); }
+section:last-child { border-bottom: 0; }
+h2 { font-size: 1.6rem; line-height: 1.2; margin: 0 0 1rem; font-weight: 800; text-wrap: balance; scroll-margin-top: 1.5rem; }
+h3 { font-size: 1.15rem; margin: 1.6rem 0 .5rem; font-weight: 800; }
+p, li { max-width: 68ch; }
+ul, ol { padding-left: 1.25rem; }
+li + li { margin-top: .3rem; }
+strong { font-weight: 800; }
+
+.cite { font-family: var(--font-mono); font-size: .78rem; white-space: nowrap; background: var(--blue-tint); color: var(--blue); padding: .1rem .45rem; border-radius: 4px; font-weight: 600; }
+.tag { display: inline-block; font-family: var(--font-mono); font-size: .75rem; font-weight: 600; padding: .1rem .45rem; border-radius: 4px; border: 1px solid currentColor; }
+.p0 { color: var(--red); } .p1 { color: var(--amber); } .p2 { color: var(--ink-soft); } .ok { color: var(--green); }
+
+.tldr { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 1.25rem 1.5rem; }
+.tldr p { margin: .3rem 0; }
+
+.table-scroll { overflow-x: auto; margin: 1rem 0; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: .93rem; min-width: 560px; }
+th, td { text-align: left; vertical-align: top; padding: .65rem .8rem; border-bottom: 1px solid var(--line); }
+th { font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; color: var(--ink-soft); font-weight: 600; background: var(--bg); }
+tr:last-child td { border-bottom: 0; }
+td p { margin: 0; }
+
+.grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; margin: 1rem 0; }
+.persona { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 1rem 1.1rem; min-width: 0; }
+.persona h3 { margin: 0 0 .15rem; }
+.persona .role { font-size: .85rem; color: var(--ink-soft); margin: 0 0 .6rem; }
+.persona ul { margin: 0; font-size: .93rem; }
+
+.vpc { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin: 1rem 0; }
+.vpc > div { border-top: 4px solid var(--line); padding-top: .6rem; min-width: 0; }
+.vpc .jobs { border-color: var(--blue); } .vpc .pains { border-color: var(--red); } .vpc .gains { border-color: var(--green); }
+.vpc h3 { margin: 0 0 .4rem; font-size: 1rem; }
+.vpc ul { margin: 0; font-size: .93rem; }
+
+.req { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 1rem 1.2rem; margin: 1rem 0; }
+.req h3 { margin: 0 0 .4rem; display: flex; gap: .6rem; align-items: baseline; flex-wrap: wrap; }
+.req .ac { font-size: .92rem; border-top: 1px dashed var(--line); margin-top: .7rem; padding-top: .6rem; }
+.req .ac b { font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; color: var(--ink-soft); }
+.req .ac ul { margin: .3rem 0 0; }
+
+.callout { border-left: 4px solid var(--amber); background: var(--amber-tint); padding: .8rem 1rem; border-radius: 0 6px 6px 0; margin: 1rem 0; }
+.callout.alarm { border-color: var(--red); background: var(--red-tint); }
+.callout p { margin: 0; }
+.callout b { color: var(--ink); }
+
+figure { margin: 1.25rem 0; }
+figure .svg-scroll { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 1rem; }
+figure svg { display: block; width: 100%; min-width: 640px; height: auto; color: var(--ink); }
+figcaption { font-size: .88rem; color: var(--ink-soft); margin-top: .5rem; max-width: 68ch; }
+
+.phase { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: .3rem 1rem; padding: .8rem 0; border-bottom: 1px solid var(--line); }
+.phase:last-child { border-bottom: 0; }
+.phase .when { font-family: var(--font-mono); font-size: .82rem; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+.phase .when b { display: block; font-size: 1rem; color: var(--ink); }
+.phase h3 { margin: 0; font-size: 1.02rem; }
+.phase p { margin: .2rem 0; font-size: .93rem; }
+.owner { font-family: var(--font-mono); font-size: .75rem; font-weight: 600; padding: .05rem .4rem; border-radius: 4px; background: var(--bg); border: 1px solid var(--line); }
+@media (max-width: 520px) { .phase { grid-template-columns: minmax(0, 1fr); } }
+
+details { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: .6rem 1rem; margin: .6rem 0; }
+summary { cursor: pointer; font-weight: 600; }
+.mono { font-family: var(--font-mono); font-size: .88rem; }
+pre { font-family: var(--font-mono); font-size: .82rem; background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: .8rem; overflow-x: auto; }
+footer { max-width: 1120px; margin: 2rem auto 0; font-size: .85rem; color: var(--ink-soft); }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+</style>
+
+<header class="doc">
+  <div class="eyebrow">PRD · Desafio Empreende com IA · Vacinação Segura</div>
+  <h1>VacinAI</h1>
+  <p class="lede">Assistente de bolso para enfermeiros e agentes comunitários de saúde: responde dúvidas técnicas citando o manual oficial (seção e página) e transforma a resposta numa tela simples para mostrar ao paciente.</p>
+  <div class="meta">
+    <span><b>Versão</b> 1.0 · 27/11/2026</span>
+    <span><b>Fonte única</b> Manual de Normas e Procedimentos para Vacinação, MS, 2ª ed. rev., 2024</span>
+    <span><b>Prazo do MVP</b> 1–2 dias</span>
+    <span><b>Stack</b> Next.js + Supabase pgvector + Gemini</span>
+  </div>
+</header>
+
+<div class="wrap">
+<nav class="toc" aria-label="Índice">
+  <ol>
+    <li><a href="#resumo">Resumo</a></li>
+    <li><a href="#problema">Problema</a></li>
+    <li><a href="#personas">Personas</a></li>
+    <li><a href="#jornada">Jornada</a></li>
+    <li><a href="#objetivos">Objetivos e não-objetivos</a></li>
+    <li><a href="#historias">Histórias de usuário</a></li>
+    <li><a href="#requisitos">Requisitos</a></li>
+    <li><a href="#arquitetura">Arquitetura</a></li>
+    <li><a href="#fases">Fases de implementação</a></li>
+    <li><a href="#metricas">Métricas e aceite</a></li>
+    <li><a href="#demo">Roteiro de demo</a></li>
+    <li><a href="#riscos">Riscos</a></li>
+    <li><a href="#perguntas">Perguntas em aberto</a></li>
+    <li><a href="#roadmap">Roadmap</a></li>
+  </ol>
+</nav>
+
+<main>
+<section id="resumo">
+  <h2>Resumo</h2>
+  <div class="tldr">
+    <p><strong>Para quem:</strong> enfermeiros da sala de vacina e ACS da Atenção Primária.</p>
+    <p><strong>O que resolve:</strong> achar a orientação certa do manual em segundos, com rastreabilidade, e explicá-la ao paciente no nível de linguagem dele, com imagens e acessibilidade.</p>
+    <p><strong>O que entregamos no MVP:</strong> Modo Profissional (ficha da vacina + perguntas com citação + recusa honesta) e Modo Paciente (tela para mostrar, em 3 níveis de linguagem, com pictogramas e leitura em voz alta). Carteira simulada do Meu SUS Digital é stretch.</p>
+    <p><strong>Depois (V2):</strong> coach por IA para conversar com pacientes hesitantes, focado em crenças e valores.</p>
+  </div>
+
+  <h3>Cobertura dos itens do desafio</h3>
+  <p>O desafio pede três ou mais itens. O VacinAI cobre os quatro:</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Item do desafio</th><th>Funcionalidade</th><th>Onde está no manual</th></tr></thead>
+    <tbody>
+      <tr><td>Dado o nome de uma vacina, localizar apresentação, composição, indicação, contraindicação, esquema e idade mínima</td><td><span class="tag p0">P0-1</span> Ficha da vacina</td><td><span class="cite">§ 12.2.1–12.2.21 · p. 177–229</span></td></tr>
+      <tr><td>Instruir sobre conservação, preparo e administração</td><td><span class="tag p0">P0-2</span> Perguntas técnicas com citação</td><td><span class="cite">§ 9.4.3 · p. 119</span> <span class="cite">§ 11 · p. 148</span></td></tr>
+      <tr><td>Esclarecer a importância e o funcionamento das vacinas</td><td><span class="tag p0">P0-4</span> Modo Paciente: "Por que esta vacina"</td><td><span class="cite">§ 8 · p. 87</span></td></tr>
+      <tr><td>Ajudar o cidadão a compreender as orientações da sala de vacinação</td><td><span class="tag p0">P0-5</span> Cartão de orientação pós-vacina</td><td><span class="cite">§ 10.1 · p. 137</span> <span class="cite">Quadro 9 · p. 83</span></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="problema">
+  <h2>Problema</h2>
+  <p>O manual tem 296 páginas. Na sala de vacina, com fila, a enfermeira precisa de uma resposta exata (um intervalo, uma contraindicação, a temperatura de conservação) e não tem tempo de folhear o PDF. Depois de aplicar a vacina, precisa explicar ao paciente o que esperar, quando voltar e quais sinais pedem retorno, para pessoas com níveis muito diferentes de letramento.</p>
+  <p>O próprio manual reconhece esse segundo problema: diz que "a comunicação sobre saúde não pode se restringir à informação técnico-científica" e que ela precisa ser adaptada ao perfil do usuário <span class="cite">§ 10.1.1 · p. 138</span>. Também aponta que as falsas contraindicações pesam na hesitação vacinal e no alcance das coberturas <span class="cite">§ 10.1.4 · p. 143</span>.</p>
+  <p>Quando isso falha, a vacina é adiada sem motivo, o esquema fica incompleto, o paciente sai sem entender os sinais de alarme e a confiança no serviço cai. A vacina é gratuita no SUS; o gargalo está em informação confiável, comunicação acessível e confiança. Barreiras de acesso ainda existem em alguns lugares (transporte, falta pontual de vacina), e o VacinAI não as resolve; quando a vacina está na sala, o que decide é a conversa.</p>
+
+  <h3>Contexto em números</h3>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Dado</th><th>Fonte</th></tr></thead>
+    <tbody>
+      <tr><td>O PNI oferece de graça 48 imunobiológicos (31 vacinas, 13 soros, 4 imunoglobulinas), em cerca de 38 mil salas de vacina e 52 CRIEs</td><td>Manual, <span class="cite">§ 1.4.1 · p. 22</span></td></tr>
+      <tr><td>Em 2025, só 2 vacinas de bebê (BCG e hepatite B) bateram a meta de 95% (dados preliminares)</td><td><a href="https://www.acessa.com/noticias/2026/01/304983-brasil-atinge-meta-de-apenas-duas-vacinas-para-bebes-em-2025.html">Painel do MS, via Acessa.com, jan/2026</a></td></tr>
+      <tr><td>As Américas perderam o status de eliminação do sarampo em nov/2025; o Brasil mantém o seu, com 70 casos em 2026 ligados a vírus importado</td><td><a href="https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/brasil-mantem-eliminacao-do-sarampo-apos-avanco-da-doenca-em-paises-das-americas">Ministério da Saúde, 17/11/2026</a></td></tr>
+    </tbody>
+  </table></div>
+  <p class="note" style="color:var(--ink-soft);font-size:.9rem">Demais dados (desinformação, confiança, adesão) e ressalvas estão em <span class="mono">pitch/pesquisa-fontes.md</span>, a mesma base do pitch deck.</p>
+
+  <h3>Value Proposition Canvas do profissional</h3>
+  <div class="vpc">
+    <div class="jobs"><h3>Tarefas</h3><ul>
+      <li>Garantir cobertura vacinal adequada no território da UBS</li>
+      <li>Aplicar a vacina certa, na dose e no intervalo certos</li>
+      <li>Explicar a cada paciente qual vacina, por quê e quando não pode tomar</li>
+      <li>Dominar técnica: preparo, diluição, via, conservação, contraindicações</li>
+    </ul></div>
+    <div class="pains"><h3>Dores</h3><ul>
+      <li>Informação confiável está espalhada num PDF longo</li>
+      <li>Não há tempo para consultar durante o atendimento</li>
+      <li>Difícil traduzir linguagem técnica para baixo letramento</li>
+      <li>Avaliar a caderneta e calcular o que falta toma tempo</li>
+      <li>Hesitação por crenças e valores, sem treino em abordagem</li>
+    </ul></div>
+    <div class="gains"><h3>Ganhos</h3><ul>
+      <li>Resposta em segundos, com seção e página para conferir</li>
+      <li>Tela pronta para mostrar ao paciente, com imagens</li>
+      <li>Segurança para não adiar vacina por falsa contraindicação</li>
+      <li>Menos retrabalho e menos esquemas incompletos</li>
+    </ul></div>
+  </div>
+</section>
+
+<section id="personas">
+  <h2>Personas</h2>
+  <p>Personas fictícias, construídas a partir do relato do time e do manual.</p>
+  <div class="grid3">
+    <div class="persona"><h3>Ana, 34</h3><p class="role">Enfermeira, responsável pela sala de vacina de uma UBS urbana</p><ul>
+      <li>Atende fila contínua, muitas crianças e idosos</li>
+      <li>Dúvidas frequentes: intervalos entre vacinas vivas, esquemas de atraso, conservação</li>
+      <li>Usa o celular pessoal; desconfia de respostas sem fonte</li>
+      <li><strong>Precisa:</strong> resposta exata e rastreável em menos de 30 s</li>
+    </ul></div>
+    <div class="persona"><h3>Josué, 41</h3><p class="role">Agente comunitário de saúde, visita domiciliar</p><ul>
+      <li>Não aplica vacina, mas confere cadernetas e faz busca ativa</li>
+      <li>Ensino médio; Android simples; 4G instável</li>
+      <li>Ouve dúvidas e boatos nas casas</li>
+      <li><strong>Precisa:</strong> explicar com simplicidade e saber o que está atrasado</li>
+    </ul></div>
+    <div class="persona"><h3>Dona Cida, 62</h3><p class="role">Cuidadora do neto de 12 meses (quem vê a tela)</p><ul>
+      <li>Baixo letramento em saúde; usa óculos de leitura</li>
+      <li>Tem medo de febre e de "reação"</li>
+      <li>Esquece a data de retorno</li>
+      <li><strong>Precisa:</strong> letra grande, imagem, frase curta e áudio</li>
+    </ul></div>
+  </div>
+</section>
+
+<section id="jornada">
+  <h2>Jornada na sala de vacina</h2>
+  <p>A jornada segue o atendimento descrito no manual: acolhimento, triagem, avaliação do histórico, contraindicações, administração e orientação <span class="cite">§ 10.1 · p. 137</span> <span class="cite">Quadro 9 · p. 83</span>.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Momento</th><th>O que a Ana faz</th><th>Dor</th><th>Onde o VacinAI entra</th></tr></thead>
+    <tbody>
+      <tr><td><strong>1. Acolhimento e triagem</strong></td><td>Escuta o paciente, pergunta condições de saúde</td><td>Dúvida se uma condição contraindica ou é falsa contraindicação</td><td>Pergunta livre com citação <span class="tag p0">P0-2</span></td></tr>
+      <tr><td><strong>2. Histórico vacinal</strong></td><td>Lê a caderneta e decide o que aplicar</td><td>Calcular atrasos, doses e intervalos de cabeça</td><td>Carteira simulada e vacinas faltantes <span class="tag p1">P1-1</span></td></tr>
+      <tr><td><strong>3. Conferência técnica</strong></td><td>Confere esquema, via, volume e conservação</td><td>PDF longo, pouco tempo</td><td>Ficha da vacina <span class="tag p0">P0-1</span></td></tr>
+      <tr><td><strong>4. Administração</strong></td><td>Aplica a vacina</td><td>Paciente ansioso, perguntas no momento</td><td>"Por que esta vacina" no Modo Paciente <span class="tag p0">P0-4</span></td></tr>
+      <tr><td><strong>5. Orientação e retorno</strong></td><td>Explica o que esperar, sinais de alarme, próxima dose</td><td>Paciente não entende ou esquece</td><td>Cartão pós-vacina com pictogramas e áudio <span class="tag p0">P0-5</span></td></tr>
+      <tr><td><strong>6. Paciente hesitante</strong></td><td>Tenta convencer quem recusa</td><td>Crenças e valores, pouco tempo, sem treino</td><td>Coach anti-desinformação <span class="tag p2">V2</span></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="objetivos">
+  <h2>Objetivos e não-objetivos</h2>
+  <h3>Objetivos</h3>
+  <ol>
+    <li><strong>Fidelidade:</strong> 90% ou mais das respostas do conjunto de avaliação com conteúdo correto e citação correta (seção + página).</li>
+    <li><strong>Honestidade:</strong> 100% das perguntas fora do manual recebem "não consta no manual", sem resposta inventada.</li>
+    <li><strong>Velocidade:</strong> profissional encontra a ficha de qualquer uma das 21 vacinas em até 2 toques e 10 segundos.</li>
+    <li><strong>Compreensão:</strong> a versão "Bem simples" usa frases de até 15 palavras e nenhum termo técnico sem explicação.</li>
+    <li><strong>Acessibilidade:</strong> WCAG 2.2 AA em todas as telas (ABNT NBR 17225); AAA de contraste no Modo Paciente.</li>
+  </ol>
+  <h3>Não-objetivos</h3>
+  <ul>
+    <li><strong>Usar fontes fora do manual.</strong> Regra do desafio. Calendário Nacional e notas técnicas ficam para o roadmap.</li>
+    <li><strong>Prescrever ou decidir pelo profissional.</strong> O app informa e cita; a decisão clínica é humana.</li>
+    <li><strong>Registrar vacinação.</strong> Registro continua no sistema oficial; não competimos com o SI-PNI.</li>
+    <li><strong>Tratar dados reais de pacientes.</strong> Regra D003: só dados fictícios no MVP (LGPD).</li>
+    <li><strong>Gerar imagens por IA em tempo real.</strong> Risco de imagem errada; usamos pictogramas fixos e revisados.</li>
+  </ul>
+</section>
+
+<section id="historias">
+  <h2>Histórias de usuário</h2>
+  <h3>Enfermeira (Ana)</h3>
+  <ul>
+    <li>Como enfermeira da sala de vacina, quero digitar o nome ou a sigla de uma vacina e ver a ficha completa, para conferir esquema e contraindicações sem abrir o PDF.</li>
+    <li>Como enfermeira, quero que cada informação mostre seção e página do manual, para conferir a fonte quando tiver dúvida.</li>
+    <li>Como enfermeira, quero perguntar em linguagem natural ("posso aplicar tríplice viral e febre amarela juntas num bebê de 1 ano?"), para resolver casos de intervalo e simultaneidade.</li>
+    <li>Como enfermeira, quero que o app diga claramente quando o manual não traz a resposta, para não confiar numa informação inventada.</li>
+    <li>Como enfermeira, quero transformar a resposta numa tela simples para o paciente, para explicar sem perder tempo reescrevendo.</li>
+  </ul>
+  <h3>ACS (Josué)</h3>
+  <ul>
+    <li>Como ACS, quero escolher o nível de linguagem da explicação, para adaptar a cada família.</li>
+    <li>Como ACS, quero ver na carteira de um paciente quais vacinas estão faltando, para orientar a ida à UBS.</li>
+    <li>Como ACS com internet instável, quero que as fichas abram mesmo com sinal fraco, para usar na visita domiciliar.</li>
+  </ul>
+  <h3>Paciente (Dona Cida)</h3>
+  <ul>
+    <li>Como cuidadora, quero ver em letra grande e com desenhos o que é normal depois da vacina e quando voltar à UBS, para não me assustar à toa nem ignorar um sinal de alarme.</li>
+    <li>Como pessoa com dificuldade de leitura, quero ouvir a explicação em voz alta, para entender sem depender de ler.</li>
+  </ul>
+  <h3>Casos de borda</h3>
+  <ul>
+    <li>Pergunta sobre vacina que não está no manual (dengue, covid-19): recusa honesta com sugestão de fonte oficial.</li>
+    <li>Pergunta ambígua ("vacina da gripe"): o app mapeia para a vacina influenza trivalente e mostra a correspondência.</li>
+    <li>Sem conexão: fichas em cache abrem; perguntas livres mostram aviso de que precisam de internet.</li>
+  </ul>
+</section>
+
+<section id="requisitos">
+  <h2>Requisitos</h2>
+
+  <div class="req">
+    <h3><span class="tag p0">P0-1</span> Ficha da vacina</h3>
+    <p>Busca por nome, sigla ou apelido (ex.: "tríplice viral", "SCR", "sarampo"). Abre uma ficha com campos fixos: apresentação, composição, indicação, idade mínima, contraindicações, precauções, esquema/dose/volume, via de administração, conservação, simultaneidade e cuidados após a administração. A ficha vem de extração estruturada do capítulo 12, sem geração livre, o que elimina alucinação nesse fluxo.</p>
+    <div class="ac"><b>Critérios de aceite</b><ul>
+      <li>Dado "tríplice viral", quando a Ana busca, então vê a ficha da SCR com cada campo acompanhado de <span class="cite">§ 12.2.12 · p. 203–206</span>.</li>
+      <li>As 21 vacinas do capítulo 12 têm ficha; campo ausente no manual aparece como "Não consta no manual", nunca vazio nem preenchido por IA.</li>
+      <li>Busca tolera erro de digitação e acento ("triplice", "febre amarela", "VFA").</li>
+      <li>A página citada é a página impressa no manual (a que o profissional vê no papel).</li>
+    </ul></div>
+  </div>
+
+  <div class="req">
+    <h3><span class="tag p0">P0-2</span> Perguntas técnicas com citação</h3>
+    <p>Campo de pergunta livre. Recuperação híbrida (vetorial + texto) sobre o manual inteiro; o Gemini responde só com o contexto recuperado e devolve as citações. O servidor valida que cada citação existe nos trechos recuperados antes de mostrar.</p>
+    <div class="ac"><b>Critérios de aceite</b><ul>
+      <li>Dada a pergunta "posso aplicar tríplice viral e febre amarela no mesmo dia num bebê de 1 ano?", a resposta diz que em menores de 2 anos não se aplicam simultaneamente, com intervalo de 30 dias (mínimo 15), e cita <span class="cite">§ 12.2.12 · p. 205–206</span>.</li>
+      <li>Toda resposta tem ao menos uma citação clicável que abre o trecho original.</li>
+      <li>Resposta sem citação válida não é exibida; vira recusa (P0-3).</li>
+      <li>Resposta exibida em streaming; primeira palavra em até 2 s.</li>
+    </ul></div>
+  </div>
+
+  <div class="req">
+    <h3><span class="tag p0">P0-3</span> Recusa honesta</h3>
+    <p>Quando a recuperação não encontra trecho relevante (abaixo do limiar de similaridade) ou o modelo marca <span class="mono">consta_no_manual: false</span>, o app responde que o manual não traz a informação e indica onde procurar, sem inventar.</p>
+    <div class="ac"><b>Critérios de aceite</b><ul>
+      <li>Dado "qual o esquema da vacina da dengue?", o app responde que o manual não contém essa vacina e sugere consultar o Calendário Nacional e as notas técnicas do PNI.</li>
+      <li>A recusa nunca traz número de dose, idade ou intervalo.</li>
+    </ul></div>
+  </div>
+
+  <div class="req">
+    <h3><span class="tag p0">P0-4</span> Modo Paciente ("mostrar a tela")</h3>
+    <p>Botão "Mostrar ao paciente" em qualquer ficha ou resposta. Reescreve o conteúdo em um de três níveis de linguagem, sem acrescentar fatos, e monta uma tela de leitura com fonte grande, pictogramas de uma biblioteca fechada e botão "Ouvir" (síntese de voz em português do navegador).</p>
+    <ul>
+      <li><strong>Bem simples:</strong> frases de até 15 palavras, palavras do dia a dia, um pictograma por ideia.</li>
+      <li><strong>Simples:</strong> frases curtas, termos técnicos explicados entre parênteses.</li>
+      <li><strong>Completo:</strong> texto do manual organizado, para quem quer detalhes.</li>
+    </ul>
+    <div class="ac"><b>Critérios de aceite</b><ul>
+      <li>A versão reescrita só contém fatos presentes na resposta de origem (checado no conjunto de avaliação).</li>
+      <li>Texto base de 20 px ou mais; contraste de 7:1 ou mais; alvos de toque de 48 px ou mais.</li>
+      <li>Pictogramas vêm de uma lista fechada (local da aplicação, febre, dor, inchaço, sinal de alarme, retorno, calendário, gestante, alergia), cada um com texto alternativo.</li>
+      <li>"Ouvir" lê o conteúdo na ordem da tela e pode ser pausado.</li>
+      <li>A tela não mostra a citação técnica em destaque, mas mantém um rodapé "Fonte: Manual do Ministério da Saúde, p. X".</li>
+    </ul></div>
+  </div>
+
+  <div class="req">
+    <h3><span class="tag p0">P0-5</span> Cartão de orientação pós-vacina</h3>
+    <p>Modelo fixo em três blocos: "O que pode acontecer e é normal", "Volte à UBS ou procure atendimento se…" e "Sua próxima dose". Preenchido apenas com o que o manual diz sobre aquela vacina e com as orientações gerais (síncope até 15 minutos após <span class="cite">p. 84</span>, anafilaxia <span class="cite">Apêndice B · p. 287</span>, aprazamento <span class="cite">Quadro 9 · p. 83</span>).</p>
+    <div class="callout"><p><b>Achado importante:</b> as fichas do capítulo 12 não trazem uma lista sistemática de eventos adversos por vacina; a BCG é exceção, com a evolução normal da lesão vacinal <span class="cite">§ 12.2.1 · p. 177–181</span>. Quando o manual não detalha os efeitos de uma vacina, o bloco mostra "Pergunte ao profissional que aplicou a vacina" em vez de inventar. Isso precisa aparecer no pitch como decisão de segurança.</p></div>
+    <div class="ac"><b>Critérios de aceite</b><ul>
+      <li>Sinais de alarme usam cor, ícone e texto juntos (nunca só cor).</li>
+      <li>A data da próxima dose é preenchida pelo profissional ou pela carteira simulada, nunca estimada pela IA.</li>
+    </ul></div>
+  </div>
+
+  <div class="req">
+    <h3><span class="tag p0">P0-6</span> Acessibilidade e uso em campo</h3>
+    <p>Seguir o design system do projeto (<span class="mono">knowledge/product/design-system.md</span>) e a diretriz WCAG 2.2 AA do guia do hack: HTML semântico, 100% operável por teclado, foco visível, contraste 4,5:1 em texto e 3:1 em controles, alvos de 48×48 px, zoom de 200% sem rolagem horizontal, <span class="mono">aria-live="polite"</span> nas respostas, respeito a <span class="mono">prefers-reduced-motion</span>.</p>
+    <div class="ac"><b>Critérios de aceite</b><ul>
+      <li>Lighthouse Accessibility 95 ou mais nas telas do caminho crítico; zero erros no WAVE.</li>
+      <li>Fluxo crítico completo só com teclado e com leitor de tela (TalkBack ou VoiceOver).</li>
+      <li>Auditoria com o prompt <span class="mono">prompts/auditoria-usabilidade-acessibilidade.md</span> antes da demo, sem achados A/AA abertos.</li>
+    </ul></div>
+  </div>
+
+  <div class="req">
+    <h3><span class="tag p1">P1-1</span> Carteira simulada e vacinas faltantes</h3>
+    <p>Pacientes fictícios com histórico vacinal no formato de recursos <span class="mono">Immunization</span> (FHIR, como na RNDS). O profissional escolhe um paciente e vê: vacinas aplicadas, vacinas faltantes para a idade, próxima dose e intervalo mínimo. As regras de esquema vêm das fichas do capítulo 12, cada sugestão com citação. Login gov.br e Meu SUS Digital são simulados por um botão "Entrar como paciente de teste".</p>
+    <div class="ac"><b>Critérios de aceite</b><ul>
+      <li>Dado o paciente fictício de 13 meses com SCR D1 aplicada aos 12 meses, o app indica a segunda dose (tetraviral ou tríplice viral + varicela) aos 15 meses, com <span class="cite">§ 12.2.12 · p. 204</span>.</li>
+      <li>A tela avisa que, no uso real, o Calendário Nacional vigente prevalece.</li>
+      <li>Nenhum CPF, CNS ou nome real; dados claramente marcados como teste.</li>
+    </ul></div>
+  </div>
+
+  <div class="req">
+    <h3><span class="tag p1">P1-2</span> Feedback por resposta</h3>
+    <p>Botões "Útil" e "Não útil, motivo" em cada resposta, gravados no Supabase sem dados pessoais. Alimentam o refino com o prompt <span class="mono">prompts/refino-fluxos-telas.md</span>.</p>
+  </div>
+
+  <div class="req">
+    <h3><span class="tag p1">P1-3</span> Fichas offline</h3>
+    <p>As 21 fichas são geradas estaticamente e ficam em cache (PWA), para o ACS usar com sinal fraco.</p>
+  </div>
+
+  <div class="req">
+    <h3><span class="tag p2">P2</span> Considerações futuras (influenciam a arquitetura)</h3>
+    <ul>
+      <li><strong>Coach anti-desinformação (V2):</strong> o profissional descreve o paciente, suas crenças, valores e argumentos; a IA sugere uma abordagem com entrevista motivacional e permite treinar em role-play. Usa a seção de comunicação do manual <span class="cite">§ 6.2 · p. 70</span> e, no produto real, fontes científicas validadas.</li>
+      <li><strong>Mais fontes oficiais:</strong> Calendário Nacional, notas técnicas, Manual do CRIE e Manual de Eventos Adversos, com versão e data de cada documento. Por isso cada chunk já guarda <span class="mono">documento_id</span> e <span class="mono">versao</span>.</li>
+      <li><strong>Integração real com RNDS e gov.br:</strong> depende de credenciamento junto ao Ministério da Saúde.</li>
+      <li><strong>Libras e outros idiomas:</strong> vídeos em Libras para os cartões mais usados; espanhol para regiões de fronteira.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="arquitetura">
+  <h2>Arquitetura</h2>
+  <p>Dois caminhos: a ficha da vacina é determinística (extração estruturada, sem IA na hora da consulta); a pergunta livre passa por RAG com validação de citação. O Modo Paciente reescreve a saída de qualquer um dos dois.</p>
+
+  <figure>
+    <div class="svg-scroll">
+    <svg viewBox="0 0 900 380" role="img" aria-label="Fluxo do VacinAI: o PDF do manual é ingerido uma vez em fichas estruturadas e em trechos vetorizados; na consulta, a ficha sai direto do banco e a pergunta livre passa por busca híbrida, geração com Gemini e validação de citação, que recusa quando não há fonte; as duas saídas podem ser reescritas para o Modo Paciente.">
+      <defs>
+        <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker>
+      </defs>
+      <g font-family="Atkinson Hyperlegible Next, system-ui, sans-serif" font-size="13" fill="currentColor">
+        <text x="20" y="24" font-size="11" letter-spacing="1.2" opacity=".75">INGESTÃO (UMA VEZ)</text>
+        <text x="20" y="208" font-size="11" letter-spacing="1.2" opacity=".75">CONSULTA (A CADA USO)</text>
+        <line x1="20" y1="186" x2="880" y2="186" stroke="currentColor" stroke-opacity=".25" stroke-dasharray="4 4"/>
+
+        <rect x="20" y="44" width="150" height="56" rx="6" fill="none" stroke="currentColor"/>
+        <text x="95" y="68" text-anchor="middle" font-weight="700">Manual (PDF)</text>
+        <text x="95" y="86" text-anchor="middle" font-size="11">296 p.</text>
+
+        <rect x="230" y="44" width="180" height="56" rx="6" fill="none" stroke="currentColor"/>
+        <text x="320" y="68" text-anchor="middle" font-weight="700">Parser por seção</text>
+        <text x="320" y="86" text-anchor="middle" font-size="11">seção + página impressa</text>
+        <line x1="170" y1="72" x2="228" y2="72" stroke="currentColor" marker-end="url(#arr)"/>
+
+        <rect x="480" y="30" width="180" height="48" rx="6" fill="none" stroke="currentColor"/>
+        <text x="570" y="52" text-anchor="middle" font-weight="700">fichas_vacina</text>
+        <text x="570" y="68" text-anchor="middle" font-size="11">21 vacinas, campos fixos</text>
+        <rect x="480" y="100" width="180" height="48" rx="6" fill="none" stroke="currentColor"/>
+        <text x="570" y="122" text-anchor="middle" font-weight="700">chunks + pgvector</text>
+        <text x="570" y="138" text-anchor="middle" font-size="11">embeddings Gemini</text>
+        <polyline points="410,64 450,64 450,54 478,54" fill="none" stroke="currentColor" marker-end="url(#arr)"/>
+        <polyline points="410,80 450,80 450,124 478,124" fill="none" stroke="currentColor" marker-end="url(#arr)"/>
+        <text x="418" y="44" font-size="11">cap. 12</text>
+        <text x="452" y="160" font-size="11">manual todo</text>
+
+        <rect x="20" y="230" width="150" height="48" rx="6" fill="none" stroke="currentColor"/>
+        <text x="95" y="259" text-anchor="middle" font-weight="700">Busca por vacina</text>
+        <rect x="20" y="310" width="150" height="48" rx="6" fill="none" stroke="currentColor"/>
+        <text x="95" y="339" text-anchor="middle" font-weight="700">Pergunta livre</text>
+
+        <rect x="230" y="310" width="150" height="48" rx="6" fill="none" stroke="currentColor"/>
+        <text x="305" y="331" text-anchor="middle" font-weight="700">Busca híbrida</text>
+        <text x="305" y="347" text-anchor="middle" font-size="11">vetor + texto, top-k</text>
+        <line x1="170" y1="334" x2="228" y2="334" stroke="currentColor" marker-end="url(#arr)"/>
+        <line x1="305" y1="308" x2="560" y2="150" stroke="currentColor" stroke-opacity=".5" stroke-dasharray="3 3" marker-end="url(#arr)"/>
+        <text x="330" y="290" font-size="11">consulta</text>
+
+        <rect x="440" y="310" width="150" height="48" rx="6" fill="none" stroke="currentColor"/>
+        <text x="515" y="331" text-anchor="middle" font-weight="700">Gemini</text>
+        <text x="515" y="347" text-anchor="middle" font-size="11">só o contexto, JSON</text>
+        <line x1="380" y1="334" x2="438" y2="334" stroke="currentColor" marker-end="url(#arr)"/>
+
+        <rect x="650" y="310" width="150" height="48" rx="6" fill="none" stroke="currentColor" stroke-width="2.5"/>
+        <text x="725" y="331" text-anchor="middle" font-weight="700">Validador</text>
+        <text x="725" y="347" text-anchor="middle" font-size="11">citação existe?</text>
+        <line x1="590" y1="334" x2="648" y2="334" stroke="currentColor" marker-end="url(#arr)"/>
+
+        <rect x="650" y="230" width="150" height="48" rx="6" fill="none" stroke="currentColor"/>
+        <text x="725" y="251" text-anchor="middle" font-weight="700">Resposta + § p.</text>
+        <text x="725" y="267" text-anchor="middle" font-size="11">Modo Profissional</text>
+        <line x1="725" y1="308" x2="725" y2="280" stroke="currentColor" marker-end="url(#arr)"/>
+        <text x="732" y="298" font-size="11">sim</text>
+        <line x1="800" y1="334" x2="826" y2="334" stroke="currentColor" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+        <text x="830" y="330" font-size="11">não:</text>
+        <text x="830" y="345" font-size="11">recusa</text>
+
+        <polyline points="170,254 630,254 648,254" fill="none" stroke="currentColor" marker-end="url(#arr)"/>
+        <text x="400" y="248" font-size="11">lê fichas_vacina direto</text>
+
+        <rect x="830" y="230" width="60" height="48" rx="6" fill="none" stroke="currentColor"/>
+        <text x="860" y="251" text-anchor="middle" font-weight="700" font-size="12">Modo</text>
+        <text x="860" y="267" text-anchor="middle" font-weight="700" font-size="12">Paciente</text>
+        <line x1="800" y1="254" x2="828" y2="254" stroke="currentColor" marker-end="url(#arr)"/>
+      </g>
+    </svg>
+    </div>
+    <figcaption>A ficha não passa pelo modelo; a pergunta livre só é exibida se o validador encontrar a citação nos trechos recuperados. Sem citação, a resposta vira recusa.</figcaption>
+  </figure>
+
+  <h3>Decisões técnicas</h3>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Camada</th><th>Decisão</th><th>Por quê</th></tr></thead>
+    <tbody>
+      <tr><td>Front-end</td><td>Next.js App Router, TypeScript strict, Server Components; fichas com <span class="mono">generateStaticParams</span></td><td>Fichas estáticas abrem rápido e funcionam em cache</td></tr>
+      <tr><td>Ingestão</td><td>Script Node/Python: texto por página, mapeia página do PDF para página impressa pelo rodapé, divide por títulos numerados (ex.: "12.2.12")</td><td>Citação precisa usar a página que o profissional vê no papel (no cap. 12, impressa = PDF − 1)</td></tr>
+      <tr><td>Chunks</td><td>500–800 tokens, sobreposição de 80; metadados <span class="mono">secao_id, secao_titulo, pagina_ini, pagina_fim, vacina_slug, campo, documento_id, versao</span></td><td>Citação por seção e página; pronto para múltiplas fontes</td></tr>
+      <tr><td>Busca</td><td>pgvector (cosseno) + full-text em português, combinados por RRF</td><td>Siglas como "SCR" e "VFA" falham só com embedding</td></tr>
+      <tr><td>Modelos</td><td>Gemini embeddings e Gemini Flash (versão estável mais recente), nomes em variáveis de ambiente</td><td>Barato, rápido, alinhado ao hack do Google; troca de modelo sem deploy de código</td></tr>
+      <tr><td>Contrato de resposta</td><td>JSON: <span class="mono">resposta, citacoes[{secao, pagina}], consta_no_manual, confianca</span></td><td>Permite validar citações no servidor</td></tr>
+      <tr><td>Modo Paciente</td><td>Segunda chamada recebe só a resposta validada + nível; escolhe pictogramas de lista fechada</td><td>Impede acréscimo de fatos e imagens erradas</td></tr>
+      <tr><td>Segurança</td><td>Chave do Gemini só no servidor; Supabase com RLS e chave pública; nada de <span class="mono">service_role</span> no front</td><td>Regras do projeto e LGPD</td></tr>
+    </tbody>
+  </table></div>
+
+  <details>
+    <summary>Prompt de sistema do Modo Profissional (rascunho)</summary>
+<pre>Você é o VacinAI, assistente para profissionais de saúde.
+Responda SOMENTE com base nos trechos do Manual de Normas e
+Procedimentos para Vacinação (MS, 2024) fornecidos em CONTEXTO.
+- Cite seção e página de cada afirmação.
+- Se o CONTEXTO não responder, retorne consta_no_manual=false e
+  não dê números, idades, doses ou intervalos.
+- Não use conhecimento externo, mesmo que pareça correto.
+- Seja direto: comece pela resposta, depois o detalhe.
+Formato: JSON {resposta, citacoes:[{secao, pagina}],
+consta_no_manual, confianca}</pre>
+  </details>
+</section>
+
+<section id="fases">
+  <h2>Fases de implementação</h2>
+  <p>Cerca de 24 horas de trabalho efetivo. Claude e Codex trabalham em paralelo em pastas separadas, depois de fixar os contratos de tipos na F0: Codex em <span class="mono">app/</span> e <span class="mono">components/</span>; Claude em <span class="mono">lib/rag/</span>, <span class="mono">scripts/ingest/</span> e <span class="mono">eval/</span>.</p>
+
+  <div class="phase"><div class="when"><b>F0</b>h0–2</div><div>
+    <h3>Setup e contratos <span class="owner">Codex</span></h3>
+    <p>Next.js + Supabase (pgvector, RLS), variáveis de ambiente, <span class="mono">lib/types.ts</span> com <span class="mono">FichaVacina</span>, <span class="mono">Citacao</span>, <span class="mono">RespostaRAG</span>. Design system aplicado como tokens.</p>
+    <p><strong>Pronto quando:</strong> deploy de preview no ar com página vazia e tipos versionados.</p>
+  </div></div>
+  <div class="phase"><div class="when"><b>F1</b>h2–8</div><div>
+    <h3>Ingestão, fichas e RAG <span class="owner">Claude</span></h3>
+    <p>Parser por seção com página impressa, extração das 21 fichas, embeddings, busca híbrida, rota <span class="mono">/api/perguntar</span> com streaming, validador de citação e recusa.</p>
+    <p><strong>Pronto quando:</strong> 10 perguntas de teste respondem com citação correta e 3 perguntas fora do manual são recusadas.</p>
+  </div></div>
+  <div class="phase"><div class="when"><b>F2</b>h8–14</div><div>
+    <h3>Modo Profissional <span class="owner">Codex</span></h3>
+    <p>Busca de vacina, ficha, chips de citação que abrem o trecho, campo de pergunta, estados de carregando, vazio e erro.</p>
+    <p><strong>Pronto quando:</strong> fluxo "buscar → ficha → perguntar" funciona no celular.</p>
+  </div></div>
+  <div class="phase"><div class="when"><b>F3</b>h14–20</div><div>
+    <h3>Modo Paciente <span class="owner">Claude</span> prompts · <span class="owner">Codex</span> UI</h3>
+    <p>Reescrita em 3 níveis, biblioteca de pictogramas, cartão pós-vacina, botão "Ouvir", tela de alto contraste.</p>
+    <p><strong>Pronto quando:</strong> qualquer ficha ou resposta vira tela de paciente em até 2 toques.</p>
+  </div></div>
+  <div class="phase"><div class="when"><b>F3.5</b>h20–21</div><div>
+    <h3>Auditoria de usabilidade e acessibilidade <span class="owner">Claude</span></h3>
+    <p>Rodar <span class="mono">prompts/auditoria-usabilidade-acessibilidade.md</span>, Lighthouse e WAVE no caminho crítico; teste só com teclado e com leitor de tela.</p>
+    <p><strong>Pronto quando:</strong> lista priorizada de achados A/AA.</p>
+  </div></div>
+  <div class="phase"><div class="when"><b>F4</b>h21–24</div><div>
+    <h3>Refino, avaliação de fidelidade e demo <span class="owner">Claude</span> + <span class="owner">Codex</span></h3>
+    <p>Corrigir achados com <span class="mono">prompts/refino-fluxos-telas.md</span>; rodar o conjunto de 30 perguntas; ensaiar o roteiro de demo.</p>
+    <p><strong>Pronto quando:</strong> metas de fidelidade e recusa batidas e demo de 3 minutos ensaiada.</p>
+  </div></div>
+  <div class="phase"><div class="when"><b>F5</b>stretch</div><div>
+    <h3>Carteira simulada <span class="owner">Codex</span></h3>
+    <p>Três pacientes fictícios em FHIR, cálculo de vacinas faltantes com citação, "Entrar como paciente de teste".</p>
+    <p><strong>Pronto quando:</strong> o caso dos 13 meses (P1-1) passa.</p>
+  </div></div>
+</section>
+
+<section id="metricas">
+  <h2>Métricas e critérios de aceite</h2>
+  <h3>Durante o hack (indicadores imediatos)</h3>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Métrica</th><th>Meta</th><th>Desejável</th><th>Como medir</th></tr></thead>
+    <tbody>
+      <tr><td>Respostas corretas com citação correta</td><td>≥ 90%</td><td>≥ 95%</td><td>Conjunto de 30 perguntas, conferência manual</td></tr>
+      <tr><td>Recusa correta fora do manual</td><td>100%</td><td>100%</td><td>8 perguntas fora do escopo</td></tr>
+      <tr><td>Contraindicação ou dose inventada</td><td>0</td><td>0</td><td>Revisão das 30 respostas</td></tr>
+      <tr><td>Latência da pergunta livre</td><td>p50 &lt; 4 s</td><td>p95 &lt; 6 s</td><td>Log da rota</td></tr>
+      <tr><td>Frases do nível "Bem simples"</td><td>≤ 15 palavras</td><td>≤ 12 palavras</td><td>Script no <span class="mono">eval/</span></td></tr>
+      <tr><td>Lighthouse Accessibility</td><td>≥ 95</td><td>100</td><td>Chrome DevTools</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Depois do hack (piloto em UBS)</h3>
+  <ul>
+    <li>Tempo para achar uma orientação: de minutos no PDF para menos de 30 s (teste com 5 enfermeiros).</li>
+    <li>Compreensão do paciente pelo método teach-back: 80% repetem corretamente sinal de alarme e data de retorno.</li>
+    <li>Uso recorrente: profissionais ativos por semana e perguntas por atendimento.</li>
+  </ul>
+
+  <details>
+    <summary>Conjunto de avaliação: exemplos (30 no total)</summary>
+    <p><strong>Profissional (12):</strong> esquema da tríplice viral para adulto de 35 anos não vacinado; temperatura de conservação da SCR; tríplice viral e febre amarela simultâneas em menor de 2 anos; o que fazer se a criança regurgitar a vacina oral; contraindicações da febre amarela; via de administração da BCG; cuidados com a lesão da BCG; volume da influenza por idade (Quadro 21); intervalo entre vacinas vivas injetáveis (Quadro 12); falsas contraindicações; os 12 certos da vacinação; o que fazer em síncope.</p>
+    <p><strong>Cidadão (10):</strong> por que meu neto toma duas doses de tríplice viral; posso engravidar logo depois da tríplice viral; meu filho está resfriado, pode vacinar; a BCG deixa marca, é normal; posso doar sangue depois da vacina; por que vacinar se a doença sumiu; como a vacina funciona no corpo; quando voltar para a próxima dose; febre depois da vacina é normal; vacina tem efeito colateral grave.</p>
+    <p><strong>Fora do manual (8):</strong> esquema da vacina da dengue; vacina covid-19 em 2026; vacina mpox; preço da vacina em clínica particular; vacina para viagem ao exterior não listada; dosagem de antitérmico após vacina; tratamento de sarampo; vacina contra chikungunya.</p>
+  </details>
+</section>
+
+<section id="demo">
+  <h2>Roteiro de demo (3 minutos)</h2>
+  <ol>
+    <li><strong>Ana busca "tríplice viral".</strong> A ficha abre com seção e página em cada campo <span class="cite">§ 12.2.12 · p. 203–206</span>.</li>
+    <li><strong>Pergunta difícil:</strong> "Posso dar tríplice viral e febre amarela juntas num bebê de 1 ano?" A resposta traz o intervalo de 30 dias (mínimo 15) e a citação.</li>
+    <li><strong>Pergunta fora do manual:</strong> "E a vacina da dengue?" O app diz que o manual não traz essa vacina. Mensagem do pitch: o VacinAI prefere dizer "não sei" a inventar.</li>
+    <li><strong>"Mostrar ao paciente":</strong> a tela muda para Dona Cida, nível "Bem simples", pictogramas e botão "Ouvir".</li>
+    <li><strong>Stretch:</strong> carteira de um bebê fictício de 13 meses mostra a próxima dose.</li>
+    <li><strong>Fechamento:</strong> roadmap com o coach anti-desinformação.</li>
+  </ol>
+</section>
+
+<section id="riscos">
+  <h2>Riscos e mitigação</h2>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Risco</th><th>Impacto</th><th>Mitigação</th></tr></thead>
+    <tbody>
+      <tr><td>Alucinação em dose, idade ou contraindicação</td><td class="p0"><strong>Crítico</strong></td><td>Ficha determinística; validador de citação; recusa sem citação; conjunto de avaliação</td></tr>
+      <tr><td>Manual desatualizado em relação ao Calendário Nacional vigente</td><td class="p1"><strong>Alto</strong></td><td>Aviso fixo na carteira e nas fichas; roadmap com múltiplas fontes versionadas</td></tr>
+      <tr><td>Manual sem lista de eventos adversos por vacina</td><td class="p1"><strong>Alto</strong></td><td>Cartão pós-vacina mostra só o que consta; encaminha ao profissional no resto</td></tr>
+      <tr><td>Página citada errada (PDF e impressa diferem)</td><td class="p1"><strong>Alto</strong></td><td>Mapeamento pelo rodapé de cada página; teste automático em 20 citações</td></tr>
+      <tr><td>Dados pessoais de pacientes (LGPD)</td><td class="p1"><strong>Alto</strong></td><td>Regra D003: só dados fictícios; sem log de perguntas com nome; RLS</td></tr>
+      <tr><td>Pictograma ambíguo ou errado</td><td>Médio</td><td>Lista fechada revisada pelo time; texto sempre junto do ícone</td></tr>
+      <tr><td>Internet instável em visita domiciliar</td><td>Médio</td><td>Fichas estáticas em cache; mensagens claras quando a pergunta livre não está disponível</td></tr>
+      <tr><td>Prazo de 1–2 dias</td><td>Médio</td><td>Carteira é stretch; F0 fixa contratos para Claude e Codex trabalharem em paralelo</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="perguntas">
+  <h2>Perguntas em aberto</h2>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Pergunta</th><th>Quem responde</th><th>Bloqueia?</th></tr></thead>
+    <tbody>
+      <tr><td>Qual versão estável do Gemini usar para geração e embeddings dentro dos créditos do hack?</td><td>Engenharia</td><td>Sim, na F0</td></tr>
+      <tr><td>Os 3 níveis de linguagem bastam ou precisamos de um nível para criança/adolescente?</td><td>Design + profissional de saúde do time</td><td>Não</td></tr>
+      <tr><td>Quem do time valida os pictogramas e as respostas do conjunto de avaliação?</td><td>Time (enfermagem)</td><td>Sim, antes da F4</td></tr>
+      <tr><td>A voz sintética do navegador é aceitável ou vale usar uma API de voz do Google?</td><td>Engenharia</td><td>Não</td></tr>
+      <tr><td>A carteira simulada entra na demo se a F4 atrasar?</td><td>Time</td><td>Não</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="roadmap">
+  <h2>Roadmap</h2>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Fase</th><th>Escopo</th><th>Dependência</th></tr></thead>
+    <tbody>
+      <tr><td><strong>MVP (hack)</strong></td><td>Modo Profissional, Modo Paciente, cartão pós-vacina, acessibilidade; carteira simulada se der tempo</td><td>Manual 2024</td></tr>
+      <tr><td><strong>V1.5</strong></td><td>Calendário Nacional, notas técnicas, Manual do CRIE e de Eventos Adversos com versionamento; piloto em UBS; fichas offline</td><td>Curadoria e validação por profissionais</td></tr>
+      <tr><td><strong>V2</strong></td><td>Coach anti-desinformação: perfil de crenças e valores, roteiro de entrevista motivacional, treino em role-play</td><td>Base de evidências validada; avaliação ética</td></tr>
+      <tr><td><strong>V3</strong></td><td>Integração real com RNDS e gov.br; Libras; outros idiomas</td><td>Credenciamento no Ministério da Saúde</td></tr>
+    </tbody>
+  </table></div>
+</section>
+</main>
+</div>
+
+<footer>
+  <p>VacinAI é um projeto de hackathon, sem vínculo oficial com o Ministério da Saúde. Todas as páginas citadas referem-se à numeração impressa do Manual de Normas e Procedimentos para Vacinação, 2ª edição revisada, 2024.</p>
+</footer>
