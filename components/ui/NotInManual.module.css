@@ -1,0 +1,29 @@
+.aviso {
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-start;
+  padding: var(--space-4);
+  border-radius: var(--radius-sheet);
+  background: var(--amber-tint);
+  border: 1px solid var(--amber);
+  color: var(--ink);
+}
+.icone {
+  flex: none;
+  color: var(--amber);
+}
+.titulo {
+  font-size: var(--text-lg);
+  margin-bottom: var(--space-2);
+}
+.ondeTitulo {
+  font-weight: 600;
+  margin-bottom: var(--space-1);
+}
+.lista {
+  margin: 0;
+  padding-left: var(--space-5);
+}
+.lista li + li {
+  margin-top: var(--space-1);
+}

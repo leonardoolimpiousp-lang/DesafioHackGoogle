@@ -1,0 +1,105 @@
+/* Botão com alvo de 48 px; o chip visível é o .rotulo dentro dele. */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target);
+  padding: 0 var(--space-1);
+  margin: 0 calc(-1 * var(--space-1));
+  border: 0;
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+  vertical-align: middle;
+}
+.rotulo {
+  display: inline-block;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: var(--text-xs);
+  line-height: 1.4;
+  padding: 2px var(--space-2);
+  border-radius: var(--radius-chip);
+  background: var(--blue-tint);
+  color: var(--blue);
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+.chip:hover .rotulo {
+  border-color: var(--blue);
+}
+.chip:focus-visible {
+  outline: none;
+}
+.chip:focus-visible .rotulo {
+  outline: 3px solid var(--blue);
+  outline-offset: 2px;
+}
+
+/* Folha lateral */
+.folha {
+  margin: 0 0 0 auto;
+  height: 100dvh;
+  max-height: 100dvh;
+  width: min(100%, 30rem);
+  max-width: 100%;
+  padding: 0;
+  border: 0;
+  border-left: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--shadow-sheet);
+}
+.folha::backdrop {
+  background: rgba(16, 42, 58, 0.45);
+}
+.folha[open] {
+  animation: entrar var(--duration) ease-out;
+}
+@keyframes entrar {
+  from { transform: translateX(24px); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+
+.conteudo {
+  padding: var(--space-4) var(--space-4) var(--space-6);
+}
+.topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+.titulo {
+  font-size: var(--text-lg);
+  margin: 0;
+}
+.fechar {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--target);
+  min-width: var(--target);
+  padding: 0 var(--space-3);
+  border: 2px solid var(--line-strong);
+  border-radius: var(--radius-control);
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.referencia {
+  font-size: var(--text-sm);
+  color: var(--ink-soft);
+}
+.trecho {
+  margin: var(--space-4) 0 0;
+  padding: var(--space-3) var(--space-4);
+  border-left: 4px solid var(--blue);
+  background: var(--bg);
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+.semTrecho {
+  margin-top: var(--space-4);
+}

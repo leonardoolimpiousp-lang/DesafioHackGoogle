@@ -1,0 +1,131 @@
+.ficha {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+.voltar {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  align-self: flex-start;
+  min-height: var(--target);
+  padding-right: var(--space-2);
+  font-weight: 600;
+}
+
+.cabecalho {
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--line);
+}
+.nome {
+  font-size: var(--text-2xl);
+  overflow-wrap: anywhere;
+  margin-bottom: var(--space-2);
+}
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+.sigla {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-weight: 600;
+  padding: 2px var(--space-2);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-chip);
+}
+.aviso {
+  margin: var(--space-2) 0 0;
+  font-size: var(--text-sm);
+  color: var(--ink-soft);
+}
+
+.secao {
+  padding: var(--space-4);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sheet);
+}
+.alerta {
+  border-left: 4px solid var(--red);
+}
+.titulo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-lg);
+  margin-bottom: var(--space-2);
+}
+.iconeAlerta {
+  flex: none;
+  color: var(--red);
+}
+.campo + .campo {
+  margin-top: var(--space-4);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--line);
+}
+.subtitulo {
+  font-size: var(--text-base);
+  font-weight: 600;
+  line-height: 1.2;
+  margin: 0 0 var(--space-1);
+}
+.texto {
+  margin: 0;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+.fonte {
+  margin-top: var(--space-1);
+}
+
+.naoConsta {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  background: var(--amber-tint);
+  border: 1px solid var(--amber);
+  border-radius: var(--radius-control);
+}
+.naoConsta p {
+  margin: 0;
+}
+.iconeNaoConsta {
+  flex: none;
+  color: var(--amber);
+}
+
+.perguntar {
+  margin-top: var(--space-4);
+  padding: var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sheet);
+  background: var(--surface);
+}
+
+/* Botão fixo no rodapé da tela enquanto a ficha rola */
+.rodape {
+  position: sticky;
+  bottom: 0;
+  margin: 0 calc(-1 * var(--space-4));
+  padding: var(--space-3) var(--space-4);
+  background: var(--bg);
+  border-top: 1px solid var(--line);
+}
+.paciente {
+  width: 100%;
+}
+@media (min-width: 40rem) {
+  .paciente {
+    width: auto;
+  }
+}
+/* Em zoom alto (pouca altura útil) o botão não fica preso, para não cobrir o conteúdo. */
+@media (max-height: 30rem) {
+  .rodape {
+    position: static;
+  }
+}
