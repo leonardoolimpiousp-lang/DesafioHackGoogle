@@ -1,0 +1,36 @@
+.lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.bloco {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+/* Reserva o espaço do pictograma mesmo sem ele, para alinhar as frases */
+.pictograma {
+  flex: none;
+  width: 64px;
+  min-height: 1px;
+  display: inline-flex;
+}
+
+.texto {
+  margin: 0;
+  font-size: var(--text-base);
+  line-height: 1.5;
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+/* Em telas muito estreitas (ou zoom de 200%+), o pictograma vai para cima da frase */
+@media (max-width: 20rem) {
+  .bloco { flex-direction: column; align-items: flex-start; gap: var(--space-2); }
+  .pictograma:empty { display: none; }
+}

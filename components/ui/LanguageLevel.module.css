@@ -1,0 +1,45 @@
+.grupo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.rotulo {
+  font-weight: 600;
+  font-size: var(--text-sm);
+}
+
+.opcoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.opcao {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--target);
+  min-width: var(--target);
+  padding: 0 var(--space-4);
+  border: 2px solid var(--line-strong);
+  border-radius: var(--radius-control);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Marcado: fundo invertido + visto + peso (cor nunca sozinha). Usado dentro de .patient. */
+.opcao[aria-checked="true"] {
+  background: var(--patient-ink);
+  border-color: var(--patient-ink);
+  color: var(--patient-bg);
+  font-weight: 800;
+}
+
+.marca {
+  flex: none;
+}
