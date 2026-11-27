@@ -1,0 +1,66 @@
+.selo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin: 0;
+  max-width: none;
+}
+
+/* O carimbo: 56 px, borda dupla de 2 px (6px double = 2 + 2 de vão + 2), raio 2 px */
+.carimbo {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border: 6px double var(--line-strong);
+  border-radius: var(--radius-stamp);
+  font-weight: 800;
+  font-size: 1.0625rem;
+  line-height: 1;
+  text-align: center;
+  overflow-wrap: anywhere;
+  color: inherit;
+}
+
+.detalhe {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.estado {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-weight: 600;
+}
+
+.icone {
+  display: inline-flex;
+  flex: none;
+}
+
+.lote {
+  font-size: var(--text-sm);
+}
+
+/* Aplicada: borda verde + visto */
+.aplicada .carimbo { border-color: var(--green); }
+.aplicada .icone { color: var(--green); }
+
+/* Pendente: borda tracejada (o tracejado substitui a dupla) */
+.pendente .carimbo {
+  border: 2px dashed var(--line-strong);
+  outline: 2px dashed var(--line-strong);
+  outline-offset: -8px;
+}
+
+/* Atrasada: borda âmbar + relógio. Texto continua na cor do texto (contraste AAA). */
+.atrasada .carimbo { border-color: var(--amber); }
+.atrasada .icone { color: var(--amber); }
+
+/* Não indicada: cinza + traço */
+.nao-indicada .carimbo { border-color: var(--line-strong); color: var(--ink-soft); }
+.nao-indicada .estado { color: var(--ink-soft); font-weight: 400; }

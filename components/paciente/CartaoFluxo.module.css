@@ -1,0 +1,80 @@
+.pagina {
+  max-width: 40rem;
+}
+
+.vacina {
+  font-size: var(--text-lg);
+  font-weight: 600;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+  margin-top: var(--space-5);
+}
+
+.fieldset {
+  width: 100%;
+  margin: 0;
+  padding: var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sheet);
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.legenda {
+  font-weight: 800;
+  padding: 0 var(--space-2);
+}
+
+.dica {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: var(--text-sm);
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.campo label {
+  font-weight: 600;
+}
+.campo select,
+.campo input {
+  min-height: var(--target);
+  width: 100%;
+  max-width: 20rem;
+  padding: 0 var(--space-3);
+  border: 2px solid var(--line-strong);
+  border-radius: var(--radius-control);
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+}
+.campo input[aria-invalid="true"] {
+  border-color: var(--red);
+}
+
+.erro {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  margin: 0;
+  padding: var(--space-3) var(--space-4);
+  background: var(--red-tint);
+  border-left: 4px solid var(--red);
+  border-radius: var(--radius-control);
+  color: var(--ink);
+}
+.erro svg {
+  flex: none;
+  color: var(--red);
+  margin-top: 2px;
+}

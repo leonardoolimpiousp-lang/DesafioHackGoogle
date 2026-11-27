@@ -1,0 +1,53 @@
+.semFonte {
+  max-width: 40rem;
+}
+
+.status:empty {
+  display: none;
+}
+.status {
+  margin-top: var(--space-4);
+}
+
+.carregando {
+  margin: 0;
+  font-weight: 600;
+}
+
+.erro {
+  border: 2px solid var(--line-strong);
+  border-radius: var(--radius-sheet);
+  padding: var(--space-4);
+}
+.erro p {
+  margin: 0 0 var(--space-3);
+}
+
+.botao {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target);
+  min-width: var(--target);
+  padding: 0 var(--space-4);
+  border: 2px solid var(--patient-ink);
+  border-radius: var(--radius-control);
+  background: var(--patient-bg);
+  color: var(--patient-ink);
+  font: inherit;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Link em cor de texto (AAA) e sublinhado; área de toque de 48 px */
+.linkCartao {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target);
+  margin-top: var(--space-3);
+  color: var(--patient-ink);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
